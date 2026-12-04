@@ -1,13 +1,16 @@
-# Research pilots
+# Allocation under uncertainty
 
-Five exploratory marketing research pilots are developed independently:
+This pilot screens a research mechanism with synthetic data. Report estimates by scenario and use paired Monte Carlo uncertainty when comparing methods.
 
-| Pilot | Branch |
-|---|---|
-| Spatial regularisation | [pilot-01-spatial](../../tree/pilot-01-spatial) |
-| Geographic spend imputation | [pilot-02-imputation](../../tree/pilot-02-imputation) |
-| Prediction and counterfactual lift | [pilot-03-machine-learning](../../tree/pilot-03-machine-learning) |
-| Geographic spillovers | [pilot-04-spillovers](../../tree/pilot-04-spillovers) |
-| Allocation under parameter uncertainty | [pilot-05-optimizer](../../tree/pilot-05-optimizer) |
+## Design
 
-Each branch contains its own pilot, run instructions and GitHub Actions workflow. These simulations are exploratory, with simplified synthetic markets and known data-generating processes.
+* Optimizer: 12 cells, 5/30/100 units, two coefficient noise and heterogeneity levels. Compare equal allocation, plug-in, empirical normal shrinkage (known noise variance) and oracle. Fixed total budget, bounds 0.5–1.5 times equal allocation; known Hill curve. Primary: regret and forecast gain optimism per unit. Full study needs estimated covariance, unknown curves, correlated errors and robust decision rules.
+
+## Run
+
+```sh
+python -m pip install -r requirements.txt
+python pilots.py --pilot optimizer --reps 100 --seed 20261204 --out results/optimizer
+```
+
+GitHub Actions runs the pilot on branch pushes and exposes a manual rerun with configurable seed and replications. Download the run's artifact to get `raw.csv`, `summary.csv`, `paired.csv` and `config.json`. The latter records the seed and software versions.
