@@ -1,0 +1,60 @@
+name: Pilot 02 - Geographic spend imputation
+on:
+  push:
+    branches: [pilot-02-imputation]
+  workflow_dispatch:
+    inputs:
+      reps:
+        description: Replications per scenario (2-500)
+        default: '100'
+        type: string
+      seed:
+        description: Random seed
+        default: '20261204'
+        type: string
+permissions:
+  contents: read
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Run pilot
+        env:
+          REPS: ${{ inputs.reps || '100' }}
+          SEED: ${{ inputs.seed || '20261204' }}
+        run: |
+          python -c 'import os; assert 2 <= int(os.environ["REPS"]) <= 500; assert int(os.environ["SEED"]) >= 0'
+          python pilots.py --pilot imputation --reps "$REPS" --seed "$SEED" --out "results/imputation"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pilot-imputation
+          path: results/imputation/
+          if-no-files-found: error
+  public-data:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python public_data.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-data-audit
+          path: public_audit/
+          if-no-files-found: error
