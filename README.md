@@ -1,13 +1,16 @@
-# Research pilots
+# Geographic spillovers
 
-Five exploratory marketing research pilots are developed independently:
+This pilot screens a research mechanism with synthetic data. Report estimates by scenario and use paired Monte Carlo uncertainty when comparing methods.
 
-| Pilot | Branch |
-|---|---|
-| Spatial regularisation | [pilot-01-spatial](../../tree/pilot-01-spatial) |
-| Geographic spend imputation | [pilot-02-imputation](../../tree/pilot-02-imputation) |
-| Prediction and counterfactual lift | [pilot-03-machine-learning](../../tree/pilot-03-machine-learning) |
-| Geographic spillovers | [pilot-04-spillovers](../../tree/pilot-04-spillovers) |
-| Allocation under parameter uncertainty | [pilot-05-optimizer](../../tree/pilot-05-optimizer) |
+## Design
 
-Each branch contains its own pilot, run instructions and GitHub Actions workflow. These simulations are exploratory, with simplified synthetic markets and known data-generating processes.
+* Spillovers: 12 cells, 36 geos, varying spillover strength, exposure similarity and panel length. Compare local-only, correct network and deliberately relabelled network. Primary: local and total coefficient absolute errors. Correct network is an oracle benchmark. No endogenous targeting or causal experiment in this pilot. Full study needs network uncertainty, real mobility or audience data, and experimental designs.
+
+## Run
+
+```sh
+python -m pip install -r requirements.txt
+python pilots.py --pilot spillovers --reps 100 --seed 20261204 --out results/spillovers
+```
+
+GitHub Actions runs the pilot on branch pushes and exposes a manual rerun with configurable seed and replications. Download the run's artifact to get `raw.csv`, `summary.csv`, `paired.csv` and `config.json`. The latter records the seed and software versions.
