@@ -1,0 +1,6 @@
+Paid_Views             weeks=113 regions=26 sd(log share dev)=0.82 median|dev|=0.40 cross-region corr=0.87 size CV=0.56
+Google_Impressions     weeks=113 regions=26 sd(log share dev)=1.49 median|dev|=0.11 cross-region corr=0.84 size CV=0.91
+Facebook_Impressions   weeks=113 regions=26 sd(log share dev)=0.17 median|dev|=0.07 cross-region corr=0.98 size CV=0.99
+Affiliate_Impressions  weeks=113 regions=26 sd(log share dev)=0.17 median|dev|=0.09 cross-region corr=0.80 size CV=0.88
+Email_Impressions      weeks=113 regions=26 sd(log share dev)=0.00 median|dev|=0.00 cross-region corr=1.00 size CV=0.76
+Sales                  weeks=113 regions=26 sd(log share dev)=0.12 median|dev|=0.06 cross-region corr=0.94 size CV=0.91

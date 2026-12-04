@@ -1,0 +1,147 @@
+name: Geography Trap - full study
+on:
+  workflow_dispatch:
+    inputs:
+      reps:
+        description: Replications per scenario (main study)
+        default: '200'
+        type: string
+permissions:
+  contents: write
+env:
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+  MKL_NUM_THREADS: '1'
+  NJOBS: '20'
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    steps:
+      - uses: actions/checkout@v4
+        env:
+          GIT_DEFAULT_HASH: sha256
+        with:
+          ref: paper-geography-trap
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Main study (two chunks in parallel)
+        env:
+          REPS: ${{ inputs.reps || '200' }}
+        run: |
+          NCH=$((2*NJOBS)); A=$((2*${{ matrix.job }})); B=$((A+1))
+          python study.py --reps "$REPS" --chunk $A --nchunks $NCH --out chunks & P1=$!
+          python study.py --reps "$REPS" --chunk $B --nchunks $NCH --out chunks & P2=$!
+          wait $P1; wait $P2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: main-${{ matrix.job }}
+          path: chunks/
+          if-no-files-found: error
+  meridian:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        env:
+          GIT_DEFAULT_HASH: sha256
+        with:
+          ref: paper-geography-trap
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt -r requirements-meridian.txt
+      - run: python meridian_study.py --chunk ${{ matrix.job }} --nchunks 20 --out mchunks
+      - uses: actions/upload-artifact@v4
+        with:
+          name: meridian-${{ matrix.job }}
+          path: mchunks/
+          if-no-files-found: error
+  realdata:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    env:
+      OPENBLAS_NUM_THREADS: '2'
+      OMP_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+        env:
+          GIT_DEFAULT_HASH: sha256
+        with:
+          ref: paper-geography-trap
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt -r requirements-meridian.txt
+      - run: python real_data.py --meridian --out rd
+      - uses: actions/upload-artifact@v4
+        with:
+          name: realdata
+          path: rd/
+          if-no-files-found: error
+  combine:
+    needs: [simulate, meridian, realdata]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        env:
+          GIT_DEFAULT_HASH: sha256
+        with:
+          ref: paper-geography-trap
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: main-*
+          merge-multiple: true
+          path: chunks
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: meridian-*
+          merge-multiple: true
+          path: mchunks
+      - uses: actions/download-artifact@v4
+        with:
+          name: realdata
+          path: rd
+        continue-on-error: true
+      - name: Combine and apply pre-registered analysis
+        env:
+          REPS: ${{ inputs.reps || '200' }}
+        run: |
+          echo "main chunks: $(ls chunks | wc -l)  meridian tasks: $(ls mchunks | wc -l)"
+          python study.py --reps "$REPS" --out chunks --combine results/main
+          mkdir -p results/meridian results/real_data
+          python -c "import pandas as pd,glob; pd.concat([pd.read_csv(f, keep_default_na=False, na_values=['']) for f in sorted(glob.glob('mchunks/*.csv'))]).to_csv('results/meridian/meridian.csv', index=False)"
+          cp rd/*.csv results/real_data/ 2>/dev/null || echo "no real-data output"
+          python analyse.py results/main/raw.csv results/meridian/meridian.csv | tee results/verdict.txt
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add results
+          git commit -m "Full-study results (${{ github.run_id }}) [skip ci]"
+          for i in 1 2 3; do git pull --rebase origin paper-geography-trap && git push origin HEAD:paper-geography-trap && break; sleep 5; done
