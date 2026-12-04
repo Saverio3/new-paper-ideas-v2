@@ -14,3 +14,5 @@ python pilots.py --pilot spillovers --reps 100 --seed 20261204 --out results/spi
 ```
 
 GitHub Actions runs the pilot on branch pushes and exposes a manual rerun with configurable seed and replications. Download the run's artifact to get `raw.csv`, `summary.csv`, `paired.csv` and `config.json`. The latter records the seed and software versions.
+
+The correct-network arm uses the same adjacency matrix that generates exposure. Its results are a benchmark for a correctly measured network. The relabelled network is a deliberately misspecified comparator. The pilot has no experimental assignment, so it cannot quantify bias in a real geo-experiment.
