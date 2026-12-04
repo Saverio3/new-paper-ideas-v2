@@ -1,0 +1,72 @@
+
+--- true_uplift_pct (mean) ---
+method               bagged  gated  hold  plugin  plugin_honest_promise  robust_q20  shrinkage
+noise roi_sd bounds                                                                           
+0.03  0.0    30        1.33   1.20   0.0    1.34                   1.34        1.32       0.95
+             70        0.96   0.93   0.0    0.76                   0.76        1.27       1.01
+      0.5    30        3.28   3.10   0.0    3.28                   3.28        3.25       2.22
+             70        4.86   4.54   0.0    4.76                   4.76        4.97       3.69
+0.08  0.0    30       -0.01   0.16   0.0    0.10                   0.10        0.30       0.10
+             70       -1.87  -0.45   0.0   -2.76                  -2.76       -0.74      -0.57
+      0.5    30        1.85   1.42   0.0    1.93                   1.93        1.92       0.88
+             70        2.48   1.68   0.0    1.96                   1.96        2.90       0.86
+
+--- promised_pct (mean) ---
+method               bagged  gated  hold  plugin  plugin_honest_promise  robust_q20  shrinkage
+noise roi_sd bounds                                                                           
+0.03  0.0    30        3.39   3.30   0.0    3.82                   2.60        3.19       1.76
+             70        4.97   4.39   0.0    5.76                   2.97        4.51       2.58
+      0.5    30        5.00   5.16   0.0    5.48                   4.39        4.86       2.84
+             70        8.47   8.41   0.0    9.58                   7.26        8.12       5.15
+0.08  0.0    30        4.97   3.72   0.0    6.55                   3.30        4.33       1.75
+             70        7.45   3.86   0.0   10.89                   3.47        6.07       3.02
+      0.5    30        5.44   4.54   0.0    6.95                   3.92        4.82       2.05
+             70        9.58   7.29   0.0   13.16                   6.71        8.43       3.70
+
+--- promise_gap_pct (mean) ---
+method               bagged  gated  hold  plugin  plugin_honest_promise  robust_q20  shrinkage
+noise roi_sd bounds                                                                           
+0.03  0.0    30        2.06   2.09   0.0    2.47                   1.25        1.88       0.81
+             70        4.01   3.46   0.0    5.00                   2.21        3.24       1.57
+      0.5    30        1.72   2.05   0.0    2.20                   1.11        1.61       0.62
+             70        3.62   3.87   0.0    4.82                   2.50        3.15       1.46
+0.08  0.0    30        4.99   3.56   0.0    6.45                   3.20        4.03       1.64
+             70        9.32   4.31   0.0   13.65                   6.23        6.81       3.59
+      0.5    30        3.59   3.12   0.0    5.02                   1.99        2.90       1.17
+             70        7.11   5.61   0.0   11.20                   4.75        5.53       2.84
+
+--- regret_pct (mean) ---
+method               bagged  gated  hold  plugin  plugin_honest_promise  robust_q20  shrinkage
+noise roi_sd bounds                                                                           
+0.03  0.0    30        1.14   1.26  2.47    1.12                   1.12        1.15       1.51
+             70        2.34   2.37  3.30    2.54                   2.54        2.03       2.29
+      0.5    30        1.09   1.27  4.37    1.09                   1.09        1.12       2.15
+             70        2.29   2.61  7.14    2.38                   2.38        2.17       3.46
+0.08  0.0    30        2.48   2.31  2.47    2.37                   2.37        2.17       2.37
+             70        5.07   3.66  3.21    5.97                   5.97        3.95       3.78
+      0.5    30        2.30   2.73  4.15    2.23                   2.23        2.23       3.27
+             70        4.90   5.69  7.38    5.42                   5.42        4.47       6.52
+
+--- loss (mean) ---
+method               bagged  gated  hold  plugin  plugin_honest_promise  robust_q20  shrinkage
+noise roi_sd bounds                                                                           
+0.03  0.0    30        0.24   0.14   0.0    0.22                   0.22        0.20       0.10
+             70        0.38   0.18   0.0    0.38                   0.38        0.28       0.14
+      0.5    30        0.10   0.06   0.0    0.10                   0.10        0.08       0.04
+             70        0.15   0.09   0.0    0.16                   0.16        0.12       0.06
+0.08  0.0    30        0.50   0.19   0.0    0.48                   0.48        0.42       0.15
+             70        0.64   0.14   0.0    0.70                   0.70        0.48       0.21
+      0.5    30        0.30   0.14   0.0    0.28                   0.28        0.22       0.08
+             70        0.35   0.12   0.0    0.37                   0.37        0.26       0.12
+
+=== Pre-registered rules ===
+[PASS] R1 curse: positive gap in 16/16 scenarios; high-noise promised 9.39% vs delivered 0.31%
+[PASS] R2 real losses: P(plug-in loses money) at high noise = 0.46
+[FAIL] R3 remedy bagged: regret ratio vs plug-in: high-noise 0.92, low-noise 0.96
+[FAIL] R3 remedy shrinkage: regret ratio vs plug-in: high-noise 1.00, low-noise 1.32
+[FAIL] R3 remedy robust_q20: regret ratio vs plug-in: high-noise 0.80, low-noise 0.91
+[FAIL] R3 remedy gated: regret ratio vs plug-in: high-noise 0.90, low-noise 1.05
+[FAIL] R4 honest uplift [noise 0.03]: gap plug-in 3.62pp -> honest 1.77pp
+[FAIL] R4 honest uplift [noise 0.08]: gap plug-in 9.08pp -> honest 4.04pp
+
+VERDICT: CURSE IS REAL AND COSTLY | remedies: [] | honest-uplift works: False
