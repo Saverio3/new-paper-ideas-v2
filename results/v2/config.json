@@ -1,0 +1,32 @@
+{
+  "pilot": "imputation",
+  "reps": 200,
+  "seed": 20261204,
+  "scenarios": {
+    "tv_dev": [
+      0.0,
+      0.15,
+      0.4,
+      0.8
+    ],
+    "hetero": [
+      0.0,
+      0.3
+    ],
+    "T": [
+      104,
+      156
+    ],
+    "noise": [
+      0.05
+    ]
+  },
+  "reference": "true_geo_knots4",
+  "rows": 25600,
+  "expected_rows_per_method": 3200,
+  "python": "3.11.18",
+  "numpy": "2.2.6",
+  "pandas": "2.2.3",
+  "scipy": "1.15.3",
+  "sklearn": "1.6.1"
+}
