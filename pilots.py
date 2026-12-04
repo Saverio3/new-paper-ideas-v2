@@ -1,53 +1,79 @@
-"""Exploratory simulation with a known synthetic data-generating process."""
-import argparse, itertools, json, platform
-from pathlib import Path
+"""Pilot 3 - Prediction vs decision: does better forecasting (ML) give better budget decisions?
+See DESIGN.md (pre-registered).  Run: python pilots.py --reps 200 --chunk i --nchunks n"""
+import sys; from pathlib import Path; sys.path.insert(0, str(Path(__file__).resolve().parent))
 import numpy as np
-import pandas as pd
-import sklearn, scipy
 from sklearn.ensemble import RandomForestRegressor, HistGradientBoostingRegressor
-from sklearn.linear_model import Ridge
+import mmm_core as mc
+from runner import main
+
+SPEC = {"baseline": ["simple", "complex"], "endog": [0.0, 0.5], "bounds": ["narrow", "wide"], "T": [156]}
+BOUNDS = {"narrow": (0.7, 1.3), "wide": (0.3, 2.0)}
+HOLD = 26; LAGS = 8; NCAND = 300
 
 
-def hill(x): return x/(1+x)
+def lag_features(X, C):
+    K, T = X.shape
+    F = [np.vstack([np.r_[np.zeros(l), X[k, :T - l]] for l in range(LAGS + 1)]).T for k in range(K)]
+    return np.hstack(F + [C[:, 1:]])                         # spend lags + controls (no constant)
 
-def rmse(a,b): return float(np.sqrt(np.mean((a-b)**2)))
 
-def ml(r,confounding,shift,noise):
-    n=650; z=r.normal(size=n); x=np.exp(.35*r.normal(size=n)+confounding*.55*z); t=np.arange(n); season=np.sin(t*2*np.pi/52); y=2*hill(x)+.65*z+.3*season+r.normal(0,noise,n); X=np.c_[x,z,season]; train=np.arange(450); test=np.arange(450,n); Xtest=X[test]; base=Xtest.copy(); changed=base.copy(); changed[:,0]*=shift; truth=2*(hill(changed[:,0])-hill(base[:,0])); out={}
-    models={'ridge_raw':Ridge(alpha=1),'ridge_hill':Ridge(alpha=1),'random_forest':RandomForestRegressor(n_estimators=60,min_samples_leaf=8,random_state=42,n_jobs=1),'boosting':HistGradientBoostingRegressor(max_iter=70,min_samples_leaf=15,random_state=42)}
-    for m,model in models.items():
-        def f(a):
-            a=a.copy();
-            if m=='ridge_hill': a[:,0]=hill(a[:,0])
-            return a
-        model.fit(f(X[train]),y[train]); pred=model.predict(f(base)); delta=model.predict(f(changed))-pred; out[m]={'prediction_rmse':rmse(pred,y[test]),'counterfactual_rmse':rmse(delta,truth),'lift_bias':float(np.mean(delta-truth))}
+def candidates(r, cur, lo, hi, n):
+    out = [np.ones(len(cur))]; B = cur.sum()
+    while len(out) < n:
+        m = r.uniform(lo, hi, len(cur)); m = m * B / np.sum(m * cur)
+        if np.all((m >= lo - 1e-9) & (m <= hi + 1e-9)): out.append(m)
+    return np.array(out)
+
+
+def ml(r, baseline, endog, bounds, T):
+    g = mc.national_dgp(r, T=T, noise_cv=0.05, roi_sd=0.5, endog=endog, complex_base=(baseline == "complex"))
+    X, y, C = g["X"], g["y"], g["C"]; K = X.shape[0]; tr = np.arange(T - HOLD); te = np.arange(T - HOLD, T)
+    lo, hi = BOUNDS[bounds]; cur = g["cur"]
+    cand = candidates(np.random.default_rng(r.integers(2**32)), cur, lo, hi, NCAND)
+    true_up = np.array([np.sum(mc.steady(m * cur, g["d"], g["ec"], g["beta"])) for m in cand])
+    true_up -= true_up[0]; media_now = np.sum(mc.steady(cur, g["d"], g["ec"], g["beta"]))
+    Htr = np.vstack([mc.hill(mc.adstock(X[k], g["d"][k]), g["ec"][k]) for k in range(K)])[:, tr]
+    roi_true = g["beta"] * Htr.sum(1) / X[:, tr].sum(1)
+    out = {}
+
+    def score(name, pred_te, roi_hat, pred_up):
+        j = int(np.argmax(pred_up))
+        out[name] = dict(holdout_mape=100 * np.mean(np.abs(pred_te - y[te]) / y[te]),
+                         roi_abs_err_pct=100 * np.mean(np.abs(roi_hat / roi_true - 1)),
+                         regret_pct=100 * (true_up.max() - true_up[j]) / media_now,
+                         true_uplift_pct=100 * true_up[j] / media_now,
+                         promise_gap_pct=100 * (pred_up[j] - true_up[j]) / media_now)
+
+    # ---------------- MMMs (Robyn-style)
+    t = C[:, 1]; cz = C[:, -1]
+    Cflex = np.column_stack([C, cz ** 2, cz ** 3, cz * C[:, 2], cz * C[:, 3]])   # generic, not the true form
+    for name, CC in [("mmm", C), ("mmm_flex_baseline", Cflex)]:
+        f = mc.fit_mmm(X[:, tr], y[tr], CC[tr], r=r, starts=6)
+        Hf = np.vstack([mc.hill(mc.adstock(X[k], f["d"][k]), f["ec"][k]) for k in range(K)])
+        pred = CC @ f["gamma"] + f["beta"] @ Hf
+        roi = f["beta"] * f["H"].sum(1) / X[:, tr].sum(1)
+        up = np.array([np.sum(mc.steady(m * cur, f["d"], f["ec"], f["beta"])) for m in cand]); up -= up[0]
+        score(name, pred[te], roi, up)
+
+    # ---------------- ML on lagged spend + controls
+    Fall = lag_features(X, C)
+    mono = [1] * (K * (LAGS + 1)) + [0] * (C.shape[1] - 1)
+    models = {"random_forest": RandomForestRegressor(n_estimators=300, min_samples_leaf=3, max_features=0.5, random_state=0, n_jobs=1),
+              "gbm": HistGradientBoostingRegressor(max_iter=400, learning_rate=0.05, max_leaf_nodes=15, min_samples_leaf=5, random_state=0),
+              "gbm_monotone": HistGradientBoostingRegressor(max_iter=400, learning_rate=0.05, max_leaf_nodes=15, min_samples_leaf=5,
+                                                            monotonic_cst=mono, random_state=0)}
+    ctrl_rows = Fall[-52:, K * (LAGS + 1):]                    # last year's controls for scenario evaluation
+    for name, mdl in models.items():
+        mdl.fit(Fall[tr], y[tr]); pred_te = mdl.predict(Fall[te])
+        base_tr = mdl.predict(Fall[tr]); roi = np.empty(K)
+        for k in range(K):
+            X0 = X.copy(); X0[k] = 0; roi[k] = (base_tr - mdl.predict(lag_features(X0, C)[tr])).sum() / X[k, tr].sum()
+        # steady-state plan value: every lag equals the plan, averaged over last year's controls
+        rows = np.vstack([np.hstack([np.repeat(m * cur, LAGS + 1)[None, :].repeat(len(ctrl_rows), 0), ctrl_rows]) for m in cand])
+        pv = mdl.predict(rows).reshape(len(cand), -1).mean(1); up = pv - pv[0]
+        score(name, pred_te, roi, up)
     return out
 
-SPECS={
-'machine-learning':(ml,{'confounding':[0,.8],'shift':[1.2,2.0],'noise':[.15,.4]})
-}
 
-def run(name,reps,seed,out):
-    fn,spec=SPECS[name]; rows=[]
-    for i,vals in enumerate(itertools.product(*spec.values())):
-        params=dict(zip(spec,vals))
-        for rep in range(reps):
-            rng=np.random.default_rng(np.random.SeedSequence([seed,i,rep])); result=fn(rng,**params)
-            for method,metrics in result.items():
-                assert np.isfinite(list(metrics.values())).all(),(name,params,method,metrics)
-                rows.append(dict(pilot=name,scenario=i,rep=rep,method=method,**params,**metrics))
-    df=pd.DataFrame(rows); out.mkdir(parents=True,exist_ok=True); df.to_csv(out/'raw.csv',index=False)
-    metrics=[c for c in df.columns if c not in ['pilot','scenario','rep','method',*spec]]
-    summary=df.groupby(['scenario',*spec,'method'])[metrics].agg(['mean','std','count']); summary.columns=['_'.join(c) for c in summary.columns]; summary.reset_index().to_csv(out/'summary.csv',index=False)
-    # paired contrasts against prespecified reference, with Monte Carlo SE
-    ref={'spatial':'independent','imputation':'true_geo','machine-learning':'ridge_hill','spillovers':'local_only','optimizer':'plugin'}[name]; contrasts=[]
-    for (scenario,method),g in df.groupby(['scenario','method']):
-        if method==ref: continue
-        baseline=df[(df.scenario==scenario)&(df.method==ref)].set_index('rep'); g=g.set_index('rep')
-        for metric in metrics:
-            d=g[metric]-baseline[metric]; contrasts.append(dict(scenario=scenario,method=method,reference=ref,metric=metric,mean_difference=d.mean(),mcse=d.std(ddof=1)/np.sqrt(len(d)),n=len(d)))
-    pd.DataFrame(contrasts).to_csv(out/'paired.csv',index=False)
-    (out/'config.json').write_text(json.dumps(dict(pilot=name,reps=reps,seed=seed,scenarios=spec,python=platform.python_version(),numpy=np.__version__,pandas=pd.__version__,scipy=scipy.__version__,sklearn=sklearn.__version__),indent=2))
-    print(name,len(df),'rows')
-if __name__=='__main__':
-    p=argparse.ArgumentParser(); p.add_argument('--pilot',choices=list(SPECS),required=True); p.add_argument('--reps',type=int,default=100); p.add_argument('--seed',type=int,default=20261204); p.add_argument('--out',type=Path,required=True); a=p.parse_args(); assert a.reps>=2; run(a.pilot,a.reps,a.seed,a.out)
+if __name__ == "__main__":
+    main("machine-learning", ml, SPEC, "mmm")
