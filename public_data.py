@@ -28,7 +28,7 @@ try:
         if f['size']>150_000_000: continue
         suffix=pathlib.Path(f['name']).suffix.lower()
         if suffix not in ('.csv','.xlsx','.zip','.tsv'): continue
-        blob=get(f['downloadUrl']); sha=hashlib.sha256(blob).hexdigest(); import io
+        blob=get(f['download_url']); sha=hashlib.sha256(blob).hexdigest(); import io
         frames=[]
         if suffix=='.zip':
             with zipfile.ZipFile(io.BytesIO(blob)) as z:
