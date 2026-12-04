@@ -1,0 +1,69 @@
+
+--- holdout_mape (median) ---
+method                  gbm  gbm_monotone   mmm  mmm_flex_baseline  random_forest
+baseline endog bounds                                                            
+complex  0.0   narrow  5.94          5.75  4.77               4.93           5.83
+               wide    5.94          5.64  4.75               4.75           5.76
+         0.5   narrow  6.37          5.85  4.65               4.72           6.06
+               wide    6.21          5.68  4.63               4.67           5.91
+simple   0.0   narrow  5.75          5.45  4.75               4.80           5.83
+               wide    5.60          5.34  4.65               4.83           5.57
+         0.5   narrow  6.10          5.56  4.49               4.63           5.99
+               wide    6.23          5.68  4.51               4.70           6.18
+
+--- roi_abs_err_pct (median) ---
+method                   gbm  gbm_monotone    mmm  mmm_flex_baseline  random_forest
+baseline endog bounds                                                              
+complex  0.0   narrow  78.34         48.85  48.60              48.65          83.79
+               wide    81.61         52.99  48.99              48.49          85.66
+         0.5   narrow  76.41         51.91  49.88              49.97          80.57
+               wide    75.84         53.19  53.81              53.75          79.22
+simple   0.0   narrow  78.29         49.77  47.16              49.52          83.58
+               wide    81.40         49.28  51.65              53.01          83.92
+         0.5   narrow  77.71         52.90  45.95              48.75          81.66
+               wide    77.81         54.02  49.03              51.98          81.28
+
+--- regret_pct (mean) ---
+method                   gbm  gbm_monotone   mmm  mmm_flex_baseline  random_forest
+baseline endog bounds                                                             
+complex  0.0   narrow   4.46          4.95  1.58               1.60           3.64
+               wide    10.70         10.16  4.92               4.82           9.28
+         0.5   narrow   4.60          5.07  1.80               1.70           4.46
+               wide     9.96          9.85  5.08               4.75          10.71
+simple   0.0   narrow   4.06          4.67  1.51               1.54           3.70
+               wide     9.23          8.91  4.22               4.03           9.09
+         0.5   narrow   4.37          4.11  1.51               1.50           4.08
+               wide     9.16          9.12  4.01               4.17          10.20
+
+--- true_uplift_pct (mean) ---
+method                  gbm  gbm_monotone   mmm  mmm_flex_baseline  random_forest
+baseline endog bounds                                                            
+complex  0.0   narrow -0.23         -0.72  2.65               2.63           0.59
+               wide   -2.78         -2.24  3.00               3.10          -1.36
+         0.5   narrow -0.27         -0.74  2.53               2.63          -0.12
+               wide   -2.81         -2.69  2.07               2.40          -3.55
+simple   0.0   narrow -0.02         -0.63  2.53               2.50           0.34
+               wide   -0.75         -0.43  4.27               4.46          -0.61
+         0.5   narrow -0.33         -0.06  2.53               2.55          -0.03
+               wide   -1.90         -1.87  3.24               3.08          -2.95
+
+--- promise_gap_pct (mean) ---
+method                   gbm  gbm_monotone   mmm  mmm_flex_baseline  random_forest
+baseline endog bounds                                                             
+complex  0.0   narrow   8.99          7.50  2.57               2.76           4.28
+               wide    20.20         15.48  8.48               8.39          11.92
+         0.5   narrow   9.28          8.61  2.49               2.49           5.53
+               wide    18.93         15.14  6.34               6.19          12.27
+simple   0.0   narrow   7.95          7.08  2.98               3.13           3.99
+               wide    18.15         12.88  7.47               7.30          10.12
+         0.5   narrow   7.58          6.60  1.98               1.96           4.38
+               wide    19.78         16.06  5.42               5.78          12.64
+
+=== Pre-registered rules ===
+[FAIL] R1 prediction-decision paradox: scenarios where ML predicts >=10% better AND has >=1.5x regret: []
+[FAIL] R2 any ML predicts better [simple]: best ML gbm_monotone 5.53% vs mmm 4.61%
+[FAIL] R2 any ML predicts better [complex]: best ML gbm_monotone 5.75% vs mmm 4.70%
+[PASS] R3 ML degrades more under extrapolation: regret increase wide-narrow: ML avg 5.35 vs mmm 2.95
+[PASS] R4 ML over-promises more: ML avg 11.06 vs mmm 4.72
+
+VERDICT: NO PARADOX - ML does not predict better in MMM-sized data
