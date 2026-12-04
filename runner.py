@@ -26,7 +26,7 @@ def run_chunk(name, fn, spec, reps, seed, out, chunk, nchunks):
 
 
 def combine(name, spec, reference, src, out, reps, seed):
-    df = pd.concat([pd.read_csv(f) for f in sorted(Path(src).glob("raw_chunk*.csv"))], ignore_index=True)
+    df = pd.concat([pd.read_csv(f, keep_default_na=False, na_values=[""]) for f in sorted(Path(src).glob("raw_chunk*.csv"))], ignore_index=True)
     df = df.sort_values(["scenario", "rep", "method"]).reset_index(drop=True)
     out.mkdir(parents=True, exist_ok=True); df.to_csv(out / "raw.csv", index=False)
     keys = list(spec)

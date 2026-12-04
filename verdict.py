@@ -3,7 +3,8 @@ import numpy as np, pandas as pd
 
 
 def load(path):
-    return pd.read_csv(path)
+    # keep_default_na=False: the scenario label "null" must not be read as missing
+    return pd.read_csv(path, keep_default_na=False, na_values=[""])
 
 
 def paired(df, a, b, metric, where=None):
