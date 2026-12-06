@@ -30,6 +30,7 @@ def gather(art, ch, mch, rd):
 
 def main():
     p = argparse.ArgumentParser(); p.add_argument("--workers", type=int, default=2); p.add_argument("--dry-run", action="store_true")
+    p.add_argument("--allow-full", action="store_true", help="allow rerunning many missing pieces (days of compute)")
     p.add_argument("--artifacts", type=Path, default=HERE / "artifacts")
     a = p.parse_args(); os.chdir(HERE)
     ch, mch, rd = HERE / "chunks", HERE / "mchunks", HERE / "rd"
@@ -41,6 +42,10 @@ def main():
     print("missing Meridian tasks:", miss_mer)
     print("real-data output present:", has_rd)
     if a.dry_run: return
+    if (len(miss_main) > 4 or len(miss_mer) > 8) and not a.allow_full:
+        sys.exit("STOPPED: far more pieces are missing than expected (GitHub left 2 main chunks and 4 Meridian tasks).\n"
+                 "The downloaded artifacts are probably not in the 'artifacts' folder. Download them first.\n"
+                 "(Use --allow-full only if you really want to rerun everything locally: this takes days.)")
     env = dict(os.environ, OPENBLAS_NUM_THREADS="1", OMP_NUM_THREADS="1", MKL_NUM_THREADS="1")
     py = sys.executable
     todo = list(miss_main)
