@@ -1,0 +1,208 @@
+=== Core grid: median |TV ROI error| (%) ===
+method      imputed_fourier  imputed_k13  imputed_k4  imputed_k4_seed2  imputed_k4_seed3  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4  observed_k4_seed2  observed_k4_seed3
+tv_dev T                                                                                                                                                                                                                
+0.00   104             20.1         40.7        35.4              35.1              35.3              21.3          38.6          NaN              20.1          39.7         35.3               35.3               34.8
+       156             19.5         39.4        22.5              22.8              22.8              20.0          41.7          NaN              19.4          40.4         22.8               22.3               22.5
+0.15   104             24.5         42.8        27.7              27.4              27.4              20.4          41.2         63.8              22.3          40.5         27.9               27.3               27.7
+       156             19.1         36.4        32.3              32.3              32.5              18.1          36.7         59.0              18.2          36.1         25.9               25.9               25.9
+0.40   104             23.4         37.0        35.4              34.6              34.6              22.3          32.6         31.3              19.0          23.6         21.1               21.3               21.3
+       156             21.5         42.2        31.3              32.1              32.0              18.1          45.6         28.2              17.8          37.6         19.2               18.8               18.8
+0.80   104             21.8         52.0        34.5              34.0              33.4              20.7          46.6         17.6              11.6          21.5         14.4               14.4               14.4
+       156             20.8         45.4        29.3              29.0              29.3              21.1          43.7         14.5              11.7          21.0         13.0               13.0               12.9
+
+--- tv_roi_err_pct (median) by tv_dev ---
+method  imputed_fourier  imputed_k13  imputed_k4  imputed_k4_seed2  imputed_k4_seed3  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4  observed_k4_seed2  observed_k4_seed3
+tv_dev                                                                                                                                                                                                              
+0.00              -0.38        25.89        2.49              2.80              3.13             -0.49         26.44          NaN             -0.53         27.91         3.13               2.50               2.49
+0.15               1.20        28.37        3.89              3.55              3.97             -1.18         26.61        -5.73              1.73         27.71         2.55               2.96               2.94
+0.40               0.44        27.27        1.23              1.25              1.49             -2.03         26.62         2.42              1.31         17.17         2.33               2.08               2.62
+0.80               3.18        34.93       -0.07             -0.88             -1.10              2.41         36.20         0.31             -1.19         10.63         0.77               0.84               0.86
+
+--- dig_roi_abs_err_pct (median) by tv_dev ---
+method  imputed_fourier  imputed_k13  imputed_k4  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4
+tv_dev                                                                                                                                    
+0.00               9.31        11.81        8.67              9.66         12.58          NaN              9.36         11.74         8.67
+0.15               9.39        11.66        8.43              9.75         13.44        34.89              9.42         11.29         8.14
+0.40               9.22        11.68        9.02              9.50         12.25        37.40              9.06         11.93         8.67
+0.80               8.95        12.00        8.22              9.09         13.73        32.82              9.06         12.71         8.33
+
+--- ooh_roi_abs_err_pct (median) by tv_dev ---
+method  imputed_fourier  imputed_k13  imputed_k4  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4
+tv_dev                                                                                                                                    
+0.00              11.05        16.85       14.15             10.70         15.74          NaN             10.90         16.44        14.06
+0.15              11.86        17.99       14.55             10.34         17.85        85.87             12.05         18.08        14.49
+0.40              12.06        17.63       14.60             11.48         16.86        77.30             11.65         18.64        15.34
+0.80              11.20        19.31       14.81             10.14         17.67        72.60             11.03         20.49        13.02
+
+--- tv_cover90_ols (mean) by tv_dev ---
+method  imputed_fourier  imputed_k13  imputed_k4  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4
+tv_dev                                                                                                                                    
+0.00               0.28         0.10        0.24              0.25          0.14          NaN              0.27          0.10         0.24
+0.15               0.22         0.15        0.26              0.29          0.19         0.39              0.26          0.14         0.28
+0.40               0.22         0.16        0.24              0.28          0.20         0.36              0.27          0.16         0.31
+0.80               0.27         0.14        0.23              0.28          0.15         0.38              0.32          0.20         0.36
+
+--- tv_cover90_cluster (mean) by tv_dev ---
+method  imputed_fourier  imputed_k13  imputed_k4  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4
+tv_dev                                                                                                                                    
+0.00               0.32         0.17        0.22              0.24          0.14          NaN              0.32          0.17         0.22
+0.15               0.27         0.20        0.24              0.28          0.20         0.38              0.30          0.18         0.27
+0.40               0.28         0.23        0.22              0.26          0.20         0.36              0.32          0.21         0.30
+0.80               0.30         0.18        0.21              0.26          0.15         0.38              0.36          0.24         0.35
+
+--- tv_se_rel_ols (median) by tv_dev ---
+method  imputed_fourier  imputed_k13  imputed_k4  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4
+tv_dev                                                                                                                                    
+0.00               5.94         7.45        7.92              6.00          9.12          NaN              5.92          7.45         7.94
+0.15               6.31         8.04        8.15              6.45          9.69        29.23              6.13          7.67         7.87
+0.40               6.27         8.13        7.68              6.27          9.66        12.79              5.62          6.41         7.06
+0.80               6.36         8.15        8.35              6.85          9.64         6.86              4.74          5.30         5.42
+
+--- regret_pct (mean) by tv_dev ---
+method  imputed_fourier  imputed_k13  imputed_k4  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4
+tv_dev                                                                                                                                    
+0.00               0.41         0.80        0.42              0.74          1.18          NaN              0.43          0.84         0.42
+0.15               0.46         0.66        0.41              0.78          1.07         1.23              0.45          0.62         0.38
+0.40               0.41         0.75        0.52              0.75          1.10         0.97              0.34          0.52         0.29
+0.80               0.46         0.92        0.58              0.77          1.29         0.71              0.31          0.44         0.20
+
+--- promise_gap_pct (mean) by tv_dev ---
+method  imputed_fourier  imputed_k13  imputed_k4  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4
+tv_dev                                                                                                                                    
+0.00               0.80         2.16        1.03              1.59          3.05          NaN              0.79          2.21         1.02
+0.15               0.66         1.92        0.91              1.09          2.45         3.98              0.63          1.66         0.84
+0.40               0.78         1.92        1.18              1.34          2.64         3.16              0.60          1.17         0.68
+0.80               0.75         2.04        1.22              1.55          2.74         2.61              0.53          0.86         0.46
+
+--- identified (mean) by tv_dev ---
+method  imputed_fe  imputed_fourier  imputed_k13  imputed_k4  imputed_k4_seed2  imputed_k4_seed3  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4  observed_k4_seed2  observed_k4_seed3
+tv_dev                                                                                                                                                                                                                          
+0.00           0.0              1.0          1.0         1.0               1.0               1.0               1.0           1.0          0.0               1.0           1.0          1.0                1.0                1.0
+0.15           0.0              1.0          1.0         1.0               1.0               1.0               1.0           1.0          1.0               1.0           1.0          1.0                1.0                1.0
+0.40           0.0              1.0          1.0         1.0               1.0               1.0               1.0           1.0          1.0               1.0           1.0          1.0                1.0                1.0
+0.80           0.0              1.0          1.0         1.0               1.0               1.0               1.0           1.0          1.0               1.0           1.0          1.0                1.0                1.0
+
+=== Stress conditions: median |TV ROI error| (%) ===
+method                            imputed_fourier  imputed_k13  imputed_k4  imputed_k4_seed2  imputed_k4_seed3  national_fourier  national_k13  observed_fe  observed_fourier  observed_k13  observed_k4  observed_k4_seed2  observed_k4_seed3
+cond                      tv_dev                                                                                                                                                                                                              
+deep_saturation           0.15               20.4         54.3        33.8              33.8              34.7              20.5          47.1         93.4              21.1          46.1         33.3               33.2               33.4
+                          0.40               25.2         45.7        27.1              26.9              27.1              20.8          45.6         39.2              19.1          36.8         26.4               26.1               26.2
+delayed_adstock_tv        0.15               28.5         49.0        56.0              57.0              54.4              23.4          46.2         60.1              27.5          45.8         54.4               53.0               57.6
+                          0.40               24.1         50.8        54.8              55.8              58.3              22.2          48.5         34.8              20.3          44.2         39.6               39.3               39.6
+demand_timed_tv           0.15               15.7         30.0        26.2              25.2              25.2              15.0          26.6         62.6              14.5          28.2         23.9               23.9               23.6
+                          0.40               19.8         27.3        28.4              29.0              28.4              16.3          32.5         30.5              16.4          21.9         17.2               17.2               17.3
+few_regions_12            0.15               20.4         41.0        39.4              40.1              40.8              20.2          39.3         92.4              18.7          42.5         39.3               39.3               39.4
+                          0.40               20.6         45.1        33.9              34.8              33.9              18.3          35.0         46.7              19.5          35.7         29.4               30.0               30.7
+high_noise                0.15               25.3         48.5        38.1              38.3              38.9              24.1          45.7         77.7              23.4          47.5         34.1               34.5               32.0
+                          0.40               27.5         44.2        39.0              39.4              39.7              22.8          47.4         44.2              21.7          42.7         34.1               33.7               34.3
+many_regions_80           0.15               19.2         38.2        23.2              23.4              23.3              17.4          37.0         43.5              19.2          35.0         19.7               19.9               19.7
+                          0.40               17.5         42.4        23.3              23.0              23.0              17.5          37.9         22.5              14.8          28.3         15.7               15.7               15.7
+no_demand_shock           0.15               11.0         45.3        18.9              19.5              19.0              11.9          38.5         65.6              10.4          45.0         16.7               16.7               16.7
+                          0.40               11.4         35.2        21.0              21.1              20.4              10.0          37.0         29.6              10.1          26.3         16.2               16.2               16.2
+real_regional_delivery    0.15               18.9         42.1        28.2              28.2              28.2              17.4          37.5         57.7              17.9          34.9         27.8               27.8               28.1
+                          0.40               20.8         46.8        28.3              28.3              28.4              18.4          40.9         22.2              13.5          30.8         17.2               17.6               17.6
+s_shaped_tv               0.15                9.0         14.5        10.5              10.5              10.5               7.4          12.5         19.8               9.7          12.7          9.7                9.7                9.6
+                          0.40                8.3         12.5        11.5              11.4              11.5               7.1          12.3         11.4               6.3           8.0          7.8                7.8                7.9
+shallow_saturation        0.15               15.3         32.2        25.3              25.2              25.3              15.4          31.3         56.6              16.7          28.3         22.9               23.1               23.0
+                          0.40               19.1         30.0        25.8              26.4              25.8              19.5          27.8         24.4              14.3          20.0         14.5               14.5               14.5
+strong_heterogeneity      0.15               20.8         46.2        27.5              27.6              27.9              17.3          37.1         66.9              18.7          41.4         29.3               29.3               29.3
+                          0.40               18.8         43.3        27.6              27.6              27.6              16.2          34.3         37.9              16.7          34.5         24.0               24.0               24.0
+strong_search_endogeneity 0.15               15.5         36.3        21.7              21.7              21.8              14.0          36.8         66.1              16.0          32.4         23.1               23.1               23.1
+                          0.40               19.4         40.1        23.1              23.7              24.2              17.5          44.1         31.3              15.7          30.6         17.8               17.8               17.8
+time_varying_tv           0.15               25.0         59.8        33.3              32.5              33.5              22.2          48.2         59.9              24.9          58.9         35.0               34.6               34.9
+                          0.40               22.4         48.8        31.7              31.4              31.4              21.1          44.7         33.9              17.3          33.3         21.8               22.6               22.2
+two_national_channels     0.15               19.0         37.7        29.2              29.3              29.3              16.2          41.0         58.0              17.9          31.5         25.0               25.5               25.0
+                          0.40               17.6         41.1        29.9              29.9              29.1              20.7          38.2         27.6              17.3          29.8         21.5               21.5               21.5
+
+=== Pre-registered rules: main study ===
+[PASS] H1 imputed + week FE never identified: identified rate 0.000
+[FAIL] H2 accuracy [dev 0.15]: median |TV err| imputed_k4 30.4% vs observed_k4 26.7% (x1.14)
+[FAIL] H3 fragility [dev 0.15]: median spread across time specs imputed 67.0pp vs observed 59.0pp
+[PASS] H4 false precision [dev 0.15]: imputed coverage OLS 0.26, clustered 0.24; observed OLS 0.28, clustered 0.27
+[FAIL] H5 decisions [dev 0.15]: regret imputed 0.408 vs observed 0.384; promise gap 0.91 vs 0.84
+[PASS] H6 national benchmark [dev 0.15]: national_fourier 19.4% vs imputed_k4 30.4% (national_k13 38.0%)
+[PASS] H2 accuracy [dev 0.4]: median |TV err| imputed_k4 32.4% vs observed_k4 20.4% (x1.59)
+[FAIL] H3 fragility [dev 0.4]: median spread across time specs imputed 76.1pp vs observed 39.6pp
+[PASS] H4 false precision [dev 0.4]: imputed coverage OLS 0.24, clustered 0.22; observed OLS 0.31, clustered 0.30
+[PASS] H5 decisions [dev 0.4]: regret imputed 0.519 vs observed 0.289; promise gap 1.18 vs 0.68
+[PASS] H6 national benchmark [dev 0.4]: national_fourier 20.6% vs imputed_k4 32.4% (national_k13 36.9%)
+[PASS] H2 accuracy [dev 0.8]: median |TV err| imputed_k4 33.0% vs observed_k4 13.3% (x2.48)
+[PASS] H3 fragility [dev 0.8]: median spread across time specs imputed 76.1pp vs observed 22.6pp
+[PASS] H4 false precision [dev 0.8]: imputed coverage OLS 0.23, clustered 0.21; observed OLS 0.36, clustered 0.35
+[PASS] H5 decisions [dev 0.8]: regret imputed 0.581 vs observed 0.203; promise gap 1.22 vs 0.46
+[PASS] H6 national benchmark [dev 0.8]: national_fourier 21.0% vs imputed_k4 33.0% (national_k13 44.8%)
+[PASS] H7 robustness: H2 direction in 14/14, H3 direction in 14/14 stress conditions
+[PASS] H8 stability: median |seed change| in TV ROI error: imputed 0.02pp, observed 0.02pp
+
+=== Pre-registered practitioner rule (geography check) ===
+[PASS] Rule accuracy [core tv_dev>0]: median |TV err| rule 20.8% vs always-imputed 31.8% vs always-national 20.5%
+[PASS] Rule sensitivity [core tv_dev>0]: flags 95% of reps with imputed error > 25% (n=710)
+[FAIL] Rule false flags [core tv_dev>0]: flags 64% of reps with imputed error < 10% (n=224)
+   overall flag rate 85%
+[PASS] Rule accuracy [all conditions]: median |TV err| rule 18.1% vs always-imputed 28.4% vs always-national 17.4%
+[PASS] Rule sensitivity [all conditions]: flags 95% of reps with imputed error > 25% (n=3714)
+[FAIL] Rule false flags [all conditions]: flags 60% of reps with imputed error < 10% (n=1461)
+   overall flag rate 82%
+Rule decision value [core tv_dev>0] (mean regret, % of media response): rule 0.689, always-imputed 0.502, always-national 0.768, observed geo (benchmark) 0.292
+
+=== EXPLORATORY rule v2 (tuned on even reps, tested on odd reps; all tv_dev>0 conditions) ===
+selected for accuracy on tuning half: OR spread>0.1 gap>0.1; selected for budget regret: AND spread>1.0 gap>0.75
+  TEST pre-registered rule (OR 0.25/0.25)     median|err|  18.6%  regret 0.660  flag rate   82%  harmful flags 23.1%  catches   95% of imputed errors >25%
+  TEST rule v2-accuracy (OR 0.1/0.1)          median|err|  17.9%  regret 0.718  flag rate   97%  harmful flags 26.6%  catches  100% of imputed errors >25%
+  TEST rule v2-budget (AND 1.0/0.75)          median|err|  26.5%  regret 0.467  flag rate   11%  harmful flags  2.8%  catches   18% of imputed errors >25%
+  TEST always imputed                         median|err|  28.6%  regret 0.481  flag rate    0%  harmful flags  0.0%  catches    0% of imputed errors >25%
+  TEST always national                        median|err|  17.9%  regret 0.733  flag rate  100%  harmful flags 26.9%  catches  100% of imputed errors >25%
+  TEST average of imputed and national        median|err|  19.3%  regret nan  flag rate  100%  harmful flags 15.7%  catches  100% of imputed errors >25%
+  TEST split: national ROI, geo budget        median|err|  17.9%  regret 0.481  flag rate  nan%  harmful flags  nan%  catches  nan% of imputed errors >25%
+
+Exploratory threshold curve (core, tv_dev>0):
+  threshold 0.10: flag rate 98%, median |TV err| 20.5%
+  threshold 0.15: flag rate 94%, median |TV err| 20.6%
+  threshold 0.20: flag rate 90%, median |TV err| 20.6%
+  threshold 0.25: flag rate 85%, median |TV err| 20.8%
+  threshold 0.30: flag rate 80%, median |TV err| 21.2%
+  threshold 0.40: flag rate 73%, median |TV err| 21.5%
+  threshold 0.50: flag rate 64%, median |TV err| 22.4%
+
+=== Meridian experiment ===
+fits ok: {'imputed_aks': 1.0, 'imputed_k26': 1.0, 'imputed_k26_priorhigh': 1.0, 'imputed_k26_priorlow': 1.0, 'imputed_k8': 1.0, 'national_default': 1.0, 'observed_default': 1.0, 'observed_k26': 1.0, 'observed_k26_priorhigh': 1.0, 'observed_k26_priorlow': 1.0, 'observed_k8': 1.0}
+R-hat < 1.1 share: {'imputed_aks': 0.95, 'imputed_k26': 0.98, 'imputed_k26_priorhigh': 1.0, 'imputed_k26_priorlow': 1.0, 'imputed_k8': 1.0, 'national_default': 1.0, 'observed_default': 0.45, 'observed_k26': 0.98, 'observed_k26_priorhigh': 1.0, 'observed_k26_priorlow': 0.98, 'observed_k8': 0.98}
+method  imputed_aks  imputed_k26  imputed_k26_priorhigh  imputed_k26_priorlow  imputed_k8  national_default  observed_default  observed_k26  observed_k26_priorhigh  observed_k26_priorlow  observed_k8
+tv_dev                                                                                                                                                                                                 
+0.15           50.0         19.6                   22.0                  18.3        42.0              24.9              47.8          13.5                    20.4                   18.5         42.1
+0.40           41.9         17.6                   15.1                  20.2        25.1              22.2              20.3          16.5                    14.9                   15.9         20.5
+method  imputed_aks  imputed_k26  imputed_k26_priorhigh  imputed_k26_priorlow  imputed_k8  national_default  observed_default  observed_k26  observed_k26_priorhigh  observed_k26_priorlow  observed_k8
+tv_dev                                                                                                                                                                                                 
+0.15            0.4         0.70                   0.80                   0.7         0.2              0.70              0.35          0.70                     0.8                   0.75         0.20
+0.40            0.5         0.75                   0.85                   0.6         0.3              0.65              0.60          0.65                     0.7                   0.55         0.45
+search ROI |err| (contamination):
+method  imputed_aks  imputed_k26  imputed_k26_priorhigh  imputed_k26_priorlow  imputed_k8  national_default  observed_default  observed_k26  observed_k26_priorhigh  observed_k26_priorlow  observed_k8
+tv_dev                                                                                                                                                                                                 
+0.15           14.5          8.4                    8.8                   8.3        12.9              17.1               8.1           8.5                     8.7                    8.4         12.9
+0.40           19.7         12.6                   10.7                  12.2        14.2              19.9              24.9          11.8                    10.3                   11.6         14.9
+[PASS] M1 Meridian refuses imputed TV at default knots: refused in 100% of 40 datasets
+[FAIL] M2 accuracy: median |TV err| imputed_k26 17.8% vs observed_k26 16.4%
+[FAIL] M3 prior pull: posterior shift low->high prior: imputed 21.9% vs observed 15.5% of true ROI
+[FAIL] M4 knot sensitivity (as pre-registered: observed default vs 26): knot change moves TV ROI: imputed 24.5% vs observed 23.7%
+[FAIL] M4b knot sensitivity, like-for-like 26 vs 8 knots: imputed 24.5% vs observed 21.3% of true ROI
+observed_k8 median |TV err|: 25.8 % ; imputed_k8: 32.1 %
+[FAIL] M5 coverage: 90% CrI coverage imputed 0.72 vs observed 0.68
+
+=== Empirical application (Meridian, public 26-region panel) ===
+refused/failed fits: {('media_share', 'Affiliate_Impressions', 'knots_None'): 1, ('media_share', 'Facebook_Impressions', 'knots_None'): 1, ('media_share', 'Google_Impressions', 'knots_None'): 1, ('media_share', 'Paid_Views', 'knots_None'): 1, ('sales_share', 'Affiliate_Impressions', 'knots_None'): 1, ('sales_share', 'Facebook_Impressions', 'knots_None'): 1, ('sales_share', 'Google_Impressions', 'knots_None'): 1, ('sales_share', 'Paid_Views', 'knots_None'): 1}
+
+size proxy: media_share
+              channel  obs_weekly  obs_28  imp_28  obs_8  imp_8  ratio_28  ratio_8
+Affiliate_Impressions       0.888   1.435   3.939  0.817  0.821     2.745    1.006
+ Facebook_Impressions       0.120   0.193   0.175  0.343  0.334     0.907    0.972
+   Google_Impressions       0.033   0.039   0.033  0.155  0.175     0.843    1.127
+           Paid_Views       9.730   5.279  12.612  0.299  0.208     2.389    0.695
+max R-hat by fit: {('Affiliate_Impressions', 'knots_28'): 1.01, ('Affiliate_Impressions', 'knots_8'): 1.01, ('Facebook_Impressions', 'knots_28'): 1.06, ('Facebook_Impressions', 'knots_8'): 1.07, ('Google_Impressions', 'knots_28'): 1.02, ('Google_Impressions', 'knots_8'): 1.02, ('Paid_Views', 'knots_28'): 1.06, ('Paid_Views', 'knots_8'): 1.04, ('none', 'knots_28'): 1.04, ('none', 'knots_8'): 1.0, ('none', 'knots_None'): 1.06}
+
+size proxy: sales_share
+              channel  obs_weekly  obs_28  imp_28  obs_8  imp_8  ratio_28  ratio_8
+Affiliate_Impressions       1.357   1.924   3.891  1.982  3.207     2.023    1.618
+ Facebook_Impressions       0.208   0.404   0.597  0.325  0.328     1.478    1.011
+   Google_Impressions       0.018   0.022   0.234  0.152  0.196    10.452    1.290
+           Paid_Views       1.102   0.360   5.640  0.110  0.090    15.676    0.826
+max R-hat by fit: {('Affiliate_Impressions', 'knots_28'): 1.01, ('Affiliate_Impressions', 'knots_8'): 1.01, ('Facebook_Impressions', 'knots_28'): 1.0, ('Facebook_Impressions', 'knots_8'): 1.05, ('Google_Impressions', 'knots_28'): 1.01, ('Google_Impressions', 'knots_8'): 1.0, ('Paid_Views', 'knots_28'): 3.15, ('Paid_Views', 'knots_8'): 1.01, ('none', 'knots_28'): 1.0, ('none', 'knots_8'): 1.03, ('none', 'knots_None'): 1.32}
