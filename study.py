@@ -65,14 +65,14 @@ def one(r, scen):
     fits = {}
     for lab, spec in TIME.items():
         B = time_basis(w, spec); R = gc.resid_op(G, T, B, w["Zgeo"])
-        fits[f"observed_{lab}"] = gc.fit(Xobs, w["Y"], R, r)
-        record(f"observed_{lab}", fits[f"observed_{lab}"], Xobs)
-        hv = np.stack([R(gc.adstock(Ximp[k], 0.5)) for k in nat_idx])
-        if np.max(np.abs(hv)) < 1e-9 * max(np.abs(Ximp[0]).max(), 1e-12):   # imputed media absorbed by time effects
-            record(f"imputed_{lab}", None, Ximp)
-        else:
-            fits[f"imputed_{lab}"] = gc.fit(Ximp, w["Y"], R, r)
-            record(f"imputed_{lab}", fits[f"imputed_{lab}"], Ximp)
+        for arm, X in (("observed", Xobs), ("imputed", Ximp)):
+            # v2: the same identification check for both arms (a national channel whose regional
+            # exposure is exactly proportional to population is absorbed by week effects)
+            if not all(gc.identified(X, R, k) for k in nat_idx):
+                record(f"{arm}_{lab}", None, X)
+            else:
+                fits[f"{arm}_{lab}"] = gc.fit(X, w["Y"], R, r)
+                record(f"{arm}_{lab}", fits[f"{arm}_{lab}"], X)
     # stability: imputed_k4 and observed_k4 refit from fresh optimiser starts
     R4 = gc.resid_op(G, T, time_basis(w, 4), w["Zgeo"])
     for lab, X in (("imputed_k4", Ximp), ("observed_k4", Xobs)):
@@ -89,12 +89,12 @@ def one(r, scen):
     for lab, B in (("national_fourier", np.column_stack([tt, gc.fourier(T, 3), w["Znat"], zN])),
                    ("national_k13", np.column_stack([gc.hat_basis(T, 13), w["Znat"], zN]))):
         RN = gc.resid_op(1, T, B, None); f = gc.fit(XN, yN, RN, r)
-        # national model evaluated on the regional world: same national-level curves applied per capita
-        f_geo = dict(f, H=np.stack([gc.hill(gc.adstock(Xobs[k], f["d"][k]), f["ec"][k], f["slope"][k]) for k in range(K)]))
         roiN = f["beta"] * np.array([f["H"][k].sum() / XN[k].sum() for k in range(K)])
         seo = f["se_ols"] * roiN / np.maximum(f["beta"], 1e-12); sec = f["se_cl"] * roiN / np.maximum(f["beta"], 1e-12)
-        m = gc.best_mix(lambda mm: gc.model_value(f_geo, Xobs, pop, mm), wk); v = gc.true_value(w, m)
-        promised = gc.model_value(f_geo, Xobs, pop, m) - gc.model_value(f_geo, Xobs, pop, np.ones(K))
+        # v2: the national model plans with national data only (it never sees regional delivery);
+        # the plan (channel multipliers) is then scored on the true regional response
+        m = gc.best_mix(lambda mm: gc.model_value(f, XN, popN, mm), wk); v = gc.true_value(w, m)
+        promised = gc.model_value(f, XN, popN, m) - gc.model_value(f, XN, popN, np.ones(K))
         out[lab] = dict(identified=1.0, tv_roi_err_pct=100 * (roiN[0] / rt[0] - 1), tv_roi_abs_err_pct=100 * abs(roiN[0] / rt[0] - 1),
                         tv_roi_hat=roiN[0], tv_roi_true=rt[0], ooh_roi_abs_err_pct=100 * abs(roiN[1] / rt[1] - 1),
                         dig_roi_abs_err_pct=100 * np.mean(np.abs(roiN[2:] / rt[2:] - 1)),

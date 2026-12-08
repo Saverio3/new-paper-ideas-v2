@@ -88,6 +88,14 @@ def main_study(path):
         rule(f"Rule sensitivity [{scope}]", big.flag.mean() >= 0.7, f"flags {100*big.flag.mean():.0f}% of reps with imputed error > 25% (n={len(big)})")
         rule(f"Rule false flags [{scope}]", small.flag.mean() <= 0.5, f"flags {100*small.flag.mean():.0f}% of reps with imputed error < 10% (n={len(small)})")
         print(f"   overall flag rate {100*X.flag.mean():.0f}%")
+    # v2 addition: decision value of the pre-registered rule (plan of the model it selects)
+    G = d.pivot_table(index=["scenario", "rep"], columns="method", values="regret_pct", aggfunc="first")
+    W["reg_imp"], W["reg_nat"], W["reg_obs"] = G["imputed_k4"], G["national_fourier"], G["observed_k4"]
+    W["reg_rule"] = np.where(W.flag, W.reg_nat, W.reg_imp)
+    X = W[(W.cond == "core") & (W.tv_dev > 0)]
+    print(f"Rule decision value [core tv_dev>0] (mean regret, % of media response): rule {X.reg_rule.mean():.3f}, "
+          f"always-imputed {X.reg_imp.mean():.3f}, always-national {X.reg_nat.mean():.3f}, observed geo (benchmark) {X.reg_obs.mean():.3f}")
+    rule_v2(W)
     print("\nExploratory threshold curve (core, tv_dev>0):")
     X = W[(W.cond == "core") & (W.tv_dev > 0)]
     for th in (0.10, 0.15, 0.20, 0.25, 0.30, 0.40, 0.50):
@@ -96,6 +104,72 @@ def main_study(path):
         e = 100 * (np.where(f, X.national_fourier, X.imputed_k4) / X.tv_roi_true - 1)
         print(f"  threshold {th:.2f}: flag rate {100*f.mean():.0f}%, median |TV err| {np.median(np.abs(e)):.1f}%")
     return R
+
+
+def rule_v2(W):
+    """EXPLORATORY (added after the first full run; see DEVIATIONS.md). Candidate rules are tuned on
+    even-numbered replications and evaluated only on odd-numbered ones. Objective fixed in advance:
+    lowest median |TV ROI error| on the tuning half. A flag is 'harmful' when switching to the national
+    estimate made the error worse by more than 5 points (the cost that matters, unlike a bare false flag)."""
+    X = W[W.tv_dev > 0].copy()
+    med3 = pd.concat([X.imputed_k4, X.imputed_k13, X.imputed_fourier], axis=1).median(1).abs()
+    X["s"] = (X.frag_imp / 100 * X.tv_roi_true) / med3                      # relative spread across trends
+    X["g"] = (X.imputed_k4 - X.national_fourier).abs() / X.national_fourier.abs()   # geo-national gap
+    X["avg_hat"] = 0.5 * (X.imputed_k4 + X.national_fourier)
+    rep = X.index.get_level_values("rep"); tune, test = X[rep % 2 == 0], X[rep % 2 == 1]
+    grid = [0.1, 0.25, 0.5, 0.75, 1.0, 1.5]
+
+    def evaluate(D, kind, a=None, b=None):
+        if kind == "always_imputed": flag = np.zeros(len(D), bool); hat = D.imputed_k4
+        elif kind == "always_national": flag = np.ones(len(D), bool); hat = D.national_fourier
+        elif kind == "average": flag = np.ones(len(D), bool); hat = D.avg_hat
+        elif kind == "split":            # report TV ROI from the national model, set the budget with the geo model
+            err = 100 * np.abs(D.national_fourier / D.tv_roi_true - 1)
+            return dict(median_err=np.median(err), mean_regret=D.reg_imp.mean(), flag_rate=np.nan, harmful_flags=np.nan, catch_big=np.nan)
+        else:
+            flag = ((D.s > a) | (D.g > b)) if kind == "OR" else ((D.s > a) & (D.g > b)) if kind == "AND" else (D.g > b)
+            flag = flag.values; hat = np.where(flag, D.national_fourier, D.imputed_k4)
+        err = 100 * np.abs(np.asarray(hat) / D.tv_roi_true - 1)
+        reg = np.where(flag, D.reg_nat, D.reg_imp) if kind != "average" else np.nan * np.ones(len(D))
+        harmful = flag & (err > D.err_imp.values + 5)
+        return dict(median_err=np.median(err), mean_regret=np.nanmean(reg), flag_rate=100 * flag.mean(),
+                    harmful_flags=100 * harmful.mean(), catch_big=100 * flag[D.err_imp.values > 25].mean() if (D.err_imp > 25).any() else np.nan)
+    cands = [("always_imputed", None, None), ("always_national", None, None), ("average", None, None)]
+    cands += [("OR", a, b) for a in grid for b in grid] + [("AND", a, b) for a in grid for b in grid] + [("GAP", None, b) for b in grid]
+    res = [(k, a, b, evaluate(tune, k, a, b)) for k, a, b in cands]
+    rules = [x for x in res if x[0] in ("OR", "AND", "GAP")]
+    best = min(rules, key=lambda x: x[3]["median_err"])
+    best_r = min(rules, key=lambda x: x[3]["mean_regret"])
+    print("\n=== EXPLORATORY rule v2 (tuned on even reps, tested on odd reps; all tv_dev>0 conditions) ===")
+    print(f"selected for accuracy on tuning half: {best[0]} spread>{best[1]} gap>{best[2]}; selected for budget regret: {best_r[0]} spread>{best_r[1]} gap>{best_r[2]}")
+    for name, k, a, b in [("pre-registered rule (OR 0.25/0.25)", "OR", 0.25, 0.25),
+                          (f"rule v2-accuracy ({best[0]} {best[1]}/{best[2]})", best[0], best[1], best[2]),
+                          (f"rule v2-budget ({best_r[0]} {best_r[1]}/{best_r[2]})", best_r[0], best_r[1], best_r[2]),
+                          ("always imputed", "always_imputed", None, None), ("always national", "always_national", None, None),
+                          ("average of imputed and national", "average", None, None),
+                          ("split: national ROI, geo budget", "split", None, None)]:
+        e = evaluate(test, k, a, b)
+        print(f"  TEST {name:38s} median|err| {e['median_err']:5.1f}%  regret {e['mean_regret']:.3f}  flag rate {e['flag_rate']:4.0f}%  "
+              f"harmful flags {e['harmful_flags']:4.1f}%  catches {e['catch_big']:4.0f}% of imputed errors >25%")
+
+
+def real_data(path):
+    r = pd.read_csv(path, keep_default_na=False, na_values=[""])
+    print("\n=== Empirical application (Meridian, public 26-region panel) ===")
+    ok = r[r.channel != "ALL"]
+    if "error" in r: print("refused/failed fits:", r[r.channel == "ALL"].groupby(["proxy", "hidden", "time"]).size().to_dict() if "proxy" in r else len(r[r.channel == "ALL"]))
+    for px, D in ok.groupby("proxy") if "proxy" in ok else [("sales_share", ok)]:
+        print(f"\nsize proxy: {px}")
+        rows = []
+        for ch in sorted(set(D.channel)):
+            if ch == "Email_Impressions": continue
+            g = lambda h, t: D[(D.hidden == h) & (D.time == t) & (D.channel == ch)].response_per_unit
+            v = {t: (g("none", t).iloc[0] if len(g("none", t)) else np.nan) for t in ("knots_None", "knots_28", "knots_8")}
+            iv = {t: (g(ch, t).iloc[0] if len(g(ch, t)) else np.nan) for t in ("knots_28", "knots_8")}
+            rows.append(dict(channel=ch, obs_weekly=v["knots_None"], obs_28=v["knots_28"], imp_28=iv["knots_28"], obs_8=v["knots_8"], imp_8=iv["knots_8"],
+                             ratio_28=iv["knots_28"] / v["knots_28"], ratio_8=iv["knots_8"] / v["knots_8"]))
+        print(pd.DataFrame(rows).round(3).to_string(index=False))
+        if "rhat_max" in D: print("max R-hat by fit:", D.groupby(["hidden", "time"]).rhat_max.max().round(2).to_dict())
 
 
 def meridian(path):
@@ -108,14 +182,19 @@ def meridian(path):
     print(ok.pivot_table(index="tv_dev", columns="method", values="tv_cover90", aggfunc="mean").round(2))
     print("search ROI |err| (contamination):"); print(ok.pivot_table(index="tv_dev", columns="method", values="search_err_pct", aggfunc=lambda x: np.median(np.abs(x))).round(1))
     P = ok.pivot_table(index="task", columns="method", values="tv_roi_hat"); tr = ok.groupby("task").tv_roi_true.first()
-    rule("M1 Meridian refuses imputed TV at default knots", (m.imputed_default_knots == "refused").mean() > 0.99,
-         f"refused in {100*(m.groupby('task').imputed_default_knots.first()=='refused').mean():.0f}% of datasets")
+    gd = m[m.imputed_default_knots != "not_rechecked"].groupby("task").imputed_default_knots.first()
+    rule("M1 Meridian refuses imputed TV at default knots", (gd == "refused").mean() > 0.99,
+         f"refused in {100*(gd=='refused').mean():.0f}% of {len(gd)} datasets")
     ei, eo = np.median(np.abs(P.imputed_k26 / tr - 1)), np.median(np.abs(P.observed_k26 / tr - 1))
     rule("M2 accuracy", ei >= 1.5 * eo, f"median |TV err| imputed_k26 {100*ei:.1f}% vs observed_k26 {100*eo:.1f}%")
     pi = np.median((P.imputed_k26_priorhigh - P.imputed_k26_priorlow) / tr); po = np.median((P.observed_k26_priorhigh - P.observed_k26_priorlow) / tr)
     rule("M3 prior pull", pi >= 2 * po, f"posterior shift low->high prior: imputed {100*pi:.1f}% vs observed {100*po:.1f}% of true ROI")
     ki = np.median(np.abs(P.imputed_k26 - P.imputed_k8) / tr); ko = np.median(np.abs(P.observed_default - P.observed_k26) / tr)
-    rule("M4 knot sensitivity", ki >= 2 * ko, f"knot change moves TV ROI: imputed {100*ki:.1f}% vs observed {100*ko:.1f}%")
+    rule("M4 knot sensitivity (as pre-registered: observed default vs 26)", ki >= 2 * ko, f"knot change moves TV ROI: imputed {100*ki:.1f}% vs observed {100*ko:.1f}%")
+    if "observed_k8" in P:   # v2 like-for-like comparison (26 vs 8 knots in both arms)
+        ko8 = np.median(np.abs(P.observed_k26 - P.observed_k8) / tr)
+        rule("M4b knot sensitivity, like-for-like 26 vs 8 knots", ki >= 2 * ko8, f"imputed {100*ki:.1f}% vs observed {100*ko8:.1f}% of true ROI")
+        print("observed_k8 median |TV err|:", round(100 * np.median(np.abs(P.observed_k8 / tr - 1)), 1), "% ; imputed_k8:", round(100 * np.median(np.abs(P.imputed_k8 / tr - 1)), 1), "%")
     ci, co = ok[ok.method == "imputed_k26"].tv_cover90.mean(), ok[ok.method == "observed_k26"].tv_cover90.mean()
     rule("M5 coverage", ci < co, f"90% CrI coverage imputed {ci:.2f} vs observed {co:.2f}")
 
@@ -123,3 +202,4 @@ def meridian(path):
 if __name__ == "__main__":
     main_study(sys.argv[1] if len(sys.argv) > 1 else "results/main/raw.csv")
     if len(sys.argv) > 2: meridian(sys.argv[2])
+    if len(sys.argv) > 3: real_data(sys.argv[3])

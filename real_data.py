@@ -15,11 +15,17 @@ import gt_core as gc
 CHN = ["Paid_Views", "Google_Impressions", "Facebook_Impressions", "Affiliate_Impressions", "Email_Impressions"]
 
 
-def load():
+def load(proxy="sales_share"):
+    """proxy: 'sales_share' (region's share of total sales; uses outcome information) or
+    'media_share' (v2: average share of all media units across channels; does not use sales)."""
     d = pd.read_csv(gc.DATA / "sample_media_spend_geo.csv"); d["w"] = pd.to_datetime(d.Calendar_Week, format="%m/%d/%Y")
     piv = {c: d.pivot_table(index="Division", columns="w", values=c).fillna(0).sort_index() for c in CHN + ["Sales"]}
     regions = piv["Sales"].index; weeks = piv["Sales"].columns
-    share = piv["Sales"].sum(1) / piv["Sales"].values.sum(); pop = (share / share.mean()).values   # population proxy
+    if proxy == "sales_share":
+        share = piv["Sales"].sum(1) / piv["Sales"].values.sum()
+    else:
+        share = sum(piv[c].sum(1) / piv[c].values.sum() for c in CHN) / len(CHN)
+    pop = (share / share.mean()).values
     Y = piv["Sales"].values / pop[:, None]
     X = np.stack([piv[c].values / pop[:, None] for c in CHN])
     return dict(Y=Y, X=X, pop=pop, regions=list(regions), weeks=weeks)
@@ -47,7 +53,7 @@ def ls_part(D, r):
     return rows
 
 
-def meridian_part(D):
+def meridian_part(D, proxy="sales_share"):
     from meridian import backend
     from meridian.data import data_frame_input_data_builder as dfb
     from meridian.model import model, spec
@@ -63,30 +69,35 @@ def meridian_part(D):
         return pd.concat(out, ignore_index=True)
     for hide in [None] + list(range(4)):
         X = D["X"] if hide is None else impute(D["X"], D["pop"], hide)
-        for kn in ([None, 28] if hide is None else [None, 28, 8]):
+        for kn in [None, 28, 8]:                                          # v2: observed 8-knot fit added
             t0 = time.time()
             try:
                 b = dfb.DataFrameInputDataBuilder(kpi_type="revenue").with_kpi(frame(X)).with_population(frame(X)).with_media(
                     frame(X), media_cols=CHN, media_spend_cols=[c + "_spend" for c in CHN], media_channels=CHN)
                 mm = model.Meridian(input_data=b.build(), model_spec=spec.ModelSpec(knots=kn))
                 mm.sample_posterior(n_chains=2, n_adapt=500, n_burnin=500, n_keep=500, seed=1)
-                roi = np.asarray(analyzer.Analyzer(mm).roi()).reshape(-1, len(CHN))
+                an = analyzer.Analyzer(mm); roi = np.asarray(an.roi()).reshape(-1, len(CHN))
+                try:
+                    rhat = float(np.nanmax(np.asarray(an.get_rhat()["roi_m"])))
+                except Exception:
+                    rhat = np.nan
                 for k, c in enumerate(CHN):
-                    rows.append(dict(engine="meridian", hidden=("none" if hide is None else CHN[hide]), time=f"knots_{kn}", channel=c,
+                    rows.append(dict(engine="meridian", proxy=proxy, rhat_max=rhat, hidden=("none" if hide is None else CHN[hide]), time=f"knots_{kn}", channel=c,
                                      response_per_unit=roi[:, k].mean(), ci_lo=np.quantile(roi[:, k], 0.05),
                                      ci_hi=np.quantile(roi[:, k], 0.95), sec=time.time() - t0))
             except Exception as e:
-                rows.append(dict(engine="meridian", hidden=("none" if hide is None else CHN[hide]), time=f"knots_{kn}",
+                rows.append(dict(engine="meridian", proxy=proxy, hidden=("none" if hide is None else CHN[hide]), time=f"knots_{kn}",
                                  channel="ALL", error=str(e)[:200]))
     return rows
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(); p.add_argument("--meridian", action="store_true"); p.add_argument("--out", type=Path, default=Path("results"))
-    a = p.parse_args(); a.out.mkdir(parents=True, exist_ok=True); D = load()
-    print("regions", D["Y"].shape[0], "weeks", D["Y"].shape[1])
+    p.add_argument("--proxy", type=str, default="sales_share", choices=["sales_share", "media_share"])
+    a = p.parse_args(); a.out.mkdir(parents=True, exist_ok=True); D = load(a.proxy)
+    print("regions", D["Y"].shape[0], "weeks", D["Y"].shape[1], "proxy", a.proxy)
     if a.meridian:
-        pd.DataFrame(meridian_part(D)).to_csv(a.out / "real_data_meridian.csv", index=False)
+        pd.DataFrame(meridian_part(D, a.proxy)).to_csv(a.out / f"real_data_meridian_{a.proxy}.csv", index=False)
     else:
         pd.DataFrame(ls_part(D, np.random.default_rng(20261206))).to_csv(a.out / "real_data_least_squares.csv", index=False)
     print("done")

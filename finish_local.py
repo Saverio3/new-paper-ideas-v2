@@ -1,4 +1,5 @@
-"""Finish the full study on your own computer when GitHub Actions minutes run out.
+"""[v1 run only: 40 chunks. The v2 workflow uses 80 chunks.]
+Finish the full study on your own computer when GitHub Actions minutes run out.
 
 1. Download the finished pieces from GitHub into ./artifacts:
        gh run download 47390604343 -R Saverio3/new-paper-ideas-v2 -D artifacts

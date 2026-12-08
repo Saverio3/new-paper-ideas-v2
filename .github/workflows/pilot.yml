@@ -1,4 +1,4 @@
-name: Geography Trap - full study
+name: Geography Trap - full study v2
 on:
   workflow_dispatch:
     inputs:
@@ -16,7 +16,7 @@ env:
 jobs:
   simulate:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 340
     strategy:
       fail-fast: false
       matrix:
@@ -33,29 +33,32 @@ jobs:
           python-version: '3.11'
           cache: pip
       - run: python -m pip install -r requirements.txt
-      - name: Main study (two chunks in parallel)
+      - name: Main study (four chunks in parallel on a 4-core runner)
         env:
           REPS: ${{ inputs.reps || '200' }}
         run: |
-          NCH=$((2*NJOBS)); A=$((2*${{ matrix.job }})); B=$((A+1))
-          python study.py --reps "$REPS" --chunk $A --nchunks $NCH --out chunks & P1=$!
-          python study.py --reps "$REPS" --chunk $B --nchunks $NCH --out chunks & P2=$!
-          wait $P1; wait $P2
+          NCH=$((4*NJOBS)); PIDS=""
+          for j in 0 1 2 3; do
+            C=$((4*${{ matrix.job }}+j))
+            python study.py --reps "$REPS" --chunk $C --nchunks $NCH --out chunks & PIDS="$PIDS $!"
+          done
+          for p in $PIDS; do wait $p; done
+          ls chunks | wc -l
       - uses: actions/upload-artifact@v4
         with:
           name: main-${{ matrix.job }}
           path: chunks/
           if-no-files-found: error
-  meridian:
+  meridian_extra:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     strategy:
       fail-fast: false
       matrix:
-        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+        job: [0, 1, 2, 3]
     env:
-      OPENBLAS_NUM_THREADS: '2'
-      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '4'
+      OMP_NUM_THREADS: '4'
     steps:
       - uses: actions/checkout@v4
         env:
@@ -68,18 +71,22 @@ jobs:
           python-version: '3.11'
           cache: pip
       - run: python -m pip install -r requirements.txt -r requirements-meridian.txt
-      - run: python meridian_study.py --chunk ${{ matrix.job }} --nchunks 20 --out mchunks
+      - run: python meridian_study.py --chunk ${{ matrix.job }} --nchunks 4 --arms observed_k8 --out mchunks
       - uses: actions/upload-artifact@v4
         with:
-          name: meridian-${{ matrix.job }}
+          name: meridian-extra-${{ matrix.job }}
           path: mchunks/
           if-no-files-found: error
   realdata:
     runs-on: ubuntu-latest
     timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        proxy: [sales_share, media_share]
     env:
-      OPENBLAS_NUM_THREADS: '2'
-      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '4'
+      OMP_NUM_THREADS: '4'
     steps:
       - uses: actions/checkout@v4
         env:
@@ -92,14 +99,14 @@ jobs:
           python-version: '3.11'
           cache: pip
       - run: python -m pip install -r requirements.txt -r requirements-meridian.txt
-      - run: python real_data.py --meridian --out rd
+      - run: python real_data.py --meridian --proxy ${{ matrix.proxy }} --out rd
       - uses: actions/upload-artifact@v4
         with:
-          name: realdata
+          name: realdata-${{ matrix.proxy }}
           path: rd/
           if-no-files-found: error
   combine:
-    needs: [simulate, meridian, realdata]
+    needs: [simulate, meridian_extra, realdata]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -120,28 +127,28 @@ jobs:
           path: chunks
       - uses: actions/download-artifact@v4
         with:
-          pattern: meridian-*
+          pattern: meridian-extra-*
           merge-multiple: true
           path: mchunks
       - uses: actions/download-artifact@v4
         with:
-          name: realdata
+          pattern: realdata-*
+          merge-multiple: true
           path: rd
-        continue-on-error: true
-      - name: Combine and apply pre-registered analysis
+      - name: Combine and analyse
         env:
           REPS: ${{ inputs.reps || '200' }}
         run: |
-          echo "main chunks: $(ls chunks | wc -l)  meridian tasks: $(ls mchunks | wc -l)"
+          echo "main chunks: $(ls chunks | wc -l) (expect 80)  meridian extra: $(ls mchunks | wc -l) (expect 40)  real data: $(ls rd | wc -l) (expect 2)"
           python study.py --reps "$REPS" --out chunks --combine results/main
           mkdir -p results/meridian results/real_data
-          python -c "import pandas as pd,glob; pd.concat([pd.read_csv(f, keep_default_na=False, na_values=['']) for f in sorted(glob.glob('mchunks/*.csv'))]).to_csv('results/meridian/meridian.csv', index=False)"
-          cp rd/*.csv results/real_data/ 2>/dev/null || echo "no real-data output"
-          python analyse.py results/main/raw.csv results/meridian/meridian.csv | tee results/verdict.txt
+          python -c "import pandas as pd,glob; kw=dict(keep_default_na=False, na_values=['']); pd.concat([pd.read_csv('results_v1/meridian/meridian.csv', **kw)]+[pd.read_csv(f, **kw) for f in sorted(glob.glob('mchunks/*.csv'))]).to_csv('results/meridian/meridian.csv', index=False)"
+          python -c "import pandas as pd,glob; kw=dict(keep_default_na=False, na_values=['']); pd.concat([pd.read_csv(f, **kw) for f in sorted(glob.glob('rd/*.csv'))]).to_csv('results/real_data/real_data_meridian.csv', index=False)"
+          python analyse.py results/main/raw.csv results/meridian/meridian.csv results/real_data/real_data_meridian.csv | tee results/verdict.txt
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add results
-          git commit -m "Full-study results (${{ github.run_id }}) [skip ci]"
+          git commit -m "Full-study v2 results (${{ github.run_id }}) [skip ci]"
           for i in 1 2 3; do git pull --rebase origin paper-geography-trap && git push origin HEAD:paper-geography-trap && break; sleep 5; done

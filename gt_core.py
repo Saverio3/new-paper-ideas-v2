@@ -224,6 +224,18 @@ def impute(w, channels=(0,)):
 
 
 # ======================================================================= estimation
+def orth(A, rtol=1e-10):
+    """Orthonormal basis of the column space of A, dropping numerically null directions."""
+    U, s, _ = np.linalg.svd(A, full_matrices=False)
+    return U[:, s > rtol * max(s[0], 1e-300)] if s.size else U[:, :0]
+
+
+def identified(X, R, k, rtol=1e-9):
+    """True if channel k keeps residual variation after the projection (same check for every arm)."""
+    v = adstock(X[k], 0.5); r = R(v)
+    return np.linalg.norm(r) > rtol * max(np.linalg.norm(v - v.mean()), 1e-300)
+
+
 def resid_op(G, T, basis, Zgeo):
     """Projection off geo fixed effects, a common time basis (None = week fixed effects) and
     geo-varying controls.  Exact for a balanced panel (Frisch-Waugh)."""
@@ -231,14 +243,16 @@ def resid_op(G, T, basis, Zgeo):
         def f0(V):
             Vd = V - V.mean(-1, keepdims=True); return Vd - Vd.mean(-2, keepdims=True)
     else:
-        Bc = basis - basis.mean(0, keepdims=True); Qb, _ = np.linalg.qr(Bc)
+        # rank-aware orthonormal basis (v2 fix): a demeaned hat basis is rank deficient by one,
+        # and a plain QR then returned an arbitrary extra direction that was also projected out
+        Bc = basis - basis.mean(0, keepdims=True); Qb = orth(Bc)
 
         def f0(V):
             Vd = V - V.mean(-1, keepdims=True); vbar = Vd.mean(-2)
             return Vd - (vbar @ Qb @ Qb.T)[..., None, :]
     if Zgeo is None or len(Zgeo) == 0:
         return f0
-    Zr = np.column_stack([f0(z).ravel() for z in Zgeo]); Qz, _ = np.linalg.qr(Zr)
+    Zr = np.column_stack([f0(z).ravel() for z in Zgeo]); Qz = orth(Zr)
 
     def f(V):
         R = f0(V); flat = R.reshape(*R.shape[:-2], -1)
