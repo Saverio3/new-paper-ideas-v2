@@ -1,0 +1,1376 @@
+
+===== cand100 =====
+{
+ "n": 3333,
+ "cur_meet_all": 0.0010484560930911723,
+ "cur_meet_by_nutrient": {
+  "fola": 0.492,
+  "iron": 0.142,
+  "calc": 0.31,
+  "vitd": 0.02,
+  "b12": 0.683,
+  "chol_ine": 0.128,
+  "zinc": 0.572,
+  "vita": 0.253,
+  "vitc": 0.366,
+  "magn": 0.249,
+  "pota": 0.272,
+  "fibe": 0.108,
+  "epadha": 0.066
+ },
+ "feasible_all13": 0.19055076109980265,
+ "feasible_noD": 0.20430495097016016,
+ "H2_noD_feasible_le5swaps": 0.03886769744267659,
+ "swaps_noD_median": 11.0,
+ "swaps_noD_p25_p75": [
+  7.0,
+  15.0
+ ],
+ "portions_noD_median": 11.833489130947928,
+ "cost_noD_median": 1.0868741949443497,
+ "cost_noD_p25_p75": [
+  -0.01472760136446516,
+  2.4451663424503387
+ ],
+ "cur_cost_median": 6.8076455758000005,
+ "swaps_full_median_if_feasible": 13.0,
+ "cost_full_median_if_feasible": 1.2084918211355398,
+ "share_short_after_opt_full": {
+  "epadha": 0.791,
+  "iron": 0.23,
+  "vitd": 0.124,
+  "fibe": 0.079,
+  "chol_ine": 0.005,
+  "magn": 0.004,
+  "zinc": 0.004,
+  "calc": 0.001,
+  "b12": 0.001,
+  "pota": 0.001,
+  "fola": 0.0
+ },
+ "share_short_after_opt_noD": {
+  "epadha": 0.781,
+  "iron": 0.13,
+  "fibe": 0.026,
+  "chol_ine": 0.005,
+  "magn": 0.004,
+  "zinc": 0.003,
+  "calc": 0.002,
+  "b12": 0.001,
+  "pota": 0.0
+ },
+ "H5_swaps_low_vs_high": [
+  11.0,
+  10.0
+ ],
+ "H5_cost_low_vs_high": [
+  1.1201014892585563,
+  1.0784487303370103
+ ],
+ "top_added_foods": [
+  [
+   "Egg, whole, fried with oil",
+   0.781
+  ],
+  [
+   "Egg, whole, boiled or poached",
+   0.597
+  ],
+  [
+   "Spinach, raw",
+   0.491
+  ],
+  [
+   "Mixed salad greens, raw",
+   0.409
+  ],
+  [
+   "Bread, wheat or cracked wheat",
+   0.388
+  ],
+  [
+   "Orange, raw",
+   0.358
+  ],
+  [
+   "Tortilla, corn",
+   0.326
+  ],
+  [
+   "Romaine lettuce, raw",
+   0.323
+  ],
+  [
+   "Egg omelet or scrambled egg, made with oil",
+   0.28
+  ],
+  [
+   "Strawberries, raw",
+   0.197
+  ],
+  [
+   "Avocado, raw",
+   0.194
+  ],
+  [
+   "Soft drink, cola, diet",
+   0.151
+  ],
+  [
+   "Apple, raw",
+   0.133
+  ],
+  [
+   "Tea, hot, herbal",
+   0.089
+  ],
+  [
+   "Carrots, raw",
+   0.088
+  ]
+ ],
+ "top_reduced_foods": [
+  [
+   "Soft drink, cola",
+   0.061
+  ],
+  [
+   "Creamy dressing",
+   0.037
+  ],
+  [
+   "Beer",
+   0.029
+  ],
+  [
+   "Potato, french fries, fast food",
+   0.026
+  ],
+  [
+   "Soft drink, pepper type",
+   0.024
+  ],
+  [
+   "Milk, reduced fat (2%)",
+   0.024
+  ],
+  [
+   "Tea, iced, brewed, black, pre-sweetened with sugar",
+   0.022
+  ],
+  [
+   "Italian dressing, made with vinegar and oil",
+   0.021
+  ],
+  [
+   "Soft drink, fruit flavored, caffeine containing",
+   0.02
+  ],
+  [
+   "Tea, iced, bottled, black",
+   0.019
+  ]
+ ]
+}
+
+===== cand400 =====
+{
+ "n": 3333,
+ "cur_meet_all": 0.0010484560930911723,
+ "cur_meet_by_nutrient": {
+  "fola": 0.492,
+  "iron": 0.142,
+  "calc": 0.31,
+  "vitd": 0.02,
+  "b12": 0.683,
+  "chol_ine": 0.128,
+  "zinc": 0.572,
+  "vita": 0.253,
+  "vitc": 0.366,
+  "magn": 0.249,
+  "pota": 0.272,
+  "fibe": 0.108,
+  "epadha": 0.066
+ },
+ "feasible_all13": 0.9838872015830314,
+ "feasible_noD": 0.9954376294735031,
+ "H2_noD_feasible_le5swaps": 0.40448086894626684,
+ "swaps_noD_median": 6.0,
+ "swaps_noD_p25_p75": [
+  4.0,
+  8.0
+ ],
+ "portions_noD_median": 4.788642692489743,
+ "cost_noD_median": 1.486534031450367,
+ "cost_noD_p25_p75": [
+  0.6721101819860553,
+  3.2777587940609365
+ ],
+ "cur_cost_median": 6.8076455758,
+ "swaps_full_median_if_feasible": 8.0,
+ "cost_full_median_if_feasible": 1.3931400130615996,
+ "share_short_after_opt_full": {
+  "vitd": 0.017,
+  "chol_ine": 0.006,
+  "iron": 0.005,
+  "fibe": 0.004,
+  "zinc": 0.001,
+  "epadha": 0.001,
+  "calc": 0.0,
+  "b12": 0.0,
+  "pota": 0.0
+ },
+ "share_short_after_opt_noD": {
+  "chol_ine": 0.005,
+  "iron": 0.004,
+  "fibe": 0.002,
+  "zinc": 0.001,
+  "epadha": 0.001,
+  "calc": 0.0,
+  "b12": 0.0,
+  "pota": 0.0
+ },
+ "H5_swaps_low_vs_high": [
+  7.0,
+  6.0
+ ],
+ "H5_cost_low_vs_high": [
+  1.5131465443948393,
+  1.4675836240873865
+ ],
+ "top_added_foods": [
+  [
+   "Pinto beans, from dried, no added fat",
+   0.703
+  ],
+  [
+   "Shrimp, baked or broiled, made with oil",
+   0.318
+  ],
+  [
+   "Fruit and vegetable smoothie, with dairy",
+   0.272
+  ],
+  [
+   "Fish, NS as to type, cooked, NS as to cooking method",
+   0.233
+  ],
+  [
+   "Egg omelet or scrambled egg, no added fat",
+   0.216
+  ],
+  [
+   "Almond milk, sweetened",
+   0.204
+  ],
+  [
+   "Fruit and vegetable smoothie, no dairy",
+   0.192
+  ],
+  [
+   "Broccoli, frozen, cooked, no added fat",
+   0.184
+  ],
+  [
+   "Broccoli, fresh, cooked, no added fat",
+   0.158
+  ],
+  [
+   "Egg, whole, fried, from fast food / restaurant",
+   0.151
+  ],
+  [
+   "Cereal (General Mills Cinnamon Toast Crunch)",
+   0.145
+  ],
+  [
+   "Cereal (Kellogg's Frosted Mini-Wheats)",
+   0.142
+  ],
+  [
+   "Almond milk, unsweetened",
+   0.14
+  ],
+  [
+   "Cereal (Post Honey Bunches of Oats with Almonds)",
+   0.106
+  ],
+  [
+   "Oatmeal, cooked, instant, fat not added in cooking",
+   0.084
+  ]
+ ],
+ "top_reduced_foods": [
+  [
+   "Soft drink, cola",
+   0.03
+  ],
+  [
+   "Rice, white, cooked, no added fat",
+   0.023
+  ],
+  [
+   "Pizza with pepperoni, from restaurant or fast food,  medium crust",
+   0.019
+  ],
+  [
+   "Soft drink, pepper type",
+   0.018
+  ],
+  [
+   "Soft taco with meat",
+   0.017
+  ],
+  [
+   "Soup, mostly noodles",
+   0.016
+  ],
+  [
+   "Creamy dressing",
+   0.016
+  ],
+  [
+   "Bagel",
+   0.015
+  ],
+  [
+   "Chicken nuggets, from fast food",
+   0.015
+  ],
+  [
+   "Potato, french fries, fast food",
+   0.014
+  ]
+ ]
+}
+
+===== cost =====
+{
+ "n": 3333,
+ "cur_meet_all": 0.0010484560930911723,
+ "cur_meet_by_nutrient": {
+  "fola": 0.492,
+  "iron": 0.142,
+  "calc": 0.31,
+  "vitd": 0.02,
+  "b12": 0.683,
+  "chol_ine": 0.128,
+  "zinc": 0.572,
+  "vita": 0.253,
+  "vitc": 0.366,
+  "magn": 0.249,
+  "pota": 0.272,
+  "fibe": 0.108,
+  "epadha": 0.066
+ },
+ "feasible_all13": 0.36741771671908885,
+ "feasible_noD": 0.4459491110938607,
+ "H2_noD_feasible_le5swaps": 9.591641484539451e-05,
+ "swaps_noD_median": 12.0,
+ "swaps_noD_p25_p75": [
+  11.0,
+  14.0
+ ],
+ "portions_noD_median": 10.0,
+ "cost_noD_median": -2.398809021540671,
+ "cost_noD_p25_p75": [
+  -3.9588936235012704,
+  -1.3853881545955808
+ ],
+ "cur_cost_median": 6.8076455758,
+ "swaps_full_median_if_feasible": 11.0,
+ "cost_full_median_if_feasible": -1.851188471150786,
+ "share_short_after_opt_full": {
+  "vitd": 0.512,
+  "epadha": 0.469,
+  "fibe": 0.255,
+  "magn": 0.213,
+  "iron": 0.13,
+  "pota": 0.074,
+  "chol_ine": 0.032,
+  "zinc": 0.013,
+  "fola": 0.011,
+  "calc": 0.002,
+  "b12": 0.0
+ },
+ "share_short_after_opt_noD": {
+  "epadha": 0.483,
+  "magn": 0.152,
+  "iron": 0.109,
+  "fibe": 0.108,
+  "pota": 0.072,
+  "chol_ine": 0.035,
+  "zinc": 0.009,
+  "fola": 0.009,
+  "calc": 0.006,
+  "b12": 0.0
+ },
+ "H5_swaps_low_vs_high": [
+  12.0,
+  12.0
+ ],
+ "H5_cost_low_vs_high": [
+  -2.2974022899103055,
+  -2.3991492130170364
+ ],
+ "top_added_foods": [
+  [
+   "Egg omelet or scrambled egg, made with oil",
+   0.59
+  ],
+  [
+   "Pinto beans, from dried, no added fat",
+   0.486
+  ],
+  [
+   "Egg omelet or scrambled egg, no added fat",
+   0.325
+  ],
+  [
+   "Tortilla, corn",
+   0.32
+  ],
+  [
+   "Egg, whole, fried with oil",
+   0.282
+  ],
+  [
+   "Egg, whole, boiled or poached",
+   0.27
+  ],
+  [
+   "Cereal (Kellogg's Frosted Flakes)",
+   0.23
+  ],
+  [
+   "Oatmeal, instant, fruit flavored, no added fat",
+   0.214
+  ],
+  [
+   "Orange, raw",
+   0.178
+  ],
+  [
+   "Almond milk, sweetened",
+   0.143
+  ],
+  [
+   "Fruit and vegetable smoothie, with dairy",
+   0.118
+  ],
+  [
+   "Milk, fat free (skim)",
+   0.115
+  ],
+  [
+   "Almond milk, unsweetened",
+   0.11
+  ],
+  [
+   "Broccoli, fresh, cooked, no added fat",
+   0.106
+  ],
+  [
+   "Mixed salad greens, raw",
+   0.099
+  ]
+ ],
+ "top_reduced_foods": [
+  [
+   "Soft drink, cola",
+   0.062
+  ],
+  [
+   "Apple, raw",
+   0.039
+  ],
+  [
+   "Beer",
+   0.032
+  ],
+  [
+   "Soft drink, pepper type",
+   0.031
+  ],
+  [
+   "Tea, iced, brewed, black, pre-sweetened with sugar",
+   0.03
+  ],
+  [
+   "Soft drink, fruit flavored, caffeine free",
+   0.027
+  ],
+  [
+   "Creamy dressing",
+   0.027
+  ],
+  [
+   "Water, bottled, unsweetened",
+   0.027
+  ],
+  [
+   "Pork bacon, NS as to fresh, smoked or cured, cooked",
+   0.025
+  ],
+  [
+   "Ham, prepackaged or deli, luncheon meat",
+   0.024
+  ]
+ ]
+}
+
+===== day1 =====
+{
+ "n": 3332,
+ "cur_meet_all": 0.00018079290972915712,
+ "cur_meet_by_nutrient": {
+  "fola": 0.476,
+  "iron": 0.152,
+  "calc": 0.327,
+  "vitd": 0.026,
+  "b12": 0.609,
+  "chol_ine": 0.176,
+  "zinc": 0.545,
+  "vita": 0.271,
+  "vitc": 0.342,
+  "magn": 0.273,
+  "pota": 0.312,
+  "fibe": 0.135,
+  "epadha": 0.061
+ },
+ "feasible_all13": 0.7760761751483378,
+ "feasible_noD": 0.7973195524155453,
+ "H2_noD_feasible_le5swaps": 0.15583302696007906,
+ "swaps_noD_median": 9.0,
+ "swaps_noD_p25_p75": [
+  6.0,
+  12.0
+ ],
+ "portions_noD_median": 9.66078940129386,
+ "cost_noD_median": 0.5168839517913959,
+ "cost_noD_p25_p75": [
+  -0.2444648238826952,
+  1.278597620397452
+ ],
+ "cur_cost_median": 6.8940758715,
+ "swaps_full_median_if_feasible": 10.0,
+ "cost_full_median_if_feasible": 0.9419105319978365,
+ "share_short_after_opt_full": {
+  "epadha": 0.221,
+  "vitd": 0.042,
+  "fibe": 0.037,
+  "iron": 0.034,
+  "zinc": 0.011,
+  "chol_ine": 0.007,
+  "magn": 0.003,
+  "b12": 0.002,
+  "calc": 0.0
+ },
+ "share_short_after_opt_noD": {
+  "epadha": 0.204,
+  "iron": 0.025,
+  "fibe": 0.018,
+  "chol_ine": 0.008,
+  "zinc": 0.008,
+  "b12": 0.002,
+  "magn": 0.002,
+  "calc": 0.0
+ },
+ "H5_swaps_low_vs_high": [
+  9.0,
+  9.0
+ ],
+ "H5_cost_low_vs_high": [
+  0.6624190369791995,
+  0.4630488363502944
+ ],
+ "top_added_foods": [
+  [
+   "Egg omelet or scrambled egg, made with oil",
+   0.565
+  ],
+  [
+   "Egg, whole, fried with oil",
+   0.493
+  ],
+  [
+   "Egg, whole, boiled or poached",
+   0.434
+  ],
+  [
+   "Pinto beans, from dried, no added fat",
+   0.424
+  ],
+  [
+   "Egg omelet or scrambled egg, no added fat",
+   0.284
+  ],
+  [
+   "Orange, raw",
+   0.258
+  ],
+  [
+   "Cereal (Kellogg's Frosted Flakes)",
+   0.209
+  ],
+  [
+   "Fish, NS as to type, cooked, NS as to cooking method",
+   0.205
+  ],
+  [
+   "Mixed salad greens, raw",
+   0.2
+  ],
+  [
+   "Spinach, raw",
+   0.2
+  ],
+  [
+   "Apple, raw",
+   0.125
+  ],
+  [
+   "Broccoli, fresh, cooked, no added fat",
+   0.118
+  ],
+  [
+   "Romaine lettuce, raw",
+   0.114
+  ],
+  [
+   "Orange juice, 100%, with calcium added, canned, bottled or in a carton",
+   0.104
+  ],
+  [
+   "Oatmeal, instant, fruit flavored, no added fat",
+   0.101
+  ]
+ ],
+ "top_reduced_foods": [
+  [
+   "Soft drink, cola",
+   0.043
+  ],
+  [
+   "Creamy dressing",
+   0.027
+  ],
+  [
+   "Soft drink, pepper type",
+   0.022
+  ],
+  [
+   "Potato, french fries, fast food",
+   0.022
+  ],
+  [
+   "Soft drink, fruit flavored, caffeine containing",
+   0.019
+  ],
+  [
+   "Tea, iced, bottled, black",
+   0.018
+  ],
+  [
+   "Rice, white, cooked, no added fat",
+   0.016
+  ],
+  [
+   "Soft drink, fruit flavored, caffeine free",
+   0.016
+  ],
+  [
+   "Beer",
+   0.016
+  ],
+  [
+   "Mayonnaise, regular",
+   0.015
+  ]
+ ]
+}
+
+===== ear =====
+{
+ "n": 3333,
+ "cur_meet_all": 0.0020255802102025315,
+ "cur_meet_by_nutrient": {
+  "fola": 0.674,
+  "iron": 0.765,
+  "calc": 0.501,
+  "vitd": 0.058,
+  "b12": 0.765,
+  "chol_ine": 0.128,
+  "zinc": 0.704,
+  "vita": 0.461,
+  "vitc": 0.445,
+  "magn": 0.436,
+  "pota": 0.272,
+  "fibe": 0.108,
+  "epadha": 0.066
+ },
+ "feasible_all13": 0.8170218540439339,
+ "feasible_noD": 0.8201167710645468,
+ "H2_noD_feasible_le5swaps": 0.2547959226020704,
+ "swaps_noD_median": 8.0,
+ "swaps_noD_p25_p75": [
+  5.0,
+  12.0
+ ],
+ "portions_noD_median": 7.521095262803371,
+ "cost_noD_median": 0.5580354918548296,
+ "cost_noD_p25_p75": [
+  0.0,
+  1.0867073387622133
+ ],
+ "cur_cost_median": 6.8076455758,
+ "swaps_full_median_if_feasible": 8.0,
+ "cost_full_median_if_feasible": 0.6987148668539205,
+ "share_short_after_opt_full": {
+  "epadha": 0.184,
+  "fibe": 0.019,
+  "vitd": 0.004,
+  "chol_ine": 0.004,
+  "zinc": 0.003,
+  "iron": 0.001,
+  "b12": 0.0,
+  "magn": 0.0
+ },
+ "share_short_after_opt_noD": {
+  "epadha": 0.183,
+  "fibe": 0.011,
+  "chol_ine": 0.003,
+  "zinc": 0.002,
+  "iron": 0.001,
+  "calc": 0.0,
+  "b12": 0.0,
+  "magn": 0.0
+ },
+ "H5_swaps_low_vs_high": [
+  9.0,
+  8.0
+ ],
+ "H5_cost_low_vs_high": [
+  0.6452984987013549,
+  0.5269751609036034
+ ],
+ "top_added_foods": [
+  [
+   "Egg omelet or scrambled egg, made with oil",
+   0.624
+  ],
+  [
+   "Egg, whole, fried with oil",
+   0.511
+  ],
+  [
+   "Pinto beans, from dried, no added fat",
+   0.495
+  ],
+  [
+   "Egg, whole, boiled or poached",
+   0.406
+  ],
+  [
+   "Orange, raw",
+   0.321
+  ],
+  [
+   "Egg omelet or scrambled egg, no added fat",
+   0.311
+  ],
+  [
+   "Apple, raw",
+   0.261
+  ],
+  [
+   "Fish, NS as to type, cooked, NS as to cooking method",
+   0.26
+  ],
+  [
+   "Avocado, raw",
+   0.144
+  ],
+  [
+   "Mixed salad greens, raw",
+   0.123
+  ],
+  [
+   "Broccoli, fresh, cooked, no added fat",
+   0.085
+  ],
+  [
+   "Spinach, raw",
+   0.078
+  ],
+  [
+   "Orange juice, 100%, with calcium added, canned, bottled or in a carton",
+   0.073
+  ],
+  [
+   "Waffle, plain",
+   0.067
+  ],
+  [
+   "Tortilla, corn",
+   0.066
+  ]
+ ],
+ "top_reduced_foods": [
+  [
+   "Soft drink, cola",
+   0.033
+  ],
+  [
+   "Creamy dressing",
+   0.026
+  ],
+  [
+   "Soft drink, pepper type",
+   0.022
+  ],
+  [
+   "Rice, white, cooked, no added fat",
+   0.022
+  ],
+  [
+   "Soft drink, fruit flavored, caffeine containing",
+   0.018
+  ],
+  [
+   "Rice, white, cooked, made with oil",
+   0.017
+  ],
+  [
+   "Milk, reduced fat (2%)",
+   0.017
+  ],
+  [
+   "Tea, iced, bottled, black",
+   0.016
+  ],
+  [
+   "Cookie, chocolate chip",
+   0.015
+  ],
+  [
+   "Italian dressing, made with vinegar and oil",
+   0.015
+  ]
+ ]
+}
+
+===== j_only =====
+{
+ "n": 987,
+ "cur_meet_all": 0.0,
+ "cur_meet_by_nutrient": {
+  "fola": 0.458,
+  "iron": 0.127,
+  "calc": 0.302,
+  "vitd": 0.014,
+  "b12": 0.645,
+  "chol_ine": 0.111,
+  "zinc": 0.541,
+  "vita": 0.244,
+  "vitc": 0.358,
+  "magn": 0.23,
+  "pota": 0.262,
+  "fibe": 0.085,
+  "epadha": 0.053
+ },
+ "feasible_all13": 0.8552474037224584,
+ "feasible_noD": 0.8704016730417239,
+ "H2_noD_feasible_le5swaps": 0.0701515392227273,
+ "swaps_noD_median": 12.0,
+ "swaps_noD_p25_p75": [
+  9.0,
+  16.0
+ ],
+ "portions_noD_median": 12.007853197214148,
+ "cost_noD_median": 0.49109839255032783,
+ "cost_noD_p25_p75": [
+  -0.26392708009022803,
+  1.4725630628657327
+ ],
+ "cur_cost_median": 7.14712900795,
+ "swaps_full_median_if_feasible": 14.0,
+ "cost_full_median_if_feasible": 0.9561197888685968,
+ "share_short_after_opt_full": {
+  "epadha": 0.148,
+  "fibe": 0.066,
+  "iron": 0.065,
+  "vitd": 0.055,
+  "zinc": 0.003,
+  "chol_ine": 0.003,
+  "magn": 0.002,
+  "calc": 0.001,
+  "b12": 0.001
+ },
+ "share_short_after_opt_noD": {
+  "epadha": 0.136,
+  "iron": 0.037,
+  "fibe": 0.026,
+  "zinc": 0.003,
+  "chol_ine": 0.003,
+  "b12": 0.002,
+  "magn": 0.002,
+  "calc": 0.001
+ },
+ "H5_swaps_low_vs_high": [
+  12.0,
+  12.0
+ ],
+ "H5_cost_low_vs_high": [
+  0.620586125111529,
+  0.4578892390872086
+ ],
+ "top_added_foods": [
+  [
+   "Egg omelet or scrambled egg, no added fat",
+   0.862
+  ],
+  [
+   "Egg, whole, fried with oil",
+   0.682
+  ],
+  [
+   "Orange, raw",
+   0.586
+  ],
+  [
+   "Egg, whole, boiled or poached",
+   0.407
+  ],
+  [
+   "Oatmeal, instant, fruit flavored, no added fat",
+   0.382
+  ],
+  [
+   "Mixed salad greens, raw",
+   0.362
+  ],
+  [
+   "Egg omelet or scrambled egg, made with oil",
+   0.358
+  ],
+  [
+   "Spinach, raw",
+   0.238
+  ],
+  [
+   "Avocado, raw",
+   0.198
+  ],
+  [
+   "Apple, raw",
+   0.182
+  ],
+  [
+   "Tortilla, corn",
+   0.151
+  ],
+  [
+   "Bread, chappatti or roti, wheat",
+   0.145
+  ],
+  [
+   "Bread, whole wheat, toasted",
+   0.136
+  ],
+  [
+   "Strawberries, raw",
+   0.12
+  ],
+  [
+   "Romaine lettuce, raw",
+   0.114
+  ]
+ ],
+ "top_reduced_foods": [
+  [
+   "Soft drink, cola",
+   0.035
+  ],
+  [
+   "Beer",
+   0.035
+  ],
+  [
+   "Tea, iced, bottled, black",
+   0.03
+  ],
+  [
+   "Soft drink, pepper type",
+   0.029
+  ],
+  [
+   "Mayonnaise, regular",
+   0.027
+  ],
+  [
+   "Milk, whole",
+   0.025
+  ],
+  [
+   "Creamy dressing",
+   0.024
+  ],
+  [
+   "Cheese, Cheddar",
+   0.024
+  ],
+  [
+   "Italian dressing, made with vinegar and oil",
+   0.019
+  ],
+  [
+   "Cookie, chocolate chip",
+   0.019
+  ]
+ ]
+}
+
+===== main =====
+{
+ "n": 3333,
+ "cur_meet_all": 0.0010484560930911723,
+ "cur_meet_by_nutrient": {
+  "fola": 0.492,
+  "iron": 0.142,
+  "calc": 0.31,
+  "vitd": 0.02,
+  "b12": 0.683,
+  "chol_ine": 0.128,
+  "zinc": 0.572,
+  "vita": 0.253,
+  "vitc": 0.366,
+  "magn": 0.249,
+  "pota": 0.272,
+  "fibe": 0.108,
+  "epadha": 0.066
+ },
+ "feasible_all13": 0.7945819657669688,
+ "feasible_noD": 0.8135665985510482,
+ "H2_noD_feasible_le5swaps": 0.15947007301396815,
+ "swaps_noD_median": 10.0,
+ "swaps_noD_p25_p75": [
+  6.0,
+  14.0
+ ],
+ "portions_noD_median": 9.11243099665878,
+ "cost_noD_median": 0.5214722618833678,
+ "cost_noD_p25_p75": [
+  -0.10692819315361474,
+  1.1280354829723356
+ ],
+ "cur_cost_median": 6.8076455758,
+ "swaps_full_median_if_feasible": 11.0,
+ "cost_full_median_if_feasible": 1.0026971215048683,
+ "share_short_after_opt_full": {
+  "epadha": 0.203,
+  "vitd": 0.037,
+  "fibe": 0.03,
+  "iron": 0.026,
+  "zinc": 0.004,
+  "chol_ine": 0.004,
+  "magn": 0.001,
+  "calc": 0.0,
+  "b12": 0.0
+ },
+ "share_short_after_opt_noD": {
+  "epadha": 0.188,
+  "iron": 0.018,
+  "fibe": 0.014,
+  "chol_ine": 0.004,
+  "zinc": 0.004,
+  "b12": 0.001,
+  "magn": 0.001,
+  "calc": 0.0
+ },
+ "H5_swaps_low_vs_high": [
+  10.0,
+  10.0
+ ],
+ "H5_cost_low_vs_high": [
+  0.6198772592335737,
+  0.49443362800255375
+ ],
+ "top_added_foods": [
+  [
+   "Egg omelet or scrambled egg, made with oil",
+   0.565
+  ],
+  [
+   "Egg, whole, fried with oil",
+   0.492
+  ],
+  [
+   "Pinto beans, from dried, no added fat",
+   0.481
+  ],
+  [
+   "Egg, whole, boiled or poached",
+   0.445
+  ],
+  [
+   "Egg omelet or scrambled egg, no added fat",
+   0.294
+  ],
+  [
+   "Orange, raw",
+   0.291
+  ],
+  [
+   "Cereal (Kellogg's Frosted Flakes)",
+   0.218
+  ],
+  [
+   "Mixed salad greens, raw",
+   0.208
+  ],
+  [
+   "Fish, NS as to type, cooked, NS as to cooking method",
+   0.204
+  ],
+  [
+   "Spinach, raw",
+   0.194
+  ],
+  [
+   "Oatmeal, instant, fruit flavored, no added fat",
+   0.13
+  ],
+  [
+   "Apple, raw",
+   0.129
+  ],
+  [
+   "Orange juice, 100%, with calcium added, canned, bottled or in a carton",
+   0.112
+  ],
+  [
+   "Romaine lettuce, raw",
+   0.105
+  ],
+  [
+   "Almond milk, sweetened",
+   0.087
+  ]
+ ],
+ "top_reduced_foods": [
+  [
+   "Soft drink, cola",
+   0.047
+  ],
+  [
+   "Creamy dressing",
+   0.032
+  ],
+  [
+   "Soft drink, pepper type",
+   0.025
+  ],
+  [
+   "Soft drink, fruit flavored, caffeine containing",
+   0.02
+  ],
+  [
+   "Rice, white, cooked, no added fat",
+   0.019
+  ],
+  [
+   "Tea, iced, bottled, black",
+   0.019
+  ],
+  [
+   "Beer",
+   0.019
+  ],
+  [
+   "Potato, french fries, fast food",
+   0.018
+  ],
+  [
+   "Milk, reduced fat (2%)",
+   0.017
+  ],
+  [
+   "Rice, white, cooked, made with oil",
+   0.017
+  ]
+ ]
+}
+
+===== no_fortified =====
+{
+ "n": 3333,
+ "cur_meet_all": 0.0010484560930911723,
+ "cur_meet_by_nutrient": {
+  "fola": 0.492,
+  "iron": 0.142,
+  "calc": 0.31,
+  "vitd": 0.02,
+  "b12": 0.683,
+  "chol_ine": 0.128,
+  "zinc": 0.572,
+  "vita": 0.253,
+  "vitc": 0.366,
+  "magn": 0.249,
+  "pota": 0.272,
+  "fibe": 0.108,
+  "epadha": 0.066
+ },
+ "feasible_all13": 0.7888644938682071,
+ "feasible_noD": 0.8099267744097497,
+ "H2_noD_feasible_le5swaps": 0.13448406002184915,
+ "swaps_noD_median": 11.0,
+ "swaps_noD_p25_p75": [
+  7.0,
+  14.0
+ ],
+ "portions_noD_median": 10.02791755582648,
+ "cost_noD_median": 0.5385346328736245,
+ "cost_noD_p25_p75": [
+  -0.15658800045382118,
+  1.22674925818112
+ ],
+ "cur_cost_median": 6.8076455758,
+ "swaps_full_median_if_feasible": 12.0,
+ "cost_full_median_if_feasible": 1.1205602652697242,
+ "share_short_after_opt_full": {
+  "epadha": 0.207,
+  "iron": 0.05,
+  "vitd": 0.033,
+  "fibe": 0.028,
+  "zinc": 0.004,
+  "chol_ine": 0.003,
+  "magn": 0.001,
+  "calc": 0.0,
+  "b12": 0.0
+ },
+ "share_short_after_opt_noD": {
+  "epadha": 0.188,
+  "iron": 0.027,
+  "fibe": 0.014,
+  "chol_ine": 0.004,
+  "zinc": 0.004,
+  "b12": 0.001,
+  "magn": 0.001,
+  "calc": 0.0
+ },
+ "H5_swaps_low_vs_high": [
+  11.0,
+  10.0
+ ],
+ "H5_cost_low_vs_high": [
+  0.6354694398974718,
+  0.49536649178070513
+ ],
+ "top_added_foods": [
+  [
+   "Egg omelet or scrambled egg, made with oil",
+   0.558
+  ],
+  [
+   "Egg, whole, fried with oil",
+   0.49
+  ],
+  [
+   "Pinto beans, from dried, no added fat",
+   0.451
+  ],
+  [
+   "Egg, whole, boiled or poached",
+   0.451
+  ],
+  [
+   "Egg omelet or scrambled egg, no added fat",
+   0.294
+  ],
+  [
+   "Mixed salad greens, raw",
+   0.271
+  ],
+  [
+   "Cookie, chocolate sandwich",
+   0.266
+  ],
+  [
+   "Orange, raw",
+   0.263
+  ],
+  [
+   "Spinach, raw",
+   0.245
+  ],
+  [
+   "Fish, NS as to type, cooked, NS as to cooking method",
+   0.169
+  ],
+  [
+   "Romaine lettuce, raw",
+   0.13
+  ],
+  [
+   "Oatmeal, instant, fruit flavored, no added fat",
+   0.13
+  ],
+  [
+   "Apple, raw",
+   0.123
+  ],
+  [
+   "Almond milk, sweetened",
+   0.113
+  ],
+  [
+   "Waffle, plain",
+   0.099
+  ]
+ ],
+ "top_reduced_foods": [
+  [
+   "Soft drink, cola",
+   0.048
+  ],
+  [
+   "Creamy dressing",
+   0.032
+  ],
+  [
+   "Soft drink, pepper type",
+   0.026
+  ],
+  [
+   "Beer",
+   0.023
+  ],
+  [
+   "Potato, french fries, fast food",
+   0.021
+  ],
+  [
+   "Soft drink, fruit flavored, caffeine containing",
+   0.02
+  ],
+  [
+   "Tea, iced, bottled, black",
+   0.02
+  ],
+  [
+   "Milk, reduced fat (2%)",
+   0.018
+  ],
+  [
+   "Soft drink, fruit flavored, caffeine free",
+   0.018
+  ],
+  [
+   "Rice, white, cooked, no added fat",
+   0.017
+  ]
+ ]
+}
+
+== Hypotheses (main) == {"H1_cur_meet_all_lt15pct": true, "H2_ge80pct_noD_le5": false, "H3_median_cost_le_1usd": true, "H4_vitd_choline_most_binding": ["epadha", "vitd"], "H5": [10.0, 10.0]}
