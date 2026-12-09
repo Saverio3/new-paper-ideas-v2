@@ -1,0 +1,35 @@
+=== 1. Observed default-knots fits rerun longer (4 chains x 1000 kept draws) ===
+diagnostics (ROI parameters, rank-normalised split R-hat): {'n': 40, 'rhat_below_1_01': 0.125, 'rhat_below_1_1': 0.975, 'median_ess_bulk_min': 223.522, 'fits_with_divergences': 38}
+v1/v2 short runs: R-hat < 1.1 in 18/40
+tv_dev 0.15: median |TV err| long run 47.7% (short run 47.8%); 90% CrI coverage 0.35
+tv_dev 0.4: median |TV err| long run 19.1% (short run 20.3%); 90% CrI coverage 0.65
+converged subset (R-hat<1.1, n=39): median |TV err| 28.5%
+
+=== 2. High regional variation (tv_dev 0.80) in Meridian, matched arms, 20 datasets ===
+default-knots refusal of imputed TV: {'refused': 20}
+fits ok: {'imputed_k26': 1.0, 'imputed_k8': 1.0, 'national_default': 1.0, 'observed_default': 1.0, 'observed_k26': 1.0, 'observed_k8': 1.0}
+                  median_abs_tv_err  tv_cover90  tv_ci_width  search_abs_err  rhat_ok  ess_bulk_min  fits_div
+method                                                                                                       
+imputed_k26                   19.78        0.55        54.44           11.19      1.0        705.54         2
+imputed_k8                    25.22        0.40        38.63            9.42      1.0       1041.67         3
+national_default              45.99        0.45        52.58           31.22      1.0        990.41         1
+observed_default               6.73        0.70        32.36           15.73      0.9        123.81        18
+observed_k26                   8.65        0.75        30.42           10.57      1.0       1042.75         0
+observed_k8                   16.74        0.35        25.20           11.90      1.0       1078.04         0
+  imputed_k26 vs observed_k26: median |TV err| 19.8% vs 8.7%; ratio 2.29 (95% CI 1.25-5.14)
+  imputed_k8 vs observed_k8: median |TV err| 25.2% vs 16.7%; ratio 1.51 (95% CI 0.92-2.06)
+  imputed_k26 vs national_default: median |TV err| 19.8% vs 46.0%; ratio 0.43 (95% CI 0.27-1.27)
+  knot sensitivity (26 vs 8 knots): imputed 21.3 vs observed 12.1 points of true ROI
+
+=== 3. Public-data fits rerun longer (sales-share proxy) ===
+    hidden       time               channel  response_per_unit  ci_lo  ci_hi  rhat  ess_bulk  ess_tail  divergences
+      none knots_None            Paid_Views              1.056  0.680  1.558 1.128    61.425  1333.473         1007
+      none knots_None    Google_Impressions              0.016  0.009  0.023 1.501     7.427    15.252         1007
+      none knots_None  Facebook_Impressions              0.211  0.172  0.242 1.101    28.504  1290.468         1007
+      none knots_None Affiliate_Impressions              2.174  0.531  4.668 1.578     6.920    31.816         1007
+      none knots_None     Email_Impressions              0.098  0.064  0.136 1.336    22.556    54.549         1007
+Paid_Views   knots_28            Paid_Views              5.198  3.275  7.451 1.081    34.517    31.426            3
+Paid_Views   knots_28    Google_Impressions              0.023  0.013  0.034 1.001  3432.178  2971.857            3
+Paid_Views   knots_28  Facebook_Impressions              0.395  0.342  0.448 1.001  2545.702  2214.723            3
+Paid_Views   knots_28 Affiliate_Impressions              1.750  0.808  3.017 1.003  1253.947  1409.933            3
+Paid_Views   knots_28     Email_Impressions              0.207  0.101  0.273 1.122    23.495    22.971            3
