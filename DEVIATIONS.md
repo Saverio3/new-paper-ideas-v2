@@ -12,3 +12,15 @@
    not a "bad" failure (wrong direction or very different size), so the pilot verdict
    is reported as "GO with caveat" and an exact code-level replication of two
    published papers is listed as the first task for the full study.
+3. **Cycle label error (no effect on estimates).** DESIGN.md labels dimension C level
+   "H+I" as 2013-2018. H+I is 2013-2016; 2017-2018 is contained in the P file
+   (2017-March 2020). The multiverse estimates are unchanged; only the label is wrong.
+4. **Exact replications added at the authors' request (not pre-registered).**
+   `replicate.py` copies three papers from their published methods: Wang et al. 2024
+   (DII), Shen et al. 2024 (CDAI) and Fu et al. 2025 (DI-GM). The 2017-2018 (J) files
+   were downloaded for the 2013-2018 paper only; `analyse.py` drops J rows, so the
+   multiverse is unchanged. Wang's sample is reproduced by averaging the available
+   recall days (day 1 only when no day 2); requiring both days gave n = 2,482
+   against 3,071. DI-GM uses the "any intake when the sample median is 0" reading
+   of the scoring rule; the literal ">= median" reading gives a mean score of 10.7,
+   which is inconsistent with the published distribution.

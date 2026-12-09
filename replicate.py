@@ -27,7 +27,7 @@ def extra_vars():
         keep = ["SEQN", "RHQ010", "RHQ031", "RHQ078", "RHQ540"] + (["RHQ420"] if "RHQ420" in r else [])
         x = r[keep].copy()
         a = rd("ALQ", c)
-        if c == "P":  # >=12 drinks in past year approximated by drinking at least monthly
+        if "ALQ121" in a:  # P and J cycles: >=12 drinks in past year approximated by drinking at least monthly
             x = x.merge(a[["SEQN", "ALQ121"]], on="SEQN", how="left")
             x["drink12"] = np.where(x["ALQ121"].between(1, 7), 1.0, np.where(x["ALQ121"].between(0, 10), 0.0, np.nan))
         else:
@@ -40,6 +40,7 @@ def extra_vars():
         x = x.merge(dp[["SEQN", "phq9"]], on="SEQN", how="left")
         bp = rd("BPQ", c)
         x = x.merge(bp[["SEQN", "BPQ080"]], on="SEQN", how="left")
+        x["cycle"] = c
         rows.append(x)
     x = pd.concat(rows, ignore_index=True)
     x["regular_periods"] = x["RHQ031"].map({1: 1.0, 2: 0.0})
@@ -51,12 +52,12 @@ def extra_vars():
     x["menarche_cat"] = pd.cut(m, [0, 10, 15, 99], labels=["le10", "11to15", "gt15"]).astype(object)
     x["depress"] = np.where(x["phq9"] >= 10, 1.0, np.where(x["phq9"].notna(), 0.0, np.nan))
     x["hyperlip"] = x["BPQ080"].map({1: 1.0, 2: 0.0})
-    return x[["SEQN", "regular_periods", "pid", "hormones", "pill", "menarche", "menarche_cat", "drink12",
+    return x[["SEQN", "cycle", "regular_periods", "pid", "hormones", "pill", "menarche", "menarche_cat", "drink12",
               "depress", "hyperlip"]]
 
 
 def load():
-    df = pd.read_parquet("data/analysis.parquet").merge(extra_vars(), on="SEQN", how="left")
+    df = pd.read_parquet("data/analysis.parquet").merge(extra_vars(), on=["SEQN", "cycle"], how="left")
     df["stratum"] = df["cycle"] + "_" + df["SDMVSTRA"].astype(int).astype(str)
     df["psu"] = df["stratum"] + "_" + df["SDMVPSU"].astype(int).astype(str)
     df["hyst_ooph"] = (df["RHD280"] == 1) | (df["RHQ305"] == 1)
@@ -179,14 +180,16 @@ def main():
            "menarche_cat", "alcohol"}
 
     # ---------------- R1 Wang 2024 (DII)
-    m1 = df["cycle"].isin(["H", "I", "J"]) & df["age"].between(20, 44) & ~df["hyst_ooph"] & df["DII__d2"].notna() & df["y_O3"].notna()
-    q = quart_dummies(df, "DII__d2", m1, "dii")
+    # Wang: "average of two recalls"; women with only day 1 keep day 1 (reproduces their n far better)
+    df["DII_avail"] = df["DII__d2"].fillna(df["DII__d1"])
+    m1 = df["cycle"].isin(["H", "I", "J"]) & df["age"].between(20, 44) & ~df["hyst_ooph"] & df["DII_avail"].notna() & df["y_O3"].notna()
+    q = quart_dummies(df, "DII_avail", m1, "dii")
     models = {"unadjusted": [], "Model I": ["age", "marital", "race"],
               "Model II": ["age", "marital", "race", "educ", "pir", "bmi", "regular_periods", "pid", "hormones", "pill",
                            "drink12", "smoke100"]}
     for wtd in (True, False):
         for mname, cov in models.items():
-            for ex in (["DII__d2"], q):
+            for ex in (["DII_avail"], q):
                 r = fit(df, m1, "y_O3", ex, cov, CAT, wtd, designs["HIJ"], "w_HIJ_d2")
                 res.append({"paper": "R1 Wang 2024 DII", "model": mname, "weighted": wtd, "exposure": ex[-1], **r})
     # ---------------- R2 Shen 2024 (CDAI)
@@ -235,7 +238,7 @@ def main():
                      "p": r[f"p_{k}"], "n": r["n"], "events": r["events"], "coding": "Q4 vs Q1" if quart else "per SD"})
 
     specs = {
-        "R1 Wang 2024 DII": dict(mask=m1, y="y_O3", ex_col="DII__d2", cov=models["Model II"], wtd=True, cyc="HIJ", wcol="w_HIJ_d2"),
+        "R1 Wang 2024 DII": dict(mask=m1, y="y_O3", ex_col="DII_avail", cov=models["Model II"], wtd=True, cyc="HIJ", wcol="w_HIJ_d2"),
         "R2 Shen 2024 CDAI": dict(mask=m2, y="y_O1", ex_col="CDAI_r2", cov=models2["Model 3"], wtd=False, cyc="HIP", wcol="w_HIP_d2", impute=True),
     }
     df["DIGM_r3"] = digm(df, m3 & df["_kcal__d2"].notna(), zero_rule="positive")
