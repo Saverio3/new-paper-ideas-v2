@@ -25,3 +25,10 @@ Public paediatric pneumonia chest X-ray dataset (Kermany et al. / "chest-xray-pn
 
 ## Provenance
 From `Saverio3/agent-context` (branch `archive-2026-11-06`): `pilots/imaging/{kids,change}.py`, `results/imaging/{KIDS,CHANGE}.md`.
+
+## v2 — external validation (next step to make it publishable)
+`code/xray_pilot_v2.py` extends the pilot with the missing ingredient for a paper:
+cross-dataset **external validation** (Kermany ↔ VinDr-PCXR), bootstrap 95% CIs,
+and a significance test on the adult-vs-ImageNet gap. See `code/RUNME.md` for how
+to get the data (Kaggle key for Kermany; PhysioNet credentialing for VinDr-PCXR)
+and run it on a free GPU. Not runnable in Claude's sandbox (gated data + GPU).
