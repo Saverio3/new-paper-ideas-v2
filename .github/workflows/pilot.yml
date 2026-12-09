@@ -1,64 +1,19 @@
-name: Geography Trap - full study v2
+name: Geography Trap - Meridian v3 follow-ups
 on:
-  workflow_dispatch:
-    inputs:
-      reps:
-        description: Replications per scenario (main study)
-        default: '200'
-        type: string
+  workflow_dispatch: {}
 permissions:
   contents: write
 env:
-  OPENBLAS_NUM_THREADS: '1'
-  OMP_NUM_THREADS: '1'
-  MKL_NUM_THREADS: '1'
-  NJOBS: '20'
+  OPENBLAS_NUM_THREADS: '4'
+  OMP_NUM_THREADS: '4'
 jobs:
-  simulate:
+  converge:
     runs-on: ubuntu-latest
     timeout-minutes: 340
     strategy:
       fail-fast: false
       matrix:
-        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
-    steps:
-      - uses: actions/checkout@v4
-        env:
-          GIT_DEFAULT_HASH: sha256
-        with:
-          ref: paper-geography-trap
-          persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-          cache: pip
-      - run: python -m pip install -r requirements.txt
-      - name: Main study (four chunks in parallel on a 4-core runner)
-        env:
-          REPS: ${{ inputs.reps || '200' }}
-        run: |
-          NCH=$((4*NJOBS)); PIDS=""
-          for j in 0 1 2 3; do
-            C=$((4*${{ matrix.job }}+j))
-            python study.py --reps "$REPS" --chunk $C --nchunks $NCH --out chunks & PIDS="$PIDS $!"
-          done
-          for p in $PIDS; do wait $p; done
-          ls chunks | wc -l
-      - uses: actions/upload-artifact@v4
-        with:
-          name: main-${{ matrix.job }}
-          path: chunks/
-          if-no-files-found: error
-  meridian_extra:
-    runs-on: ubuntu-latest
-    timeout-minutes: 340
-    strategy:
-      fail-fast: false
-      matrix:
-        job: [0, 1, 2, 3]
-    env:
-      OPENBLAS_NUM_THREADS: '4'
-      OMP_NUM_THREADS: '4'
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
     steps:
       - uses: actions/checkout@v4
         env:
@@ -71,11 +26,36 @@ jobs:
           python-version: '3.11'
           cache: pip
       - run: python -m pip install -r requirements.txt -r requirements-meridian.txt
-      - run: python meridian_study.py --chunk ${{ matrix.job }} --nchunks 4 --arms observed_k8 --out mchunks
+      - run: python meridian_v3.py --mode converge --chunk ${{ matrix.job }} --nchunks 10 --out v3chunks
       - uses: actions/upload-artifact@v4
         with:
-          name: meridian-extra-${{ matrix.job }}
-          path: mchunks/
+          name: v3-converge-${{ matrix.job }}
+          path: v3chunks/
+          if-no-files-found: error
+  high:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        job: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+    steps:
+      - uses: actions/checkout@v4
+        env:
+          GIT_DEFAULT_HASH: sha256
+        with:
+          ref: paper-geography-trap
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - run: python -m pip install -r requirements.txt -r requirements-meridian.txt
+      - run: python meridian_v3.py --mode high --chunk ${{ matrix.job }} --nchunks 10 --out v3chunks
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v3-high-${{ matrix.job }}
+          path: v3chunks/
           if-no-files-found: error
   realdata:
     runs-on: ubuntu-latest
@@ -83,10 +63,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        proxy: [sales_share, media_share]
-    env:
-      OPENBLAS_NUM_THREADS: '4'
-      OMP_NUM_THREADS: '4'
+        job: [0, 1]
     steps:
       - uses: actions/checkout@v4
         env:
@@ -99,14 +76,14 @@ jobs:
           python-version: '3.11'
           cache: pip
       - run: python -m pip install -r requirements.txt -r requirements-meridian.txt
-      - run: python real_data.py --meridian --proxy ${{ matrix.proxy }} --out rd
+      - run: python meridian_v3.py --mode realdata --chunk ${{ matrix.job }} --nchunks 2 --out v3chunks
       - uses: actions/upload-artifact@v4
         with:
-          name: realdata-${{ matrix.proxy }}
-          path: rd/
+          name: v3-realdata-${{ matrix.job }}
+          path: v3chunks/
           if-no-files-found: error
   combine:
-    needs: [simulate, meridian_extra, realdata]
+    needs: [converge, high, realdata]
     if: always()
     runs-on: ubuntu-latest
     steps:
@@ -122,33 +99,17 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - uses: actions/download-artifact@v4
         with:
-          pattern: main-*
+          pattern: v3-*
           merge-multiple: true
-          path: chunks
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: meridian-extra-*
-          merge-multiple: true
-          path: mchunks
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: realdata-*
-          merge-multiple: true
-          path: rd
-      - name: Combine and analyse
-        env:
-          REPS: ${{ inputs.reps || '200' }}
+          path: results/meridian_v3
+      - name: Analyse
         run: |
-          echo "main chunks: $(ls chunks | wc -l) (expect 80)  meridian extra: $(ls mchunks | wc -l) (expect 40)  real data: $(ls rd | wc -l) (expect 2)"
-          python study.py --reps "$REPS" --out chunks --combine results/main
-          mkdir -p results/meridian results/real_data
-          python -c "import pandas as pd,glob; kw=dict(keep_default_na=False, na_values=['']); pd.concat([pd.read_csv('results_v1/meridian/meridian.csv', **kw)]+[pd.read_csv(f, **kw) for f in sorted(glob.glob('mchunks/*.csv'))]).to_csv('results/meridian/meridian.csv', index=False)"
-          python -c "import pandas as pd,glob; kw=dict(keep_default_na=False, na_values=['']); pd.concat([pd.read_csv(f, **kw) for f in sorted(glob.glob('rd/*.csv'))]).to_csv('results/real_data/real_data_meridian.csv', index=False)"
-          python analyse.py results/main/raw.csv results/meridian/meridian.csv results/real_data/real_data_meridian.csv | tee results/verdict.txt
+          echo "converge: $(ls results/meridian_v3/v3_converge_* | wc -l) (expect 40)  high: $(ls results/meridian_v3/v3_high_* | wc -l) (expect 20)  realdata: $(ls results/meridian_v3/v3_realdata_* | wc -l) (expect 2)"
+          python analyse_v3.py results/meridian_v3 results/meridian/meridian.csv | tee results/meridian_v3/summary_v3.txt
       - name: Commit results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add results
-          git commit -m "Full-study v2 results (${{ github.run_id }}) [skip ci]"
+          git add results/meridian_v3
+          git commit -m "Meridian v3 follow-up results (${{ github.run_id }}) [skip ci]"
           for i in 1 2 3; do git pull --rebase origin paper-geography-trap && git push origin HEAD:paper-geography-trap && break; sleep 5; done
