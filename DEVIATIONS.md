@@ -10,3 +10,7 @@
    sugar constraint and a dietitian-curated candidate list the optimiser picks fortified
    sweet foods (frosted cereal, chocolate sandwich cookies). Planned fix: FPED-based added-
    sugar and food-group constraints and an expert-curated, acceptability-scored food list.
+4. v2 redesign after the pilot (see DESIGN_v2.md): added-sugar guard-rail, rule-based and
+   dietitian-editable candidate list, mixed-integer "fewest foods changed" objective, and
+   a supplement scenario (vitamin D and EPA+DHA). Pre-selecting 60 foods per woman to speed
+   up the solver was tried on synthetic diets and rejected (more changes, higher cost).

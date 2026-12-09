@@ -1,0 +1,49 @@
+name: Preconception swaps v2 - optimise
+on:
+  push:
+    paths: ['.github/workflows/optimise_v2.yml']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  main:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        chunk: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@v4
+        env: {GIT_DEFAULT_HASH: sha256}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install pandas pyarrow numpy scipy xlrd
+      - run: python optimise_v2.py run main ${{ matrix.chunk }} 20
+      - name: commit
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -f results/v2_main_part${{ matrix.chunk }}.parquet
+          git commit -m "v2 main part ${{ matrix.chunk }} [skip ci]" || exit 0
+          for i in $(seq 1 12); do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push && break; sleep $((RANDOM % 40 + 5)); done
+  robust:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [ear, cand_strict, cand_broad, day1, j_only, max3, cost]
+        chunk: [0, 1, 2]
+    steps:
+      - uses: actions/checkout@v4
+        env: {GIT_DEFAULT_HASH: sha256}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install pandas pyarrow numpy scipy xlrd
+      - run: python optimise_v2.py run ${{ matrix.variant }} ${{ matrix.chunk }} 3
+      - name: commit
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -f results/v2_${{ matrix.variant }}_part${{ matrix.chunk }}.parquet
+          git commit -m "v2 ${{ matrix.variant }} part ${{ matrix.chunk }} [skip ci]" || exit 0
+          for i in $(seq 1 12); do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push && break; sleep $((RANDOM % 40 + 5)); done
