@@ -1,0 +1,101 @@
+{
+ "n_la_england": 336,
+ "n_la_wales": 22,
+ "years": [
+  2012,
+  2013,
+  2014,
+  2016,
+  2017,
+  2018,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "H1_beta_pp": [
+  -0.3111821276674029,
+  0.1903068797050802,
+  -0.68418361188936,
+  0.06181935655455428
+ ],
+ "wild_bootstrap_p": 0.12406203101550775,
+ "RI_p": 0.21078921078921078,
+ "RI_sd": 0.25073158078898633,
+ "MDE_pp_80": 0.7020484262091616,
+ "H2_pretrend_chi2": 16.917054686213266,
+ "H2_pretrend_p": 0.0095929634640886,
+ "H3_first_year": [
+  -0.29031785022570994,
+  0.23314565114458394
+ ],
+ "H3_later_years": [
+  -0.322022984924619,
+  0.22324347045365367
+ ],
+ "robustness": [
+  {
+   "check": "main",
+   "beta_pp": -0.3111821276674029,
+   "se": 0.1903068797050802,
+   "lo": -0.68418361188936,
+   "hi": 0.06181935655455428
+  },
+  {
+   "check": "include COVID years 2019-20",
+   "beta_pp": -0.3099269432150154,
+   "se": 0.19027806225561122,
+   "lo": -0.6828719452360135,
+   "hi": 0.0630180588059826
+  },
+  {
+   "check": "drop 2021/22",
+   "beta_pp": -0.26015691262844115,
+   "se": 0.20452689053818496,
+   "lo": -0.6610296180832836,
+   "hi": 0.14071579282640134
+  },
+  {
+   "check": "England excluding London",
+   "beta_pp": -0.505096332015375,
+   "se": 0.1886295654289006,
+   "lo": -0.8748102802560201,
+   "hi": -0.13538238377472978
+  },
+  {
+   "check": "unweighted",
+   "beta_pp": -0.3078291766073034,
+   "se": 0.2517439373690905,
+   "lo": -0.8012472938507208,
+   "hi": 0.18558894063611397
+  },
+  {
+   "check": "LA-specific linear trends",
+   "beta_pp": -0.925715601046187,
+   "se": 0.23412346504805556,
+   "lo": -1.384597592540376,
+   "hi": -0.4668336095519981
+  },
+  {
+   "check": "log-odds scale",
+   "beta_pp": -0.03383130078061825,
+   "se": 0.018332868842105752,
+   "lo": -0.06976372371114553,
+   "hi": 0.0021011221499090196
+  }
+ ],
+ "synth_post_gap_mean": -0.43104796599932627,
+ "synth_pre_rmse": 0.10986978101969432,
+ "synth_weights": {
+  "East Midlands region (statistical)": 0.0,
+  "East of England region (statistical)": 0.0,
+  "London region (statistical)": 0.0,
+  "North East region (statistical)": 0.0,
+  "North West region (statistical)": 0.923,
+  "South East region (statistical)": 0.0,
+  "South West region (statistical)": 0.0,
+  "West Midlands region (statistical)": 0.077,
+  "Yorkshire and the Humber region (statistical)": 0.0
+ },
+ "verdict": "NO-GO (pre-trends)"
+}
