@@ -44,6 +44,7 @@ CAT = ["race", "educ", "marital", "smoke", "alcohol"]
 # ------------------------------------------------------------------ data
 def load():
     df = pd.read_parquet("data/analysis.parquet")
+    df = df[df["cycle"] != "J"].reset_index(drop=True)  # 2017-18 is inside P; J is for replicate.py only
     df["stratum"] = df["cycle"] + "_" + df["SDMVSTRA"].astype(int).astype(str)
     df["psu"] = df["stratum"] + "_" + df["SDMVPSU"].astype(int).astype(str)
     base = (df["age"].between(18, 44)) & (~df["excl"])

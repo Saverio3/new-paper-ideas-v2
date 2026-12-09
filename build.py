@@ -8,7 +8,7 @@ warnings.simplefilter("ignore", pd.errors.PerformanceWarning)
 from scipy.stats import norm
 
 D = "data/nhanes/"
-CYC = {"H": "", "I": "", "P": "P_"}
+CYC = {"H": "", "I": "", "P": "P_", "J": ""}  # J (2017-18) used only by replicate.py
 
 
 def rd(comp, c):
@@ -213,8 +213,8 @@ def main():
         # multi-cycle weights: 2013-14 & 2015-16 are 2-year, P is 3.2-year (NCHS guidance)
         rows.append(df)
     df = pd.concat(rows, ignore_index=True).copy()
-    yrs = {"H": 2.0, "I": 2.0, "P": 3.2}
-    for cs in ["HI", "HIP", "IP"]:
+    yrs = {"H": 2.0, "I": 2.0, "P": 3.2, "J": 2.0}
+    for cs in ["HI", "HIP", "IP", "HIJ"]:
         tot = sum(yrs[c] for c in cs)
         for d in ["d1", "d2"]:
             src = "wt_d1" if d == "d1" else "wt_d2"
