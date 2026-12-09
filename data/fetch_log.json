@@ -1,0 +1,13 @@
+{
+ "downloaded_utc": "2026-12-09T19:02:17.035872",
+ "files": {
+  "2019": "https://download.medicaid.gov/data/StateDrugUtilizationData-2019.csv",
+  "2020": "https://download.medicaid.gov/data/sdud2020_updatedJuly2026.csv",
+  "2021": "https://download.medicaid.gov/data/sdud2021_updatedJuly2026.csv",
+  "2022": "https://download.medicaid.gov/data/sdud2022_updatedJuly2026.csv",
+  "2023": "https://download.medicaid.gov/data/sdud2023_updatedJuly2026.csv",
+  "2024": "https://download.medicaid.gov/data/sdud2024_updatedJuly2026.csv",
+  "2025": "https://download.medicaid.gov/data/sdud2025_updatedjuly2026.csv"
+ },
+ "failed": []
+}
