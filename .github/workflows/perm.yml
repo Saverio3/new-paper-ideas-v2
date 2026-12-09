@@ -23,6 +23,6 @@ jobs:
       - name: commit
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add -f results/perm_*.parquet results/perm_observed.json 2>/dev/null || true
+          for f in results/perm_*.parquet results/perm_observed.json; do [ -f "$f" ] && git add -f "$f"; done
           git commit -m "Permutation part ${{ matrix.part }} [skip ci]" || exit 0
           for i in 1 2 3 4 5 6 7 8; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push && break; sleep $((RANDOM % 30 + 5)); done
