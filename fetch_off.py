@@ -34,11 +34,21 @@ WANT = [
 def main():
     t0 = time.time()
     path = "/tmp/off.csv.gz"
-    with requests.get(URL, stream=True, timeout=600) as r:
-        r.raise_for_status()
-        with open(path, "wb") as f:
-            for chunk in r.iter_content(1 << 22):
-                f.write(chunk)
+    # OFF asks bulk users to identify themselves; plain python-requests gets 403
+    hdr = {"User-Agent": "HFSS-bunching-research/1.0 (academic; github.com/Saverio3)"}
+    for url in (URL, URL.replace("static.openfoodfacts.org", "world.openfoodfacts.org")):
+        try:
+            with requests.get(url, stream=True, timeout=600, headers=hdr) as r:
+                r.raise_for_status()
+                with open(path, "wb") as f:
+                    for chunk in r.iter_content(1 << 22):
+                        f.write(chunk)
+            break
+        except Exception as e:
+            print("download failed", url, e, flush=True)
+    else:
+        import subprocess
+        subprocess.run(["curl", "-L", "-A", hdr["User-Agent"], "-o", path, URL], check=True)
     print("downloaded", round(time.time() - t0), "s", flush=True)
     csv.field_size_limit(sys.maxsize)
     with gzip.open(path, "rt", encoding="utf-8", errors="replace") as fh:
