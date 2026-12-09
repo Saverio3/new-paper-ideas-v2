@@ -1,0 +1,723 @@
+{
+ "downloaded_utc": "2026-12-09T19:03:40.263185",
+ "files": {
+  "DEMO_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DEMO_F.xpt",
+   "rows": 10537,
+   "cols": 43
+  },
+  "RXQ_RX_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/RXQ_RX_F.xpt",
+   "rows": 20905,
+   "cols": 7
+  },
+  "DR1TOT_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DR1TOT_F.xpt",
+   "rows": 10253,
+   "cols": 166
+  },
+  "DR2TOT_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DR2TOT_F.xpt",
+   "rows": 10253,
+   "cols": 83
+  },
+  "DR1IFF_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DR1IFF_F.xpt",
+   "rows": 150991,
+   "cols": 85
+  },
+  "DR2IFF_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DR2IFF_F.xpt",
+   "rows": 129141,
+   "cols": 85
+  },
+  "DRXFCD_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DRXFCD_F.xpt",
+   "rows": 7253,
+   "cols": 3
+  },
+  "BMX_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BMX_F.xpt",
+   "rows": 10253,
+   "cols": 23
+  },
+  "SMQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/SMQ_F.xpt",
+   "rows": 7528,
+   "cols": 37
+  },
+  "ALQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/ALQ_F.xpt",
+   "rows": 6059,
+   "cols": 9
+  },
+  "PAQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/PAQ_F.xpt",
+   "rows": 9771,
+   "cols": 21
+  },
+  "DIQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DIQ_F.xpt",
+   "rows": 10109,
+   "cols": 20
+  },
+  "BPQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BPQ_F.xpt",
+   "rows": 6889,
+   "cols": 21
+  },
+  "MCQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/MCQ_F.xpt",
+   "rows": 10109,
+   "cols": 81
+  },
+  "DPQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DPQ_F.xpt",
+   "rows": 6360,
+   "cols": 11
+  },
+  "HIQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/HIQ_F.xpt",
+   "rows": 10537,
+   "cols": 16
+  },
+  "INQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/INQ_F.xpt",
+   "rows": 10537,
+   "cols": 15
+  },
+  "WHQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/WHQ_F.xpt",
+   "rows": 6889,
+   "cols": 63
+  },
+  "DBQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DBQ_F.xpt",
+   "rows": 10537,
+   "cols": 55
+  },
+  "GHB_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/GHB_F.xpt",
+   "rows": 7369,
+   "cols": 2
+  },
+  "DSQTOT_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DSQTOT_F.xpt",
+   "rows": 10537,
+   "cols": 38
+  },
+  "DS1TOT_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DS1TOT_F.xpt",
+   "rows": 10253,
+   "cols": 48
+  },
+  "DS2TOT_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/DS2TOT_F.xpt",
+   "rows": 10253,
+   "cols": 48
+  },
+  "FSQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/FSQ_F.xpt",
+   "rows": 10537,
+   "cols": 44
+  },
+  "HUQ_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/HUQ_F.xpt",
+   "rows": 10537,
+   "cols": 10
+  },
+  "BIOPRO_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/BIOPRO_F.xpt",
+   "rows": 7369,
+   "cols": 37
+  },
+  "GLU_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/GLU_F.xpt",
+   "rows": 3581,
+   "cols": 8
+  },
+  "TCHOL_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/TCHOL_F.xpt",
+   "rows": 8591,
+   "cols": 3
+  },
+  "HDL_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/HDL_F.xpt",
+   "rows": 8591,
+   "cols": 3
+  },
+  "ALB_CR_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/ALB_CR_F.xpt",
+   "rows": 8591,
+   "cols": 11
+  },
+  "CBC_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/CBC_F.xpt",
+   "rows": 9835,
+   "cols": 21
+  },
+  "FERTIN_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/FERTIN_F.xpt",
+   "rows": 3521,
+   "cols": 3
+  },
+  "VID_F": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2009/DataFiles/VID_F.xpt",
+   "rows": 9835,
+   "cols": 9
+  },
+  "FPED_DR1TOT_F": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_DR1TOT_0910_sas.exe",
+   "rows": 10253,
+   "cols": 51
+  },
+  "FPED_DR2TOT_F": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_DR2TOT_0910_sas.exe",
+   "rows": 10253,
+   "cols": 52
+  },
+  "FPED_0910.xls": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_0910.xls"
+  },
+  "DEMO_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DEMO_G.xpt",
+   "rows": 9756,
+   "cols": 48
+  },
+  "RXQ_RX_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/RXQ_RX_G.xpt",
+   "rows": 18704,
+   "cols": 7
+  },
+  "DR1TOT_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DR1TOT_G.xpt",
+   "rows": 9338,
+   "cols": 166
+  },
+  "DR2TOT_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DR2TOT_G.xpt",
+   "rows": 9338,
+   "cols": 83
+  },
+  "DR1IFF_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DR1IFF_G.xpt",
+   "rows": 126503,
+   "cols": 85
+  },
+  "DR2IFF_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DR2IFF_G.xpt",
+   "rows": 112101,
+   "cols": 85
+  },
+  "DRXFCD_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DRXFCD_G.xpt",
+   "rows": 7618,
+   "cols": 3
+  },
+  "BMX_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BMX_G.xpt",
+   "rows": 9338,
+   "cols": 26
+  },
+  "SMQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/SMQ_G.xpt",
+   "rows": 6790,
+   "cols": 30
+  },
+  "ALQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/ALQ_G.xpt",
+   "rows": 5615,
+   "cols": 10
+  },
+  "PAQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/PAQ_G.xpt",
+   "rows": 9107,
+   "cols": 21
+  },
+  "DIQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DIQ_G.xpt",
+   "rows": 9364,
+   "cols": 53
+  },
+  "BPQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BPQ_G.xpt",
+   "rows": 6175,
+   "cols": 15
+  },
+  "MCQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/MCQ_G.xpt",
+   "rows": 9364,
+   "cols": 92
+  },
+  "DPQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DPQ_G.xpt",
+   "rows": 5615,
+   "cols": 11
+  },
+  "HIQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/HIQ_G.xpt",
+   "rows": 9756,
+   "cols": 17
+  },
+  "INQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/INQ_G.xpt",
+   "rows": 9756,
+   "cols": 15
+  },
+  "WHQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/WHQ_G.xpt",
+   "rows": 6175,
+   "cols": 63
+  },
+  "DBQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DBQ_G.xpt",
+   "rows": 9756,
+   "cols": 43
+  },
+  "GHB_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/GHB_G.xpt",
+   "rows": 6549,
+   "cols": 2
+  },
+  "DSQTOT_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DSQTOT_G.xpt",
+   "rows": 9756,
+   "cols": 39
+  },
+  "DS1TOT_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DS1TOT_G.xpt",
+   "rows": 9338,
+   "cols": 49
+  },
+  "DS2TOT_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/DS2TOT_G.xpt",
+   "rows": 9338,
+   "cols": 49
+  },
+  "FSQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/FSQ_G.xpt",
+   "rows": 9756,
+   "cols": 39
+  },
+  "HUQ_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/HUQ_G.xpt",
+   "rows": 9756,
+   "cols": 10
+  },
+  "BIOPRO_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/BIOPRO_G.xpt",
+   "rows": 6549,
+   "cols": 38
+  },
+  "GLU_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/GLU_G.xpt",
+   "rows": 3239,
+   "cols": 8
+  },
+  "TCHOL_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/TCHOL_G.xpt",
+   "rows": 7821,
+   "cols": 3
+  },
+  "HDL_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/HDL_G.xpt",
+   "rows": 7821,
+   "cols": 3
+  },
+  "ALB_CR_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/ALB_CR_G.xpt",
+   "rows": 7821,
+   "cols": 6
+  },
+  "CBC_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/CBC_G.xpt",
+   "rows": 8956,
+   "cols": 21
+  },
+  "VID_G": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2011/DataFiles/VID_G.xpt",
+   "rows": 8956,
+   "cols": 9
+  },
+  "FPED_DR1TOT_G": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_DR1TOT_1112_sas.exe",
+   "rows": 9338,
+   "cols": 51
+  },
+  "FPED_DR2TOT_G": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_DR2TOT_1112_sas.exe",
+   "rows": 9338,
+   "cols": 52
+  },
+  "FPED_1112.xls": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_1112.xls"
+  },
+  "DEMO_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DEMO_H.xpt",
+   "rows": 10175,
+   "cols": 47
+  },
+  "RXQ_RX_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/RXQ_RX_H.xpt",
+   "rows": 20194,
+   "cols": 13
+  },
+  "DR1TOT_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DR1TOT_H.xpt",
+   "rows": 9813,
+   "cols": 168
+  },
+  "DR2TOT_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DR2TOT_H.xpt",
+   "rows": 9813,
+   "cols": 85
+  },
+  "DR1IFF_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DR1IFF_H.xpt",
+   "rows": 131394,
+   "cols": 84
+  },
+  "DR2IFF_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DR2IFF_H.xpt",
+   "rows": 112578,
+   "cols": 84
+  },
+  "DRXFCD_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DRXFCD_H.xpt",
+   "rows": 8536,
+   "cols": 3
+  },
+  "BMX_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BMX_H.xpt",
+   "rows": 9813,
+   "cols": 26
+  },
+  "SMQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/SMQ_H.xpt",
+   "rows": 7168,
+   "cols": 32
+  },
+  "ALQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/ALQ_H.xpt",
+   "rows": 5924,
+   "cols": 10
+  },
+  "PAQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/PAQ_H.xpt",
+   "rows": 9484,
+   "cols": 96
+  },
+  "DIQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DIQ_H.xpt",
+   "rows": 9770,
+   "cols": 54
+  },
+  "BPQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BPQ_H.xpt",
+   "rows": 6464,
+   "cols": 14
+  },
+  "MCQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/MCQ_H.xpt",
+   "rows": 9770,
+   "cols": 95
+  },
+  "DPQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DPQ_H.xpt",
+   "rows": 5924,
+   "cols": 11
+  },
+  "HIQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/HIQ_H.xpt",
+   "rows": 10175,
+   "cols": 17
+  },
+  "INQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/INQ_H.xpt",
+   "rows": 10175,
+   "cols": 15
+  },
+  "WHQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/WHQ_H.xpt",
+   "rows": 6464,
+   "cols": 34
+  },
+  "DBQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DBQ_H.xpt",
+   "rows": 10175,
+   "cols": 51
+  },
+  "GHB_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GHB_H.xpt",
+   "rows": 6979,
+   "cols": 2
+  },
+  "DSQTOT_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DSQTOT_H.xpt",
+   "rows": 10175,
+   "cols": 39
+  },
+  "DS1TOT_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DS1TOT_H.xpt",
+   "rows": 9813,
+   "cols": 49
+  },
+  "DS2TOT_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/DS2TOT_H.xpt",
+   "rows": 9813,
+   "cols": 49
+  },
+  "FSQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/FSQ_H.xpt",
+   "rows": 10175,
+   "cols": 40
+  },
+  "HUQ_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/HUQ_H.xpt",
+   "rows": 10175,
+   "cols": 10
+  },
+  "BIOPRO_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/BIOPRO_H.xpt",
+   "rows": 6979,
+   "cols": 38
+  },
+  "INS_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/INS_H.xpt",
+   "rows": 3329,
+   "cols": 6
+  },
+  "GLU_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/GLU_H.xpt",
+   "rows": 3329,
+   "cols": 6
+  },
+  "TCHOL_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/TCHOL_H.xpt",
+   "rows": 8291,
+   "cols": 3
+  },
+  "HDL_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/HDL_H.xpt",
+   "rows": 8291,
+   "cols": 3
+  },
+  "ALB_CR_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/ALB_CR_H.xpt",
+   "rows": 8291,
+   "cols": 6
+  },
+  "CBC_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/CBC_H.xpt",
+   "rows": 9422,
+   "cols": 21
+  },
+  "VID_H": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2013/DataFiles/VID_H.xpt",
+   "rows": 9422,
+   "cols": 9
+  },
+  "FPED_DR1TOT_H": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_DR1TOT_1314_sas.exe",
+   "rows": 9813,
+   "cols": 51
+  },
+  "FPED_DR2TOT_H": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_DR2TOT_1314_sas.exe",
+   "rows": 9813,
+   "cols": 51
+  },
+  "FPED_1314.xls": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_1314.xls"
+  },
+  "DEMO_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DEMO_I.xpt",
+   "rows": 9971,
+   "cols": 47
+  },
+  "RXQ_RX_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/RXQ_RX_I.xpt",
+   "rows": 19647,
+   "cols": 13
+  },
+  "DR1TOT_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DR1TOT_I.xpt",
+   "rows": 9544,
+   "cols": 168
+  },
+  "DR2TOT_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DR2TOT_I.xpt",
+   "rows": 9544,
+   "cols": 85
+  },
+  "DR1IFF_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DR1IFF_I.xpt",
+   "rows": 121481,
+   "cols": 84
+  },
+  "DR2IFF_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DR2IFF_I.xpt",
+   "rows": 100680,
+   "cols": 84
+  },
+  "DRXFCD_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DRXFCD_I.xpt",
+   "rows": 8690,
+   "cols": 3
+  },
+  "BMX_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BMX_I.xpt",
+   "rows": 9544,
+   "cols": 26
+  },
+  "SMQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/SMQ_I.xpt",
+   "rows": 7001,
+   "cols": 42
+  },
+  "ALQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALQ_I.xpt",
+   "rows": 5735,
+   "cols": 10
+  },
+  "PAQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/PAQ_I.xpt",
+   "rows": 9255,
+   "cols": 94
+  },
+  "DIQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DIQ_I.xpt",
+   "rows": 9575,
+   "cols": 54
+  },
+  "BPQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BPQ_I.xpt",
+   "rows": 6327,
+   "cols": 11
+  },
+  "MCQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/MCQ_I.xpt",
+   "rows": 9575,
+   "cols": 90
+  },
+  "DPQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DPQ_I.xpt",
+   "rows": 5735,
+   "cols": 11
+  },
+  "HIQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HIQ_I.xpt",
+   "rows": 9971,
+   "cols": 17
+  },
+  "INQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/INQ_I.xpt",
+   "rows": 9971,
+   "cols": 16
+  },
+  "WHQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/WHQ_I.xpt",
+   "rows": 6327,
+   "cols": 37
+  },
+  "DBQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DBQ_I.xpt",
+   "rows": 9971,
+   "cols": 51
+  },
+  "GHB_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GHB_I.xpt",
+   "rows": 6744,
+   "cols": 2
+  },
+  "DSQTOT_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DSQTOT_I.xpt",
+   "rows": 9971,
+   "cols": 39
+  },
+  "DS1TOT_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DS1TOT_I.xpt",
+   "rows": 9544,
+   "cols": 49
+  },
+  "DS2TOT_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/DS2TOT_I.xpt",
+   "rows": 9544,
+   "cols": 49
+  },
+  "FSQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/FSQ_I.xpt",
+   "rows": 9971,
+   "cols": 49
+  },
+  "HUQ_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HUQ_I.xpt",
+   "rows": 9971,
+   "cols": 10
+  },
+  "BIOPRO_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/BIOPRO_I.xpt",
+   "rows": 6744,
+   "cols": 38
+  },
+  "INS_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/INS_I.xpt",
+   "rows": 3191,
+   "cols": 7
+  },
+  "GLU_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/GLU_I.xpt",
+   "rows": 3191,
+   "cols": 4
+  },
+  "TCHOL_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/TCHOL_I.xpt",
+   "rows": 8021,
+   "cols": 3
+  },
+  "HDL_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/HDL_I.xpt",
+   "rows": 8021,
+   "cols": 3
+  },
+  "ALB_CR_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/ALB_CR_I.xpt",
+   "rows": 8608,
+   "cols": 8
+  },
+  "CBC_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/CBC_I.xpt",
+   "rows": 9165,
+   "cols": 21
+  },
+  "FERTIN_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/FERTIN_I.xpt",
+   "rows": 3252,
+   "cols": 3
+  },
+  "VID_I": {
+   "url": "https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2015/DataFiles/VID_I.xpt",
+   "rows": 9165,
+   "cols": 9
+  },
+  "FPED_DR1TOT_I": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_DR1TOT_1516_sas.exe",
+   "rows": 9544,
+   "cols": 51
+  },
+  "FPED_DR2TOT_I": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_DR2TOT_1516_sas.exe",
+   "rows": 9544,
+   "cols": 51
+  },
+  "FPED_1516.xls": {
+   "url": "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/FPED_1516.xls"
+  }
+ },
+ "failed": [
+  "INS_F",
+  "INS_G",
+  "FERTIN_G",
+  "FERTIN_H"
+ ]
+}
