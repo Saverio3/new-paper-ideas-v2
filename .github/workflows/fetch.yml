@@ -1,0 +1,24 @@
+name: GLP-1 births - fetch data
+on:
+  push:
+    paths: ['.github/workflows/fetch.yml', 'fetch_*.py']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+        env: {GIT_DEFAULT_HASH: sha256}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get install -y p7zip-full >/dev/null; pip install pandas pyarrow requests xlrd openpyxl
+      - run: python fetch_sdud.py
+      - name: commit data
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add data
+          git commit -m "Data snapshot (run ${{ github.run_id }}) [skip ci]" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push && break; sleep $((RANDOM % 20 + 5)); done
