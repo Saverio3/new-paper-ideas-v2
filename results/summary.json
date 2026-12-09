@@ -1,0 +1,46 @@
+{
+ "n": 12672,
+ "by_cycle": {
+  "H": 4424,
+  "I": 4153,
+  "J": 4095
+ },
+ "A_day1_vs_day2": 0.4444971015229393,
+ "B_day1_vs_mean": 0.6580810001515682,
+ "C_day1_vs_corrected": 0.4433608106518134,
+ "C_mean_vs_corrected": 0.6307134942867288,
+ "top3_jaccard_day1_day2": 0.4217459173016105,
+ "kappa_day1_day2": 0.21039267553059254,
+ "CI_A_B_C": [
+  [
+   0.4300588559257683,
+   0.4589427492696958
+  ],
+  [
+   0.6453685410557101,
+   0.6713314228786966
+  ],
+  [
+   0.42878963390721503,
+   0.4567851989555944
+  ]
+ ],
+ "mean_kcal_day1_day2": [
+  2135.905523180593,
+  2007.629310125739
+ ],
+ "rule_tau": 0.012755505364200875,
+ "rule_test_share_asked": 0.3148139994779602,
+ "rule_test_agree_day1_only": 0.43478396534588154,
+ "rule_test_agree_with_rule": 0.5202812654104387,
+ "rule_test_agree_everyone_2days": 0.6223880618590208,
+ "rule_test_agree_random_same_share": 0.4936255351430687,
+ "H1": true,
+ "H2": true,
+ "H3_gain_points": 8.54973000645572,
+ "H3": false,
+ "H4_episodic_agree": 0.7360747951294192,
+ "H4_spread_agree": 0.6707680391774113,
+ "H4": false,
+ "verdict": "PARTIAL (second day matters, rule gains < 10 points)"
+}
