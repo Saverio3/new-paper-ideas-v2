@@ -1,0 +1,28 @@
+name: Preconception swaps - optimise
+on:
+  push:
+    paths: ['.github/workflows/optimise.yml']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  opt:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [main, ear, no_fortified, cand100, cand400, cost, day1, j_only]
+    steps:
+      - uses: actions/checkout@v4
+        env: {GIT_DEFAULT_HASH: sha256}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install pandas pyarrow numpy scipy
+      - run: python optimise.py ${{ matrix.variant }}
+      - name: commit
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -f results/opt_${{ matrix.variant }}.parquet
+          git commit -m "Optimisation ${{ matrix.variant }} [skip ci]" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push && break; sleep $((RANDOM % 30 + 5)); done
