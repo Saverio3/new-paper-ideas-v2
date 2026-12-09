@@ -1,11 +1,11 @@
-flag,label,variable,direction,threshold_women,threshold_men,weight,notes_for_dietitian
-fibre_low,Fibre below 14 g per 1000 kcal,fibre_per1000,low,14,14,1,US DGA density target; edit threshold/weight
-fruitveg_low,Fruit + vegetables below 2.5 cup-equivalents,fruitveg_cup,low,2.5,2.5,1,roughly 5-a-day
-wholegrain_low,Whole grains below 1 oz-equivalent,wholegrain_oz,low,1,1,1,
-addsugar_high,Added sugar above 10% of energy,addsugar_pct,high,10,10,1,
-satfat_high,Saturated fat above 10% of energy,satfat_pct,high,10,10,1,
-sodium_high,Sodium above 2300 mg,sodium_mg,high,2300,2300,1,UK equivalent: salt above 6 g
-protein_low,Protein below 0.8 g per kg body weight,protein_gkg,low,0.8,0.8,1,
-calcium_low,Calcium below the EAR,calcium_mg,low,EAR,EAR,1,EAR by age and sex
-iron_low,Iron below the EAR,iron_mg,low,EAR,EAR,1,EAR by age and sex (8.1 mg women 19-50)
-alcohol_high,Alcohol above 16 g per day (14 UK units per week),alcohol_g,high,16,16,1,
+flag,label,variable,direction,threshold_women,threshold_men,weight,notes_for_dietitian,weight_evidence,weight_evidence_source
+fibre_low,Fibre below 14 g per 1000 kcal,fibre_per1000,low,14,14,1,US DGA density target; edit threshold/weight,2,UK SACN 2015 fibre 30 g; GBD dietary risk
+fruitveg_low,Fruit + vegetables below 2.5 cup-equivalents,fruitveg_cup,low,2.5,2.5,1,roughly 5-a-day,3,GBD 2017 leading dietary risk (fruit 65m DALYs; vegetables >2% of deaths)
+wholegrain_low,Whole grains below 1 oz-equivalent,wholegrain_oz,low,1,1,1,,3,GBD 2017 leading dietary risk (82m DALYs)
+addsugar_high,Added sugar above 10% of energy,addsugar_pct,high,10,10,1,,2,SACN 2015 free sugars; WHO 2015
+satfat_high,Saturated fat above 10% of energy,satfat_pct,high,10,10,1,,2,SACN 2019 saturated fat
+sodium_high,Sodium above 2300 mg,sodium_mg,high,2300,2300,1,UK equivalent: salt above 6 g,3,GBD 2017 leading dietary risk (70m DALYs)
+protein_low,Protein below 0.8 g per kg body weight,protein_gkg,low,0.8,0.8,1,,1,nutrient adequacy (RDA)
+calcium_low,Calcium below the EAR,calcium_mg,low,EAR,EAR,1,EAR by age and sex,1,nutrient adequacy (EAR)
+iron_low,Iron below the EAR,iron_mg,low,EAR,EAR,1,EAR by age and sex (8.1 mg women 19-50),1,nutrient adequacy (EAR)
+alcohol_high,Alcohol above 16 g per day (14 UK units per week),alcohol_g,high,16,16,1,,2,UK CMO low-risk drinking guidelines 2016

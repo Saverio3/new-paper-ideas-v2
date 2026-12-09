@@ -1,0 +1,139 @@
+{
+ "n": 12574,
+ "variance_ratio_within_between": {
+  "fibre_per1000": 1.18,
+  "fruitveg_cup": 1.46,
+  "wholegrain_oz": 1.56,
+  "addsugar_pct": 1.29,
+  "satfat_pct": 2.79,
+  "sodium_mg": 1.57,
+  "protein_gkg": 1.14,
+  "calcium_mg": 1.64,
+  "iron_mg": 1.58,
+  "alcohol_g": 0.97
+ },
+ "sim_agreement_with_truth": {
+  "1": [
+   0.46277217227576645,
+   0.4503813644071701,
+   0.4797956685798879
+  ],
+  "2": [
+   0.5321489844481743,
+   0.5226519692931482,
+   0.5456030202332766
+  ],
+  "3": [
+   0.5784786255857941,
+   0.5665068028864004,
+   0.5922560572859071
+  ],
+  "4": [
+   0.6145417824269159,
+   0.6079646585482361,
+   0.6233891088431273
+  ]
+ },
+ "sim_top3_coverage_1day": 0.7764623460370905,
+ "rules_test_2017_18": {
+  "day1_only": 0.46311094335990594,
+  "everyone_2_days": 0.5351896083180441,
+  "confidence_rule": 0.537585989321822,
+  "margin_rule": 0.5038943077932732,
+  "random_same_share": 0.4839301663863421,
+  "share_asked_confidence": 0.28387457049385767,
+  "share_asked_margin": 0.30207973542625133
+ },
+ "confidence_calibration": {
+  "0": {
+   "mean_conf": 0.174,
+   "share_correct": 0.117
+  },
+  "1": {
+   "mean_conf": 0.36,
+   "share_correct": 0.32
+  },
+  "2": {
+   "mean_conf": 0.481,
+   "share_correct": 0.536
+  },
+  "3": {
+   "mean_conf": 0.586,
+   "share_correct": 0.653
+  },
+  "4": {
+   "mean_conf": 0.756,
+   "share_correct": 0.688
+  }
+ },
+ "real_day1_vs_day2_uncapped": 0.4143140712054616,
+ "real_day1_vs_2daymean_uncapped": 0.6581542262053681,
+ "real_day1_vs_usual(BLUP)": 0.5745608493295686,
+ "subgroups": [
+  {
+   "group": "all",
+   "n": 12574,
+   "day1_vs_day2": 0.414,
+   "day1_vs_usual": 0.575,
+   "two_days_vs_usual": 0.764
+  },
+  {
+   "group": "women 18-44",
+   "n": 2599,
+   "day1_vs_day2": 0.401,
+   "day1_vs_usual": 0.583,
+   "two_days_vs_usual": 0.79
+  },
+  {
+   "group": "adults 65+",
+   "n": 3104,
+   "day1_vs_day2": 0.406,
+   "day1_vs_usual": 0.602,
+   "two_days_vs_usual": 0.759
+  },
+  {
+   "group": "day 1 weekend (Fri-Sun)",
+   "n": 7841,
+   "day1_vs_day2": 0.404,
+   "day1_vs_usual": 0.549,
+   "two_days_vs_usual": 0.756
+  },
+  {
+   "group": "day 1 weekday",
+   "n": 4733,
+   "day1_vs_day2": 0.422,
+   "day1_vs_usual": 0.593,
+   "two_days_vs_usual": 0.769
+  },
+  {
+   "group": "women",
+   "n": 6559,
+   "day1_vs_day2": 0.401,
+   "day1_vs_usual": 0.575,
+   "two_days_vs_usual": 0.764
+  },
+  {
+   "group": "men",
+   "n": 6015,
+   "day1_vs_day2": 0.428,
+   "day1_vs_usual": 0.575,
+   "two_days_vs_usual": 0.763
+  }
+ ],
+ "true_top_distribution": {
+  "fibre_low": 0.05,
+  "fruitveg_low": 0.09,
+  "wholegrain_low": 0.504,
+  "addsugar_high": 0.029,
+  "satfat_high": 0.001,
+  "sodium_high": 0.319,
+  "protein_low": 0.001,
+  "calcium_low": 0.003,
+  "iron_low": 0.0,
+  "alcohol_high": 0.004,
+  "none": 0.0
+ },
+ "H5": false,
+ "H6": true,
+ "H7": false
+}

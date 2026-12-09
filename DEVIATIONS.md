@@ -8,3 +8,4 @@
    dietitian's explicit ranking and weights (flags.csv) instead of equal weights.
 2. Reference C (shrunk 2-day mean) uses both recalls, so the "ask everyone" arm is partly
    circular; the full study should validate against a cohort with >= 3 recalls.
+3. Evidence-based flag weights (weight_evidence in flags.csv: GBD 2017 leading dietary risks = 3; SACN/WHO/CMO priorities = 2; nutrient adequacy = 1) added as a pre-specified sensitivity after v2; results/v2_summary_weight_evidence.json. Conclusions unchanged.

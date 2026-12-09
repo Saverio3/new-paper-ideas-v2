@@ -10,6 +10,9 @@ REPS = 20
 DRAWS = 200
 
 
+WCOL = "weight"
+
+
 def sev(Vv, flags, age, male):
     S = np.zeros((len(Vv), len(flags)))
     for j, (_, f) in enumerate(flags.iterrows()):
@@ -17,7 +20,7 @@ def sev(Vv, flags, age, male):
         thr = A.ear(f.variable, age, male) if str(f.threshold_women) == "EAR" else \
             np.where(male, float(f.threshold_men), float(f.threshold_women))
         s = (thr - v) / thr if f.direction == "low" else (v - thr) / thr
-        S[:, j] = np.clip(s, 0, None) * float(f.weight)
+        S[:, j] = np.clip(s, 0, None) * float(f[WCOL])
     return S
 
 
@@ -146,9 +149,12 @@ def main():
     gain_all = rr["everyone_2_days"] - rr["day1_only"]
     out["H6"] = (rr["confidence_rule"] - rr["day1_only"] >= gain_all / 2) and (rr["confidence_rule"] - rr["random_same_share"] >= 0.03)
     out["H7"] = out["sim_top3_coverage_1day"] >= 0.80
-    json.dump(out, open("results/v2_summary.json", "w"), indent=1, default=float)
+    json.dump(out, open(f"results/v2_summary{'' if WCOL == 'weight' else '_' + WCOL}.json", "w"), indent=1, default=float)
     print(json.dumps(out, indent=1, default=float))
 
 
 if __name__ == "__main__":
+    import sys
+    if len(sys.argv) > 1:
+        WCOL = sys.argv[1]
     main()
