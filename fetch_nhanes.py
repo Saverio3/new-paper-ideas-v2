@@ -8,10 +8,11 @@ import io, json, os, subprocess, zipfile, datetime as dt, glob, shutil
 import pandas as pd
 import requests
 
-CYCLES = {"H": ("2013-2014", "2013"), "I": ("2015-2016", "2015"), "P": ("2017-2020", "2017")}
+CYCLES = {"H": ("2013-2014", "2013"), "I": ("2015-2016", "2015"), "P": ("2017-2020", "2017"),
+          "J": ("2017-2018", "2017")}  # J added for exact replication of 2013-2018 papers
 COMPONENTS = ["DEMO", "RHQ", "DR1TOT", "DR2TOT", "DR1IFF", "DR2IFF", "DRXFCD", "BMX", "SMQ",
               "ALQ", "PAQ", "DIQ", "BPQ", "MCQ", "DPQ", "COT", "OCQ", "SLQ", "HIQ", "DS1TOT", "DS2TOT"]
-FPED = {"H": "1314", "I": "1516", "P": "1720"}
+FPED = {"H": "1314", "I": "1516", "P": "1720", "J": "1718"}
 FPED_BASE = "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/"
 UA = {"User-Agent": "Mozilla/5.0 (research data download)"}
 os.makedirs("data/nhanes", exist_ok=True)
@@ -39,7 +40,9 @@ def get(urls):
     return None, None
 
 
-for suf in CYCLES:
+import sys
+ONLY = sys.argv[1:] or list(CYCLES)
+for suf in ONLY:
     for comp in COMPONENTS:
         name, urls = nhanes_urls(comp, suf)
         u, b = get(urls)
@@ -70,5 +73,5 @@ for suf in CYCLES:
         log["files"][out] = {"url": u, "rows": len(df), "cols": len(df.columns)}
         print(out, df.shape, flush=True)
 
-json.dump(log, open("data/fetch_log.json", "w"), indent=1)
+json.dump(log, open(f"data/fetch_log_{''.join(ONLY)}.json", "w"), indent=1)
 print("failed:", log["failed"])
