@@ -1,0 +1,66 @@
+{
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/overweight-children-reception.csv?time=all": [
+  200,
+  446836
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/overweight-children-reception.csv?geo=ltla&time=all": [
+  200,
+  386215
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/healthy-weight-children-reception.csv?time=all": [
+  200,
+  428456
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/healthy-weight-children-reception.csv?geo=ltla&time=all": [
+  200,
+  371009
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/obesity-children-reception.csv?time=all": [
+  404,
+  65
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/obesity-children-reception.csv?geo=ltla&time=all": [
+  404,
+  65
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/obese-children-reception.csv?time=all": [
+  200,
+  430172
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/obese-children-reception.csv?geo=ltla&time=all": [
+  200,
+  373248
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/obesity-in-children-reception.csv?time=all": [
+  404,
+  68
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/obesity-in-children-reception.csv?geo=ltla&time=all": [
+  404,
+  68
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/underweight-children-reception.csv?time=all": [
+  200,
+  302545
+ ],
+ "https://www.ons.gov.uk/explore-local-statistics/api/v1/data/underweight-children-reception.csv?geo=ltla&time=all": [
+  200,
+  244563
+ ],
+ "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2015-16.xlsx": [
+  404,
+  50247
+ ],
+ "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2015-to-2016.xlsx": [
+  404,
+  50277
+ ],
+ "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2019-20.xlsx": [
+  404,
+  50247
+ ],
+ "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2019-to-2020.xlsx": [
+  404,
+  50277
+ ]
+}
