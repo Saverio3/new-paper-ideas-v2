@@ -1,0 +1,34 @@
+﻿"Dataset title","Children in ‘healthy weight’ categories aged 4-5 years, by Flying Start area and local authority "
+"Most recent update","23 September 2026"
+"Next update expected","October 2027"
+"Designation","Official statistics"
+"Data provider","Public Health Wales"
+"Data source","Child Measurement Programme (CMP) for Wales"
+"Summary of dataset and variables","This dataset provides data on children aged 4 to 5 in ‘healthy weight’ categories resident within Flying Start and non-Flying Start areas, and are presented by local authority.
+
+The Child Measurement Programme for Wales (Public Health Wales) is a surveillance programme set up in 2011. Public Health Wales deliver a national height and weight measuring programme for Wales, to give a better understanding about how children in Wales are growing. The programme standardises the way in which primary school children (aged 4 and 5) are measured across Wales.
+
+‘Healthy weight’ includes healthy weight or underweight.
+
+Flying Start is a Welsh Government early years programme, delivered by local authorities that provides support for families with children aged four and under, particularly in disadvantaged areas with the aim of improving outcomes. 
+
+The programme provides a package of support including funded, part-time, high-quality childcare for two-year-olds, enhanced health visiting, parenting support and support for speech, language and communication. 
+
+Flying Start was launched in 2006, and all four elements were expanded to more families from September 2022. 
+"
+"Data collection or calculation","The main source of data used in this statistical release is the Child Measurement Programme (CMP) for Wales produced by Public Health Wales Observatory, using CMP data (Digital Health and Care Wales).
+
+Prior to the COVID-19 pandemic, 2 academic years’ data were combined to increase the sample size. The pandemic disrupted this data collection which meant that it was not possible to provide 2 years combined data as per the routine practice prior to the pandemic. Therefore, regional numbers were reviewed and determined to be satisfactory for analyses based upon a single year.
+
+Further information on data sources and changes to Flying Start service provision because of the pandemic are detailed in the [quality report](https://www.gov.wales/flying-start-quality-report).
+"
+"Statistical quality","Data is missing for academic year 2019/20 due to disruption of services as a result of the COVID-19 pandemic. 
+
+Only 2 local health boards could provide data for academic year 2020/21 so this year has been excluded. 
+
+Cwm Taf Morgannwg health board could not provide data for academic year 2021/22 due to the ongoing pandemic impact so the data shown is related to the remaining 6 health boards. "
+"Related reports","Flying Start annual statistical bulletin","https://www.gov.wales/flying-start"
+"Related reports","Flying Start quality report","https://www.gov.wales/flying-start-quality-report"
+"Related reports","Child Measurement Programme for Wales","https://phw.nhs.wales/services-and-teams/child-measurement-programme"
+"Organisation","Welsh Government"
+"Contact email","stats.healthinfo@gov.wales"

@@ -1,0 +1,324 @@
+{
+ "fingertips_20601.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=20601",
+  200,
+  3074116
+ ],
+ "fingertips_20602.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=20602",
+  200,
+  3052154
+ ],
+ "fingertips_90316.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=90316",
+  200,
+  2660062
+ ],
+ "fingertips_90319.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=90319",
+  200,
+  2968952
+ ],
+ "fingertips_92026.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=92026",
+  200,
+  38196101
+ ],
+ "fingertips_93102.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93102",
+  200,
+  376
+ ],
+ "fingertips_93103.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93103",
+  200,
+  376
+ ],
+ "fingertips_93104.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93104",
+  200,
+  376
+ ],
+ "fingertips_93105.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93105",
+  200,
+  76740632
+ ],
+ "fingertips_93106.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93106",
+  200,
+  75041850
+ ],
+ "fingertips_93107.csv": [
+  "https://fingertips.phe.org.uk/api/all_data/csv/by_indicator_id?indicator_ids=93107",
+  200,
+  76131148
+ ],
+ "fingertips_meta_95.csv": [
+  "https://fingertips.phe.org.uk/api/indicator_metadata/csv/by_profile_id?profile_id=95",
+  200,
+  139296
+ ],
+ "page_2012-to-2013": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2012-13/",
+  404,
+  []
+ ],
+ "phw_2012-to-2013_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2012-13.xlsx",
+  200,
+  447485
+ ],
+ "page_2013-to-2014": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2013-14/",
+  404,
+  []
+ ],
+ "phw_2013-to-2014_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2013-14.xlsx",
+  200,
+  383418
+ ],
+ "page_2014-to-2015": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2014-15/",
+  404,
+  []
+ ],
+ "phw_2014-to-2015_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2014-15-Clinical-weight-categories.xlsx",
+  200,
+  421450
+ ],
+ "phw_2014-to-2015_1.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2014-15-Key-data.xlsx",
+  200,
+  448540
+ ],
+ "page_2015-to-2016": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2015-16/",
+  404,
+  []
+ ],
+ "page_2016-to-2017": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2016-17/",
+  404,
+  []
+ ],
+ "phw_2016-to-2017_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2016-17.xlsx",
+  200,
+  3107248
+ ],
+ "page_2017-to-2018": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2017-18/",
+  404,
+  []
+ ],
+ "phw_2017-to-2018_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2017-18.xlsx",
+  200,
+  2363793
+ ],
+ "page_2018-to-2019": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2018-19/",
+  404,
+  []
+ ],
+ "phw_2018-to-2019_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2018-19.xlsx",
+  200,
+  940068
+ ],
+ "page_2019-to-2020": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2019-20/",
+  404,
+  []
+ ],
+ "page_2020-to-2021": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2020-21/",
+  404,
+  []
+ ],
+ "phw_2020-to-2021_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-tables-2020-to-2021.xlsx",
+  200,
+  1301283
+ ],
+ "page_2021-to-2022": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2021-22/",
+  404,
+  []
+ ],
+ "phw_2021-to-2022_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-2021-22-Charts-and-maps.xlsx",
+  200,
+  81357
+ ],
+ "phw_2021-to-2022_1.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/02/Child-Measurement-Programme-data-2021-22-Data-tables.xlsx",
+  200,
+  317664
+ ],
+ "page_2022-to-2023": [
+  "https://phw.nhs.wales/reports/child-measurement-programme-annual-report-2023-to-2024/",
+  200,
+  []
+ ],
+ "phw_2022-to-2023_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2025/05/2.-CMP_Data_2022_2023-2.xlsx",
+  200,
+  123044
+ ],
+ "page_2023-to-2024": [
+  "https://phw.nhs.wales/reports/child-measurement-programme-annual-report-2023-to-2024/",
+  200,
+  []
+ ],
+ "phw_2023-to-2024_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/01/Child-Measurement-Programme-data-tables-2023-to-2024.xlsx",
+  200,
+  118066
+ ],
+ "page_2024-to-2025": [
+  "https://phw.nhs.wales/services-and-teams/child-measurement-programme/cmp-2024-25/",
+  404,
+  []
+ ],
+ "phw_2024-to-2025_0.xlsx": [
+  "https://phw.nhs.wales/app/uploads/sites/2/2026/05/Child-Measurement-Programme-data-tables-2024-to-2025.xlsx",
+  200,
+  122995
+ ],
+ "statswales_page.html": [
+  "https://stats.gov.wales/en-GB/4da5ddfb-f57c-42f3-954c-4dd31353f598",
+  200,
+  53542
+ ],
+ "statswales_page.html_links": [
+  "#downloads",
+  "/en-GB/4da5ddfb-f57c-42f3-954c-4dd31353f598/download/metadata"
+ ],
+ "statswales_0.dat": [
+  "#downloads",
+  "Invalid URL '#downloads': No scheme supplied. Perhaps you meant https://#downloads?"
+ ],
+ "statswales_1.dat": [
+  "https://stats.gov.wales/en-GB/4da5ddfb-f57c-42f3-954c-4dd31353f598/download/metadata",
+  200,
+  3214
+ ],
+ "ons_overweight_page.html": [
+  "https://ons.gov.uk/explore-local-statistics/indicators/overweight-children-reception",
+  200,
+  177979
+ ],
+ "ons_overweight_page.html_links": [
+  "../api/v1/data/overweight-children-reception.csv?geo=ltla,E92000001&amp;time=2006-08-01,2025-08-01",
+  "../api/v1/data/overweight-children-reception.csv?geo=ltla,E92000001&amp;time=2025-08-01",
+  "../api/v1/data/overweight-children-reception.csv?time=all",
+  "../api/v1/data/overweight-children-reception.csvw?geo=ltla,E92000001&amp;time=2006-08-01,2025-08-01",
+  "../api/v1/data/overweight-children-reception.csvw?geo=ltla,E92000001&amp;time=2025-08-01",
+  "../api/v1/data/overweight-children-reception.csvw?time=all",
+  "../api/v1/data/overweight-children-reception.xlsx?geo=ltla,E92000001&amp;time=2006-08-01,2025-08-01",
+  "../api/v1/data/overweight-children-reception.xlsx?geo=ltla,E92000001&amp;time=2025-08-01",
+  "../api/v1/data/overweight-children-reception.xlsx?time=all",
+  "../files/all-datasets.xlsx"
+ ],
+ "ons_overweight_0.dat": [
+  "../api/v1/data/overweight-children-reception.csv?geo=ltla,E92000001&time=2006-08-01,2025-08-01",
+  "Invalid URL '../api/v1/data/overweight-children-reception.csv?geo=ltla,E92000001&time=2006-08-01,2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/overweight-children-reception.csv?geo=ltla,E92000001&time=2006-08-01,2025-08-01?"
+ ],
+ "ons_overweight_1.dat": [
+  "../api/v1/data/overweight-children-reception.csv?geo=ltla,E92000001&time=2025-08-01",
+  "Invalid URL '../api/v1/data/overweight-children-reception.csv?geo=ltla,E92000001&time=2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/overweight-children-reception.csv?geo=ltla,E92000001&time=2025-08-01?"
+ ],
+ "ons_overweight_2.dat": [
+  "../api/v1/data/overweight-children-reception.csv?time=all",
+  "Invalid URL '../api/v1/data/overweight-children-reception.csv?time=all': No scheme supplied. Perhaps you meant https://../api/v1/data/overweight-children-reception.csv?time=all?"
+ ],
+ "ons_overweight_3.dat": [
+  "../api/v1/data/overweight-children-reception.csvw?geo=ltla,E92000001&time=2006-08-01,2025-08-01",
+  "Invalid URL '../api/v1/data/overweight-children-reception.csvw?geo=ltla,E92000001&time=2006-08-01,2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/overweight-children-reception.csvw?geo=ltla,E92000001&time=2006-08-01,2025-08-01?"
+ ],
+ "ons_overweight_4.dat": [
+  "../api/v1/data/overweight-children-reception.csvw?geo=ltla,E92000001&time=2025-08-01",
+  "Invalid URL '../api/v1/data/overweight-children-reception.csvw?geo=ltla,E92000001&time=2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/overweight-children-reception.csvw?geo=ltla,E92000001&time=2025-08-01?"
+ ],
+ "ons_overweight_5.dat": [
+  "../api/v1/data/overweight-children-reception.csvw?time=all",
+  "Invalid URL '../api/v1/data/overweight-children-reception.csvw?time=all': No scheme supplied. Perhaps you meant https://../api/v1/data/overweight-children-reception.csvw?time=all?"
+ ],
+ "ons_overweight_6.dat": [
+  "../api/v1/data/overweight-children-reception.xlsx?geo=ltla,E92000001&time=2006-08-01,2025-08-01",
+  "Invalid URL '../api/v1/data/overweight-children-reception.xlsx?geo=ltla,E92000001&time=2006-08-01,2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/overweight-children-reception.xlsx?geo=ltla,E92000001&time=2006-08-01,2025-08-01?"
+ ],
+ "ons_overweight_7.dat": [
+  "../api/v1/data/overweight-children-reception.xlsx?geo=ltla,E92000001&time=2025-08-01",
+  "Invalid URL '../api/v1/data/overweight-children-reception.xlsx?geo=ltla,E92000001&time=2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/overweight-children-reception.xlsx?geo=ltla,E92000001&time=2025-08-01?"
+ ],
+ "ons_overweight_8.dat": [
+  "../api/v1/data/overweight-children-reception.xlsx?time=all",
+  "Invalid URL '../api/v1/data/overweight-children-reception.xlsx?time=all': No scheme supplied. Perhaps you meant https://../api/v1/data/overweight-children-reception.xlsx?time=all?"
+ ],
+ "ons_overweight_9.dat": [
+  "../files/all-datasets.xlsx",
+  "Invalid URL '../files/all-datasets.xlsx': No scheme supplied. Perhaps you meant https://../files/all-datasets.xlsx?"
+ ],
+ "ons_healthy_page.html": [
+  "https://ons.gov.uk/explore-local-statistics/indicators/healthy-weight-children-reception",
+  200,
+  178392
+ ],
+ "ons_healthy_page.html_links": [
+  "../api/v1/data/healthy-weight-children-reception.csv?geo=ltla,E92000001&amp;time=2006-08-01,2025-08-01",
+  "../api/v1/data/healthy-weight-children-reception.csv?geo=ltla,E92000001&amp;time=2025-08-01",
+  "../api/v1/data/healthy-weight-children-reception.csv?time=all",
+  "../api/v1/data/healthy-weight-children-reception.csvw?geo=ltla,E92000001&amp;time=2006-08-01,2025-08-01",
+  "../api/v1/data/healthy-weight-children-reception.csvw?geo=ltla,E92000001&amp;time=2025-08-01",
+  "../api/v1/data/healthy-weight-children-reception.csvw?time=all",
+  "../api/v1/data/healthy-weight-children-reception.xlsx?geo=ltla,E92000001&amp;time=2006-08-01,2025-08-01",
+  "../api/v1/data/healthy-weight-children-reception.xlsx?geo=ltla,E92000001&amp;time=2025-08-01",
+  "../api/v1/data/healthy-weight-children-reception.xlsx?time=all",
+  "../files/all-datasets.xlsx"
+ ],
+ "ons_healthy_0.dat": [
+  "../api/v1/data/healthy-weight-children-reception.csv?geo=ltla,E92000001&time=2006-08-01,2025-08-01",
+  "Invalid URL '../api/v1/data/healthy-weight-children-reception.csv?geo=ltla,E92000001&time=2006-08-01,2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/healthy-weight-children-reception.csv?geo=ltla,E92000001&time=2006-08-01,2025-08-01?"
+ ],
+ "ons_healthy_1.dat": [
+  "../api/v1/data/healthy-weight-children-reception.csv?geo=ltla,E92000001&time=2025-08-01",
+  "Invalid URL '../api/v1/data/healthy-weight-children-reception.csv?geo=ltla,E92000001&time=2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/healthy-weight-children-reception.csv?geo=ltla,E92000001&time=2025-08-01?"
+ ],
+ "ons_healthy_2.dat": [
+  "../api/v1/data/healthy-weight-children-reception.csv?time=all",
+  "Invalid URL '../api/v1/data/healthy-weight-children-reception.csv?time=all': No scheme supplied. Perhaps you meant https://../api/v1/data/healthy-weight-children-reception.csv?time=all?"
+ ],
+ "ons_healthy_3.dat": [
+  "../api/v1/data/healthy-weight-children-reception.csvw?geo=ltla,E92000001&time=2006-08-01,2025-08-01",
+  "Invalid URL '../api/v1/data/healthy-weight-children-reception.csvw?geo=ltla,E92000001&time=2006-08-01,2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/healthy-weight-children-reception.csvw?geo=ltla,E92000001&time=2006-08-01,2025-08-01?"
+ ],
+ "ons_healthy_4.dat": [
+  "../api/v1/data/healthy-weight-children-reception.csvw?geo=ltla,E92000001&time=2025-08-01",
+  "Invalid URL '../api/v1/data/healthy-weight-children-reception.csvw?geo=ltla,E92000001&time=2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/healthy-weight-children-reception.csvw?geo=ltla,E92000001&time=2025-08-01?"
+ ],
+ "ons_healthy_5.dat": [
+  "../api/v1/data/healthy-weight-children-reception.csvw?time=all",
+  "Invalid URL '../api/v1/data/healthy-weight-children-reception.csvw?time=all': No scheme supplied. Perhaps you meant https://../api/v1/data/healthy-weight-children-reception.csvw?time=all?"
+ ],
+ "ons_healthy_6.dat": [
+  "../api/v1/data/healthy-weight-children-reception.xlsx?geo=ltla,E92000001&time=2006-08-01,2025-08-01",
+  "Invalid URL '../api/v1/data/healthy-weight-children-reception.xlsx?geo=ltla,E92000001&time=2006-08-01,2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/healthy-weight-children-reception.xlsx?geo=ltla,E92000001&time=2006-08-01,2025-08-01?"
+ ],
+ "ons_healthy_7.dat": [
+  "../api/v1/data/healthy-weight-children-reception.xlsx?geo=ltla,E92000001&time=2025-08-01",
+  "Invalid URL '../api/v1/data/healthy-weight-children-reception.xlsx?geo=ltla,E92000001&time=2025-08-01': No scheme supplied. Perhaps you meant https://../api/v1/data/healthy-weight-children-reception.xlsx?geo=ltla,E92000001&time=2025-08-01?"
+ ],
+ "ons_healthy_8.dat": [
+  "../api/v1/data/healthy-weight-children-reception.xlsx?time=all",
+  "Invalid URL '../api/v1/data/healthy-weight-children-reception.xlsx?time=all': No scheme supplied. Perhaps you meant https://../api/v1/data/healthy-weight-children-reception.xlsx?time=all?"
+ ],
+ "ons_healthy_9.dat": [
+  "../files/all-datasets.xlsx",
+  "Invalid URL '../files/all-datasets.xlsx': No scheme supplied. Perhaps you meant https://../files/all-datasets.xlsx?"
+ ]
+}
