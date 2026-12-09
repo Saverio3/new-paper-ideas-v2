@@ -8,11 +8,13 @@ import io, json, os, subprocess, zipfile, datetime as dt, glob, shutil
 import pandas as pd
 import requests
 
-CYCLES = {"P": ("2017-2020", "2017"), "L": ("2021-2023", "2021")}
+CYCLES = {"P": ("2017-2020", "2017"), "L": ("2021-2023", "2021"), "F": ("2009-2010", "2009"),
+          "G": ("2011-2012", "2011"), "H": ("2013-2014", "2013"), "I": ("2015-2016", "2015")}
+# L (2021-23) has no drug names (not collected); F-I added so GLP-1 users can be pooled 2009-2020
 COMPONENTS = ["DEMO", "RXQ_RX", "DR1TOT", "DR2TOT", "DR1IFF", "DR2IFF", "DRXFCD", "BMX", "SMQ", "ALQ", "PAQ",
               "DIQ", "BPQ", "MCQ", "DPQ", "HIQ", "INQ", "WHQ", "DBQ", "GHB", "DSQTOT", "DS1TOT", "DS2TOT",
               "FSQ", "HUQ", "BIOPRO", "INS", "GLU", "TCHOL", "HDL", "ALB_CR", "CBC", "FERTIN", "VID"]
-FPED = {"P": "1720", "L": "2123"}
+FPED = {"P": "1720", "L": "2123", "F": "0910", "G": "1112", "H": "1314", "I": "1516"}
 FPED_BASE = "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/"
 UA = {"User-Agent": "Mozilla/5.0 (research data download)"}
 os.makedirs("data/nhanes", exist_ok=True)
