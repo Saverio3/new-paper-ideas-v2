@@ -1,0 +1,39 @@
+{
+ "n_states": 50,
+ "covered_states": {
+  "MI": "2023Q1",
+  "CA": "2023Q2",
+  "MN": "2023Q2",
+  "PA": "2023Q2",
+  "WI": "2024Q1",
+  "DE": "2024Q1",
+  "MA": "2024Q2",
+  "KS": "2024Q2",
+  "VA": "2024Q2",
+  "MS": "2024Q2",
+  "NH": "2024Q2",
+  "RI": "2024Q3",
+  "MO": "2025Q2",
+  "TN": "2025Q3",
+  "CO": "2025Q4"
+ },
+ "first_stage_ob_per10k_4to8q_after": 93.57340905704582,
+ "diabetes_labelled_change_per10k_4to8q_after": -0.590370718495081,
+ "covered_states_obesity_rx_2025": 3402449.0,
+ "covered_share_of_medicaid_rx": 0.3766141993104315,
+ "medicaid_births_in_covered_states_est": 555882.5581821969,
+ "power_share_detectable": 0.1111111111111111,
+ "power_by_outcome": {
+  "Medicaid births, mother BMI>=30": 0.19444444444444445,
+  "all Medicaid births": 0.027777777777777776
+ },
+ "power_median_effect_pct": {
+  "Medicaid births, mother BMI>=30": 0.00676225351242914,
+  "all Medicaid births": 0.002231543659101616
+ },
+ "power_median_MDE_pct": {
+  "Medicaid births, mother BMI>=30": 0.013747727084867519,
+  "all Medicaid births": 0.00916515138991168
+ },
+ "verdict": "NO-GO (underpowered)"
+}
