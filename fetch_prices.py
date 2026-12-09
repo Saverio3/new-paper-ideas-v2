@@ -14,3 +14,11 @@ print(r.status_code, len(r.content))
 if r.status_code == 200:
     open("data/ppnap/ppnap.xlsx", "wb").write(r.content)
 print(os.listdir("data/ppnap"))
+
+# FPED per-100 g food tables (added sugars, food groups) for each cycle
+B = "https://www.ars.usda.gov/ARSUserFiles/80400530/apps/"
+for nm in ["FPED_1314.xls", "FPED_1516.xls", "FPED_1718.xls"]:
+    r = requests.get(B + nm, headers=h, timeout=300)
+    print(nm, r.status_code, len(r.content))
+    if r.status_code == 200 and len(r.content) > 10000:
+        open("data/ppnap/" + nm, "wb").write(r.content)
