@@ -1,0 +1,28 @@
+name: HFSS ad ban search - fetch data
+on:
+  push:
+    paths: ['.github/workflows/fetch.yml', 'fetch_*.py', 'terms.py']
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        geo: [GB, IE, US, CA, AU, NZ]
+    steps:
+      - uses: actions/checkout@v4
+        env: {GIT_DEFAULT_HASH: sha256}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install pandas pytrends requests 'urllib3<2.0'
+      - run: python fetch_trends.py --geo ${{ matrix.geo }}
+      - name: commit data
+        run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add data
+          git commit -m "Data snapshot (run ${{ github.run_id }}) [skip ci]" || exit 0
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs origin ${{ github.ref_name }} && git push && break; sleep $((RANDOM % 20 + 5)); done
