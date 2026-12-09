@@ -10,3 +10,4 @@
    tirzepatide users. C1 (active comparator within diabetes) becomes the only primary
    comparison; C2 and the "users without diabetes" robustness check are reported only if
    there are at least 30 such users.
+2. Code fix before results were read: string-typed categorical covariates were cast to float (crash); now detected with is_numeric_dtype. No analytic change.

@@ -174,7 +174,7 @@ def wls(df, des, mask, y, treat, covs, extra_w=None):
     idx = np.where(df.index.isin(sub.index))[0]
     cols, names = [np.ones(len(sub)), sub[treat].astype(float).values], ["const", treat]
     for c in covs:
-        if sub[c].dtype == object:
+        if not pd.api.types.is_numeric_dtype(sub[c]):
             dm = pd.get_dummies(sub[c], drop_first=True, dtype=float)
             for k in dm:
                 cols.append(dm[k].values); names.append(f"{c}={k}")

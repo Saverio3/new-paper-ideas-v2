@@ -1,0 +1,62 @@
+{
+ "n": {
+  "users": 131,
+  "c1_treated": 128,
+  "c1_control": 3046,
+  "users_by_cycle": {
+   "F": 9,
+   "G": 8,
+   "H": 23,
+   "I": 29,
+   "P": 62
+  }
+ },
+ "H1_kcal": {
+  "users_mean": 1874.769786524248,
+  "comparators_mean": 1889.76371918021,
+  "diff_adj": -185.55600485168117,
+  "lo_adj": -397.7413649117733,
+  "hi_adj": 26.62935520841097,
+  "diff_dr": -193.99481390184192,
+  "lo_dr": -426.17592055924536,
+  "hi_dr": 38.18629275556154
+ },
+ "H2_share_users_lt12": 0.734530954102881,
+ "H2_share_users_lt08_actual": 0.5745442702276087,
+ "H2_mean_gkg_abw_users": 0.9660296651878928,
+ "H3_ear_nutrients_sig_higher": [
+  "iron"
+ ],
+ "H3_point_higher": [
+  "iron",
+  "magn",
+  "zinc",
+  "vita",
+  "vitc",
+  "vitd",
+  "vite",
+  "fola",
+  "b12"
+ ],
+ "H4_hei": {
+  "users_mean": 51.475155872981986,
+  "comparators_mean": 54.38819535675031,
+  "diff_dr": -1.6960738439005096,
+  "lo_dr": -5.547710828413662,
+  "hi_dr": 2.1555631406126423
+ },
+ "H5_dpp4_kcal": {
+  "est": 187.2082482459089,
+  "se": 62.42231214050337,
+  "lo": 64.86051645052228,
+  "hi": 309.55598004129547,
+  "p": 0.0035209837539497677,
+  "n": 2588,
+  "n_treated": 287,
+  "n_dpp4": 352,
+  "balance": 8.244726397876878e-06
+ },
+ "E_value_kcal": 1.8397221133665906,
+ "H1_ci_halfwidth": 232.18110665740346,
+ "verdict": "WEAK (imprecise or negative control failed)"
+}
