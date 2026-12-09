@@ -48,7 +48,11 @@ def has_any(tags, lst):
 
 
 def load():
-    df = pd.concat([pd.read_parquet(f) for f in sorted(glob.glob("data/off_products_part*.parquet"))],
+    cols = ["code", "categories_tags", "brands_tags", "created_t", "last_modified_t", "unique_scans_n",
+            "data_quality_errors_tags", "energy-kj_100g", "energy-kcal_100g", "energy_100g", "fat_100g",
+            "saturated-fat_100g", "sugars_100g", "salt_100g", "sodium_100g", "fiber_100g", "proteins_100g",
+            "carbohydrates_100g"] + [f"in_{c}" for c in ["uk"] + CONTROLS]
+    df = pd.concat([pd.read_parquet(f, columns=cols) for f in sorted(glob.glob("data/off_products_part*.parquet"))],
                    ignore_index=True)
     n0 = len(df)
     kj = df["energy-kj_100g"].fillna(df["energy_100g"])
@@ -85,7 +89,7 @@ def load():
     df["mod_year"] = pd.to_datetime(df["last_modified_t"], unit="s").dt.year
     df["created_year"] = pd.to_datetime(df["created_t"], unit="s").dt.year
     bt = df["brands_tags"].fillna("")
-    df["own_label"] = bt.apply(lambda s: any(t in OWN_LABEL for t in s.split(",")))
+    df["own_label"] = bt.apply(lambda s: any(t.split(":")[-1] in OWN_LABEL for t in s.split(",")))
     df["scans"] = df["unique_scans_n"].fillna(1).clip(lower=1)
     log = {"rows_raw": n0, "rows_clean": len(df), "uk_only": int(df.uk_only.sum()), "eu": int(df.eu.sum()),
            "uk_only_in_scope_food": int((df.uk_only & df.in_scope & ~df.drink).sum()),
@@ -246,7 +250,13 @@ def main():
     # ---------------- robustness
     rob = []
 
+    json.dump(out, open("results/summary_main.json", "w"), indent=1, default=float)
+
     def add(name, Ts, below=(2, 3), above=(4, 5), B_=500):
+        if min(t.values.sum() for t in Ts) < 50:
+            rob.append({"check": name, "note": "too few products", "n_UK_in": int(Ts[0].values.sum()),
+                        "n_EU_in": int(Ts[1].values.sum())})
+            return
         e, l, h, _ = with_ci(lambda *t: np.array(did(*t, below=below, above=above)), Ts, rng, B=B_)
         rob.append({"check": name, "D_in": e[0], "D_in_lo": l[0], "D_in_hi": h[0], "DDD": e[2], "DDD_lo": l[2], "DDD_hi": h[2],
                     "n_UK_in": int(Ts[0].values.sum()), "n_EU_in": int(Ts[1].values.sum())})
