@@ -1,0 +1,773 @@
+{
+ "recall24": {
+  "redmeat90|equal_rel_5": {
+   "day1_vs_ref34": 0.42627763130732677,
+   "days12_vs_ref34": 0.4691512496490998,
+   "gain": 0.042873618341773057,
+   "day1_vs_day2": 0.3925175903877824,
+   "most_common_top": "freesug_high",
+   "most_common_top_share": 0.4762399963836786,
+   "top3_coverage": 0.6781929819949729,
+   "day1_goal_not_a_problem_in_ref": 0.1696774935658884,
+   "days12_goal_not_a_problem_in_ref": 0.13460954100473954,
+   "rule_share_asked": 0.30436598770201834,
+   "rule_nobody": 0.40369461064377943,
+   "rule_everyone": 0.43910997776046307,
+   "rule_conf": 0.44362951086291547,
+   "rule_random": 0.4136215870665183,
+   "rule_share_of_gain": 1.1276150290229046,
+   "sim_1day": 0.4627884821334296,
+   "sim_2days": 0.5693937177157324
+  },
+  "redmeat90|evidence_std_5": {
+   "day1_vs_ref34": 0.4020485023454691,
+   "days12_vs_ref34": 0.4669031469500202,
+   "gain": 0.06485464460455109,
+   "day1_vs_day2": 0.3765839446364419,
+   "most_common_top": "fibre_low",
+   "most_common_top_share": 0.49657750805319145,
+   "top3_coverage": 0.758616113194612,
+   "day1_goal_not_a_problem_in_ref": 0.13652923706355427,
+   "days12_goal_not_a_problem_in_ref": 0.07944648067339867,
+   "rule_share_asked": 0.2704973551118086,
+   "rule_nobody": 0.40211188271870085,
+   "rule_everyone": 0.4566561529608449,
+   "rule_conf": 0.44867571564380404,
+   "rule_random": 0.41693661383964964,
+   "rule_share_of_gain": 0.8536888057790037,
+   "sim_1day": 0.502382356772011,
+   "sim_2days": 0.6349222431301133
+  },
+  "redmeat70|equal_rel_5": {
+   "day1_vs_ref34": 0.4138209565838733,
+   "days12_vs_ref34": 0.4552790370337523,
+   "gain": 0.041458080449878976,
+   "day1_vs_day2": 0.3814412281781075,
+   "most_common_top": "freesug_high",
+   "most_common_top_share": 0.45914001997015236,
+   "top3_coverage": 0.673652604019714,
+   "day1_goal_not_a_problem_in_ref": 0.17209135709337964,
+   "days12_goal_not_a_problem_in_ref": 0.1424055013473505,
+   "rule_share_asked": 0.2917040855774965,
+   "rule_nobody": 0.3901583269765688,
+   "rule_everyone": 0.43012932942799875,
+   "rule_conf": 0.4314256163035651,
+   "rule_random": 0.4018707169752702,
+   "rule_share_of_gain": 1.0324306821461755,
+   "sim_1day": 0.4534800886893109,
+   "sim_2days": 0.5694074684775302
+  },
+  "redmeat70|evidence_std_5": {
+   "day1_vs_ref34": 0.3939403973865924,
+   "days12_vs_ref34": 0.4605001457603859,
+   "gain": 0.06655974837379347,
+   "day1_vs_day2": 0.37044969288235,
+   "most_common_top": "fibre_low",
+   "most_common_top_share": 0.49119633580245714,
+   "top3_coverage": 0.7536442023477805,
+   "day1_goal_not_a_problem_in_ref": 0.1340969912100954,
+   "days12_goal_not_a_problem_in_ref": 0.0833170858947287,
+   "rule_share_asked": 0.26538053405682066,
+   "rule_nobody": 0.39892192951226707,
+   "rule_everyone": 0.4530235380686854,
+   "rule_conf": 0.44123460204103776,
+   "rule_random": 0.41393220984563406,
+   "rule_share_of_gain": 0.7820963860001708,
+   "sim_1day": 0.4963929137757064,
+   "sim_2days": 0.6274415576163475
+  },
+  "order|public_health_first": {
+   "day1": 0.7270582143830145,
+   "days12": 0.7569882611700939,
+   "gain": 0.029930046787079334,
+   "kappa1": 0.2894385378280741,
+   "kappa12": 0.3450058100924891,
+   "notaproblem_day1": 0.14496293603178584,
+   "notaproblem_days12": 0.12471762691964924,
+   "CI95_[day1,days12,gain]": [
+    [
+     0.7015,
+     0.7501
+    ],
+    [
+     0.7342,
+     0.7814
+    ],
+    [
+     0.0075,
+     0.0522
+    ]
+   ],
+   "reference_top_distribution": {
+    "fibre_low": 0.178,
+    "fruitveg_low": 0.776,
+    "redmeat_high": 0.0,
+    "freesug_high": 0.007,
+    "satfat_high": 0.013,
+    "sodium_high": 0.021,
+    "protein_low": 0.0,
+    "calcium_low": 0.001,
+    "iron_low": 0.0,
+    "alcohol_high": 0.0,
+    "none": 0.003
+   }
+  },
+  "order|clinical_safety_first": {
+   "day1": 0.4512982845075278,
+   "days12": 0.4955406059288398,
+   "gain": 0.044242321421312014,
+   "kappa1": 0.29710589193816905,
+   "kappa12": 0.3600683256993279,
+   "notaproblem_day1": 0.3815250178277221,
+   "notaproblem_days12": 0.3392882050644152,
+   "CI95_[day1,days12,gain]": [
+    [
+     0.4235,
+     0.4809
+    ],
+    [
+     0.4699,
+     0.5229
+    ],
+    [
+     0.0205,
+     0.0671
+    ]
+   ],
+   "reference_top_distribution": {
+    "fibre_low": 0.008,
+    "fruitveg_low": 0.001,
+    "redmeat_high": 0.097,
+    "freesug_high": 0.053,
+    "satfat_high": 0.171,
+    "sodium_high": 0.004,
+    "protein_low": 0.101,
+    "calcium_low": 0.024,
+    "iron_low": 0.366,
+    "alcohol_high": 0.171,
+    "none": 0.003
+   }
+  },
+  "random_rankings_summary": {
+   "random_order": {
+    "n_rankings": 1000,
+    "gain>0_share": 1.0,
+    "gain_median": 0.044111500954788774,
+    "gain_p5": 0.025236848490609087,
+    "gain_p95": 0.06253581948211458,
+    "gain_min": 0.0194039324405747,
+    "day1_median": 0.5658655522570802,
+    "day1_p5": 0.39489340317215565,
+    "day1_p95": 0.8953961899466557,
+    "kappa_gain>0_share": 1.0,
+    "kappa1_median": 0.2543354811487454,
+    "kappa12_median": 0.3142610649536839,
+    "notaproblem_day1_median": 0.26276165815488917,
+    "notaproblem_days12_median": 0.23237583854898744,
+    "corr_gain_with_deficiency_mean_position": -0.12999195099020963
+   },
+   "random_scores_rel": {
+    "n_rankings": 1000,
+    "gain>0_share": 1.0,
+    "gain_median": 0.05964404101125256,
+    "gain_p5": 0.037872001733749217,
+    "gain_p95": 0.0766664691838007,
+    "gain_min": 0.017852828037921376,
+    "day1_median": 0.45254391981889286,
+    "day1_p5": 0.3396759032575418,
+    "day1_p95": 0.5365079357978292,
+    "kappa_gain>0_share": 1.0,
+    "kappa1_median": 0.23777823109925628,
+    "kappa12_median": 0.30002445390035937,
+    "notaproblem_day1_median": 0.17360100840623394,
+    "notaproblem_days12_median": 0.1328882868163127,
+    "corr_gain_with_deficiency_mean_score": 0.04299396556391061
+   },
+   "random_scores_std": {
+    "n_rankings": 1000,
+    "gain>0_share": 1.0,
+    "gain_median": 0.06470394702307425,
+    "gain_p5": 0.041217933981169776,
+    "gain_p95": 0.08301492670016479,
+    "gain_min": 0.013760612481041823,
+    "day1_median": 0.47926605092963004,
+    "day1_p5": 0.3460774711821069,
+    "day1_p95": 0.7031873238388432,
+    "kappa_gain>0_share": 0.999,
+    "kappa1_median": 0.20702803061388975,
+    "kappa12_median": 0.26810481371467876,
+    "notaproblem_day1_median": 0.13264515689426645,
+    "notaproblem_days12_median": 0.08752949689577924,
+    "corr_gain_with_deficiency_mean_score": 0.029919600036720555
+   }
+  },
+  "usual_quantity_codes": {
+   "mapping_seen": {
+    "usual": 0,
+    "less": 1,
+    "more": 2
+   },
+   "counts": {
+    "0": 4714,
+    "1": 962,
+    "2": 764
+   }
+  },
+  "typical_all4_share": 0.37080745341614907,
+  "typical_modal_code": 0,
+  "typical_days_only": {
+   "redmeat90|equal_rel_5": {
+    "day1_vs_ref34": 0.4353770496016193,
+    "days12_vs_ref34": 0.5245110329837235,
+    "gain": 0.08913398338210415,
+    "day1_vs_day2": 0.4081274601554424,
+    "most_common_top": "freesug_high",
+    "most_common_top_share": 0.49673191788673166,
+    "top3_coverage": 0.7137836927951474,
+    "day1_goal_not_a_problem_in_ref": 0.15093333179345533,
+    "days12_goal_not_a_problem_in_ref": 0.10245917356165622,
+    "rule_share_asked": 0.3042525410218353,
+    "rule_nobody": 0.4088519324809292,
+    "rule_everyone": 0.4824217521032438,
+    "rule_conf": 0.48450559533833804,
+    "rule_random": 0.4330722534582004,
+    "rule_share_of_gain": 1.0283247022460036,
+    "sim_1day": 0.4948897249124625,
+    "sim_2days": 0.6071613331468846
+   },
+   "redmeat90|evidence_std_5": {
+    "day1_vs_ref34": 0.4218638525696424,
+    "days12_vs_ref34": 0.508970870967662,
+    "gain": 0.08710701839801965,
+    "day1_vs_day2": 0.4062321317149384,
+    "most_common_top": "fibre_low",
+    "most_common_top_share": 0.4785916071668298,
+    "top3_coverage": 0.7320028074053797,
+    "day1_goal_not_a_problem_in_ref": 0.13500818332575235,
+    "days12_goal_not_a_problem_in_ref": 0.062287274429436816,
+    "rule_share_asked": 0.2868023394769811,
+    "rule_nobody": 0.4544522329228635,
+    "rule_everyone": 0.5134419213067363,
+    "rule_conf": 0.4905415162354979,
+    "rule_random": 0.4695575957922727,
+    "rule_share_of_gain": 0.61178969242531,
+    "sim_1day": 0.5402301318510769,
+    "sim_2days": 0.6428806459791317
+   },
+   "order|public_health_first": {
+    "day1": 0.6972619086382091,
+    "days12": 0.7254392543110969,
+    "gain": 0.028177345672887766,
+    "kappa1": 0.28199840148350475,
+    "kappa12": 0.313191570857891,
+    "notaproblem_day1": 0.16119026294917793,
+    "notaproblem_days12": 0.14494318684362875,
+    "CI95_[day1,days12,gain]": [
+     [
+      0.652,
+      0.7401
+     ],
+     [
+      0.683,
+      0.7688
+     ],
+     [
+      -0.0027,
+      0.0617
+     ]
+    ],
+    "reference_top_distribution": {
+     "fibre_low": 0.191,
+     "fruitveg_low": 0.752,
+     "redmeat_high": 0.0,
+     "freesug_high": 0.01,
+     "satfat_high": 0.017,
+     "sodium_high": 0.022,
+     "protein_low": 0.0,
+     "calcium_low": 0.004,
+     "iron_low": 0.0,
+     "alcohol_high": 0.0,
+     "none": 0.005
+    }
+   },
+   "order|clinical_safety_first": {
+    "day1": 0.4947651924406186,
+    "days12": 0.5345843889728711,
+    "gain": 0.039819196532252465,
+    "kappa1": 0.36079946777541394,
+    "kappa12": 0.4176728397928312,
+    "notaproblem_day1": 0.35915389389838487,
+    "notaproblem_days12": 0.3036182501683327,
+    "CI95_[day1,days12,gain]": [
+     [
+      0.4534,
+      0.5426
+     ],
+     [
+      0.4908,
+      0.5746
+     ],
+     [
+      -0.0013,
+      0.0775
+     ]
+    ],
+    "reference_top_distribution": {
+     "fibre_low": 0.008,
+     "fruitveg_low": 0.002,
+     "redmeat_high": 0.119,
+     "freesug_high": 0.046,
+     "satfat_high": 0.208,
+     "sodium_high": 0.001,
+     "protein_low": 0.111,
+     "calcium_low": 0.014,
+     "iron_low": 0.327,
+     "alcohol_high": 0.16,
+     "none": 0.005
+    }
+   },
+   "random_rankings_summary": {
+    "random_order": {
+     "n_rankings": 1000,
+     "gain>0_share": 1.0,
+     "gain_median": 0.04797441063436614,
+     "gain_p5": 0.01931061126070774,
+     "gain_p95": 0.07219423592178344,
+     "gain_min": 0.01193236543955678,
+     "day1_median": 0.6044621185303943,
+     "day1_p5": 0.43153223431214605,
+     "day1_p95": 0.8884318464600688,
+     "kappa_gain>0_share": 1.0,
+     "kappa1_median": 0.2883719493773783,
+     "kappa12_median": 0.3458451359091558,
+     "notaproblem_day1_median": 0.2540200338179216,
+     "notaproblem_days12_median": 0.20757231977260326,
+     "corr_gain_with_deficiency_mean_position": -0.23674155400648877
+    },
+    "random_scores_rel": {
+     "n_rankings": 1000,
+     "gain>0_share": 1.0,
+     "gain_median": 0.07464779258612741,
+     "gain_p5": 0.03945401714218666,
+     "gain_p95": 0.09907088494324272,
+     "gain_min": 0.002443866318730059,
+     "day1_median": 0.4668199824386414,
+     "day1_p5": 0.3679951044780772,
+     "day1_p95": 0.5594135956964151,
+     "kappa_gain>0_share": 1.0,
+     "kappa1_median": 0.26565414838025664,
+     "kappa12_median": 0.34610450733894316,
+     "notaproblem_day1_median": 0.16064898281115894,
+     "notaproblem_days12_median": 0.1071009527002239,
+     "corr_gain_with_deficiency_mean_score": -0.06778032839807972
+    },
+    "random_scores_std": {
+     "n_rankings": 1000,
+     "gain>0_share": 1.0,
+     "gain_median": 0.07729543912035819,
+     "gain_p5": 0.04759772922281958,
+     "gain_p95": 0.10460701553341081,
+     "gain_min": 0.017841992290801967,
+     "day1_median": 0.49010526651770014,
+     "day1_p5": 0.35733091798426825,
+     "day1_p95": 0.716629427302713,
+     "kappa_gain>0_share": 1.0,
+     "kappa1_median": 0.2384885210231118,
+     "kappa12_median": 0.3197857076138544,
+     "notaproblem_day1_median": 0.12674150209822532,
+     "notaproblem_days12_median": 0.07365754256089938,
+     "corr_gain_with_deficiency_mean_score": -0.026245436985902856
+    }
+   },
+   "n": 597
+  }
+ },
+ "diary4d": {
+  "redmeat90|equal_rel_5": {
+   "day1_vs_ref34": 0.5010238493557769,
+   "days12_vs_ref34": 0.566162683244629,
+   "gain": 0.06513883388885211,
+   "day1_vs_day2": 0.4927294633581287,
+   "most_common_top": "freesug_high",
+   "most_common_top_share": 0.564028129769737,
+   "top3_coverage": 0.7349698999472212,
+   "day1_goal_not_a_problem_in_ref": 0.17613268940507987,
+   "days12_goal_not_a_problem_in_ref": 0.1330264830666651,
+   "rule_share_asked": 0.3393039472143032,
+   "rule_nobody": 0.4423341687677312,
+   "rule_everyone": 0.5053625975392533,
+   "rule_conf": 0.5049028031095174,
+   "rule_random": 0.4636501215638966,
+   "rule_share_of_gain": 0.9927049676043389,
+   "sim_1day": 0.5371729031843888,
+   "sim_2days": 0.6485671362455054
+  },
+  "redmeat90|evidence_std_5": {
+   "day1_vs_ref34": 0.41040020200043015,
+   "days12_vs_ref34": 0.48025002369775155,
+   "gain": 0.0698498216973214,
+   "day1_vs_day2": 0.39012648752842266,
+   "most_common_top": "fibre_low",
+   "most_common_top_share": 0.45315655685201156,
+   "top3_coverage": 0.7569344686624911,
+   "day1_goal_not_a_problem_in_ref": 0.14448090147665202,
+   "days12_goal_not_a_problem_in_ref": 0.09851285319263596,
+   "rule_share_asked": 0.2956209747787754,
+   "rule_nobody": 0.43323155987982886,
+   "rule_everyone": 0.47739932311648425,
+   "rule_conf": 0.4667609656320364,
+   "rule_random": 0.44596247911190323,
+   "rule_share_of_gain": 0.7591375087878811,
+   "sim_1day": 0.4784128369246896,
+   "sim_2days": 0.5997369760886389
+  },
+  "redmeat70|equal_rel_5": {
+   "day1_vs_ref34": 0.477749661833344,
+   "days12_vs_ref34": 0.544082434170218,
+   "gain": 0.06633277233687396,
+   "day1_vs_day2": 0.47503588638523836,
+   "most_common_top": "freesug_high",
+   "most_common_top_share": 0.5448196816398605,
+   "top3_coverage": 0.7158372746004572,
+   "day1_goal_not_a_problem_in_ref": 0.18167360718270917,
+   "days12_goal_not_a_problem_in_ref": 0.14088418170778808,
+   "rule_share_asked": 0.3128482369738109,
+   "rule_nobody": 0.42621048864343586,
+   "rule_everyone": 0.48060019184158115,
+   "rule_conf": 0.4747843200118249,
+   "rule_random": 0.4430438240119639,
+   "rule_share_of_gain": 0.8930703517802142,
+   "sim_1day": 0.5271961876494169,
+   "sim_2days": 0.6333640553635952
+  },
+  "redmeat70|evidence_std_5": {
+   "day1_vs_ref34": 0.4010235514667802,
+   "days12_vs_ref34": 0.47311058971759307,
+   "gain": 0.07208703825081286,
+   "day1_vs_day2": 0.3803411775707428,
+   "most_common_top": "fibre_low",
+   "most_common_top_share": 0.4453814981592,
+   "top3_coverage": 0.7488956212689145,
+   "day1_goal_not_a_problem_in_ref": 0.14539313729343784,
+   "days12_goal_not_a_problem_in_ref": 0.10193088032808673,
+   "rule_share_asked": 0.3000542581885733,
+   "rule_nobody": 0.4267228682221515,
+   "rule_everyone": 0.47012036378178373,
+   "rule_conf": 0.46378857847000055,
+   "rule_random": 0.4409235506635237,
+   "rule_share_of_gain": 0.8540979097956766,
+   "sim_1day": 0.47116685052549634,
+   "sim_2days": 0.5937963030723584
+  },
+  "order|public_health_first": {
+   "day1": 0.6603252749823009,
+   "days12": 0.7006877662310381,
+   "gain": 0.04036249124873725,
+   "kappa1": 0.302601074350156,
+   "kappa12": 0.37099717240000446,
+   "notaproblem_day1": 0.17549042045623373,
+   "notaproblem_days12": 0.15585238543398047,
+   "CI95_[day1,days12,gain]": [
+    [
+     0.645,
+     0.676
+    ],
+    [
+     0.687,
+     0.7145
+    ],
+    [
+     0.0306,
+     0.0509
+    ]
+   ],
+   "reference_top_distribution": {
+    "fibre_low": 0.25,
+    "fruitveg_low": 0.683,
+    "redmeat_high": 0.001,
+    "freesug_high": 0.009,
+    "satfat_high": 0.014,
+    "sodium_high": 0.038,
+    "protein_low": 0.0,
+    "calcium_low": 0.001,
+    "iron_low": 0.0,
+    "alcohol_high": 0.001,
+    "none": 0.002
+   }
+  },
+  "order|clinical_safety_first": {
+   "day1": 0.43318702429254985,
+   "days12": 0.49360703717240567,
+   "gain": 0.06042001287985582,
+   "kappa1": 0.2944127208673871,
+   "kappa12": 0.3709078495017682,
+   "notaproblem_day1": 0.38747946911037834,
+   "notaproblem_days12": 0.32605910285252,
+   "CI95_[day1,days12,gain]": [
+    [
+     0.4187,
+     0.4487
+    ],
+    [
+     0.4797,
+     0.5072
+    ],
+    [
+     0.0469,
+     0.0745
+    ]
+   ],
+   "reference_top_distribution": {
+    "fibre_low": 0.006,
+    "fruitveg_low": 0.0,
+    "redmeat_high": 0.119,
+    "freesug_high": 0.044,
+    "satfat_high": 0.171,
+    "sodium_high": 0.004,
+    "protein_low": 0.1,
+    "calcium_low": 0.031,
+    "iron_low": 0.311,
+    "alcohol_high": 0.21,
+    "none": 0.002
+   }
+  },
+  "random_rankings_summary": {
+   "random_order": {
+    "n_rankings": 1000,
+    "gain>0_share": 1.0,
+    "gain_median": 0.04504534714743916,
+    "gain_p5": 0.03030789783504108,
+    "gain_p95": 0.061070712172821666,
+    "gain_min": 0.02680427565208776,
+    "day1_median": 0.5972573085313275,
+    "day1_p5": 0.38859864994010246,
+    "day1_p95": 0.8659033604067817,
+    "kappa_gain>0_share": 1.0,
+    "kappa1_median": 0.25684877790241417,
+    "kappa12_median": 0.31896102671475435,
+    "notaproblem_day1_median": 0.2529077252750972,
+    "notaproblem_days12_median": 0.2182670619622336,
+    "corr_gain_with_deficiency_mean_position": -0.2909866317053875
+   },
+   "random_scores_rel": {
+    "n_rankings": 1000,
+    "gain>0_share": 1.0,
+    "gain_median": 0.0598108603680747,
+    "gain_p5": 0.04864323785811858,
+    "gain_p95": 0.06796271675440266,
+    "gain_min": 0.04019349751031853,
+    "day1_median": 0.5037410651114427,
+    "day1_p5": 0.36743388429410767,
+    "day1_p95": 0.608360200220811,
+    "kappa_gain>0_share": 1.0,
+    "kappa1_median": 0.2548031105895039,
+    "kappa12_median": 0.3177410781008953,
+    "notaproblem_day1_median": 0.17478098438802045,
+    "notaproblem_days12_median": 0.1345451858840931,
+    "corr_gain_with_deficiency_mean_score": 0.08931170708532661
+   },
+   "random_scores_std": {
+    "n_rankings": 1000,
+    "gain>0_share": 1.0,
+    "gain_median": 0.05507403241652292,
+    "gain_p5": 0.04390397226132496,
+    "gain_p95": 0.0667860727649024,
+    "gain_min": 0.032162642246535256,
+    "day1_median": 0.479145436183231,
+    "day1_p5": 0.3655717910043314,
+    "day1_p95": 0.6633722179577446,
+    "kappa_gain>0_share": 1.0,
+    "kappa1_median": 0.2431070602504701,
+    "kappa12_median": 0.30374490213955296,
+    "notaproblem_day1_median": 0.13906371503959186,
+    "notaproblem_days12_median": 0.09817083045898822,
+    "corr_gain_with_deficiency_mean_score": 0.08770913804086974
+   }
+  },
+  "usual_quantity_codes": {
+   "mapping_seen": {
+    "usual": 0,
+    "less": 1,
+    "more": 2,
+    "less than usual": 3,
+    "usual amount": 4,
+    "more than usual": 5,
+    "don't know": 6
+   },
+   "counts": {
+    "3": 3332,
+    "4": 22646,
+    "5": 2779,
+    "6": 40
+   }
+  },
+  "typical_all4_share": 0.4781345142540825,
+  "typical_modal_code": 4,
+  "typical_days_only": {
+   "redmeat90|equal_rel_5": {
+    "day1_vs_ref34": 0.5055429531596844,
+    "days12_vs_ref34": 0.5686162338462866,
+    "gain": 0.06307328068660212,
+    "day1_vs_day2": 0.5078543165099835,
+    "most_common_top": "freesug_high",
+    "most_common_top_share": 0.5634954304800811,
+    "top3_coverage": 0.7409651140360538,
+    "day1_goal_not_a_problem_in_ref": 0.1660954832582657,
+    "days12_goal_not_a_problem_in_ref": 0.1282796536391663,
+    "rule_share_asked": 0.33023233954053893,
+    "rule_nobody": 0.43833142149117943,
+    "rule_everyone": 0.49503397466008725,
+    "rule_conf": 0.496124911044723,
+    "rule_random": 0.45638323199126113,
+    "rule_share_of_gain": 1.0192396342610188,
+    "sim_1day": 0.54764004757428,
+    "sim_2days": 0.6570664188705391
+   },
+   "redmeat90|evidence_std_5": {
+    "day1_vs_ref34": 0.41559401705365995,
+    "days12_vs_ref34": 0.4940369503025582,
+    "gain": 0.07844293324889823,
+    "day1_vs_day2": 0.40101737785152647,
+    "most_common_top": "fibre_low",
+    "most_common_top_share": 0.442104717986067,
+    "top3_coverage": 0.7616276598348841,
+    "day1_goal_not_a_problem_in_ref": 0.14100685974051946,
+    "days12_goal_not_a_problem_in_ref": 0.09033749817722947,
+    "rule_share_asked": 0.29549467996556866,
+    "rule_nobody": 0.4091483676491808,
+    "rule_everyone": 0.46502738508830715,
+    "rule_conf": 0.4455577140951984,
+    "rule_random": 0.4250283406769392,
+    "rule_share_of_gain": 0.6515745643824415,
+    "sim_1day": 0.47985948810830653,
+    "sim_2days": 0.6076605487951522
+   },
+   "order|public_health_first": {
+    "day1": 0.6666401141311037,
+    "days12": 0.7065404066037079,
+    "gain": 0.03990029247260418,
+    "kappa1": 0.33925580617789375,
+    "kappa12": 0.40500688727038997,
+    "notaproblem_day1": 0.17423466447246666,
+    "notaproblem_days12": 0.15409725730927165,
+    "CI95_[day1,days12,gain]": [
+     [
+      0.6474,
+      0.6875
+     ],
+     [
+      0.6877,
+      0.727
+     ],
+     [
+      0.0239,
+      0.058
+     ]
+    ],
+    "reference_top_distribution": {
+     "fibre_low": 0.252,
+     "fruitveg_low": 0.669,
+     "redmeat_high": 0.0,
+     "freesug_high": 0.013,
+     "satfat_high": 0.015,
+     "sodium_high": 0.044,
+     "protein_low": 0.0,
+     "calcium_low": 0.002,
+     "iron_low": 0.0,
+     "alcohol_high": 0.001,
+     "none": 0.003
+    }
+   },
+   "order|clinical_safety_first": {
+    "day1": 0.43380966239796137,
+    "days12": 0.48637437554339336,
+    "gain": 0.052564713145431985,
+    "kappa1": 0.30770914701421404,
+    "kappa12": 0.3733824122719945,
+    "notaproblem_day1": 0.37814511802025186,
+    "notaproblem_days12": 0.3147049308928928,
+    "CI95_[day1,days12,gain]": [
+     [
+      0.4117,
+      0.4539
+     ],
+     [
+      0.4681,
+      0.5078
+     ],
+     [
+      0.0357,
+      0.0695
+     ]
+    ],
+    "reference_top_distribution": {
+     "fibre_low": 0.007,
+     "fruitveg_low": 0.0,
+     "redmeat_high": 0.132,
+     "freesug_high": 0.05,
+     "satfat_high": 0.186,
+     "sodium_high": 0.005,
+     "protein_low": 0.107,
+     "calcium_low": 0.038,
+     "iron_low": 0.285,
+     "alcohol_high": 0.187,
+     "none": 0.003
+    }
+   },
+   "random_rankings_summary": {
+    "random_order": {
+     "n_rankings": 1000,
+     "gain>0_share": 1.0,
+     "gain_median": 0.04475472125265226,
+     "gain_p5": 0.028047274823718372,
+     "gain_p95": 0.05816915188390439,
+     "gain_min": 0.025862340987563237,
+     "day1_median": 0.5952059757404391,
+     "day1_p5": 0.3966250630254349,
+     "day1_p95": 0.8577755992648729,
+     "kappa_gain>0_share": 1.0,
+     "kappa1_median": 0.2814750151610015,
+     "kappa12_median": 0.33685982267952486,
+     "notaproblem_day1_median": 0.2456579926165387,
+     "notaproblem_days12_median": 0.21305732643495057,
+     "corr_gain_with_deficiency_mean_position": -0.29043069055329984
+    },
+    "random_scores_rel": {
+     "n_rankings": 1000,
+     "gain>0_share": 1.0,
+     "gain_median": 0.06157448696796694,
+     "gain_p5": 0.04874084216381058,
+     "gain_p95": 0.07413398715500435,
+     "gain_min": 0.039059299159652505,
+     "day1_median": 0.5114253031477712,
+     "day1_p5": 0.38033847590711845,
+     "day1_p95": 0.6024458821754822,
+     "kappa_gain>0_share": 1.0,
+     "kappa1_median": 0.272246378965614,
+     "kappa12_median": 0.34091451216166424,
+     "notaproblem_day1_median": 0.1628807436055214,
+     "notaproblem_days12_median": 0.12717234931460308,
+     "corr_gain_with_deficiency_mean_score": 0.05185409083242019
+    },
+    "random_scores_std": {
+     "n_rankings": 1000,
+     "gain>0_share": 1.0,
+     "gain_median": 0.05955518605212237,
+     "gain_p5": 0.04588924598443667,
+     "gain_p95": 0.07344663822839835,
+     "gain_min": 0.03025022864858884,
+     "day1_median": 0.48325966426352757,
+     "day1_p5": 0.38160527884895096,
+     "day1_p95": 0.6536117742364479,
+     "kappa_gain>0_share": 1.0,
+     "kappa1_median": 0.25561395762145844,
+     "kappa12_median": 0.3264871131797701,
+     "notaproblem_day1_median": 0.13772886804342815,
+     "notaproblem_days12_median": 0.09551218178481535,
+     "corr_gain_with_deficiency_mean_score": 0.0013307247704159952
+    }
+   },
+   "n": 3455
+  }
+ }
+}
