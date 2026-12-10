@@ -1,0 +1,1018 @@
+{
+ "flow": {
+  "Y12-15_days_read": 14024,
+  "Y12-15_days_valid_energy": 13991,
+  "Y12-15_people_4days": 3081,
+  "Y12-15_adults19_4days": 1685,
+  "Y12-15_excluded_pregnant": 4,
+  "Y12-15_excluded_no_bodyweight": 71,
+  "Y12-15_analysed": 1610,
+  "analysed_total": 1610
+ },
+ "label": "Intake24 24-h recalls, Years 12-15 (2019-2023)",
+ "recall_order_means": [
+  {
+   "day": 1,
+   "kcal": 1664.84,
+   "fibre_g": 17.04,
+   "fibre_per1000": 10.64,
+   "fv_portions": 3.59,
+   "redmeat_g": 52.34,
+   "freesug_pct": 8.94,
+   "satfat_pct": 11.93,
+   "sodium_mg": 1772.06,
+   "protein_gkg": 0.92,
+   "calcium_mg": 812.31,
+   "iron_mg": 9.62,
+   "alcohol_g": 7.6
+  },
+  {
+   "day": 2,
+   "kcal": 1676.73,
+   "fibre_g": 16.79,
+   "fibre_per1000": 10.44,
+   "fv_portions": 3.58,
+   "redmeat_g": 53.69,
+   "freesug_pct": 9.24,
+   "satfat_pct": 11.81,
+   "sodium_mg": 1795.73,
+   "protein_gkg": 0.92,
+   "calcium_mg": 797.75,
+   "iron_mg": 9.57,
+   "alcohol_g": 9.86
+  },
+  {
+   "day": 3,
+   "kcal": 1691.62,
+   "fibre_g": 16.88,
+   "fibre_per1000": 10.33,
+   "fv_portions": 3.6,
+   "redmeat_g": 52.98,
+   "freesug_pct": 9.23,
+   "satfat_pct": 12.14,
+   "sodium_mg": 1798.57,
+   "protein_gkg": 0.93,
+   "calcium_mg": 819.69,
+   "iron_mg": 9.8,
+   "alcohol_g": 9.53
+  },
+  {
+   "day": 4,
+   "kcal": 1720.84,
+   "fibre_g": 17.14,
+   "fibre_per1000": 10.36,
+   "fv_portions": 3.55,
+   "redmeat_g": 53.51,
+   "freesug_pct": 9.14,
+   "satfat_pct": 12.06,
+   "sodium_mg": 1785.63,
+   "protein_gkg": 0.95,
+   "calcium_mg": 823.1,
+   "iron_mg": 9.94,
+   "alcohol_g": 10.15
+  }
+ ],
+ "uk_equal": {
+  "block": "recall24",
+  "scheme": "uk_equal",
+  "n": 1610,
+  "holdout_day1_vs_ref34": 0.4138209565838733,
+  "holdout_day2_vs_ref34": 0.423438648020709,
+  "holdout_days12_vs_ref34": 0.4552790370337523,
+  "holdout_gain_2days": 0.041458080449878976,
+  "holdout_top3_coverage_day1": 0.673652604019714,
+  "real_day1_vs_day2": 0.3814412281781075,
+  "kappa_day1_day2": 0.1971420892985475,
+  "reliability_2day_vs_2day(12 vs 34)": 0.4552790370337523,
+  "CI95_[day1,days12,gain,day1vsday2,top3]": [
+   [
+    0.3845,
+    0.444
+   ],
+   [
+    0.4286,
+    0.4852
+   ],
+   [
+    0.0121,
+    0.0685
+   ],
+   [
+    0.3539,
+    0.4117
+   ],
+   [
+    0.6453,
+    0.7001
+   ]
+  ],
+  "allsplits_1day_vs_ref": 0.4275972571449976,
+  "allsplits_2days_vs_ref": 0.48090137219336465,
+  "true_ref_distribution": {
+   "fibre_low": 0.117,
+   "fruitveg_low": 0.107,
+   "redmeat_high": 0.088,
+   "freesug_high": 0.459,
+   "satfat_high": 0.1,
+   "sodium_high": 0.013,
+   "protein_low": 0.007,
+   "calcium_low": 0.01,
+   "iron_low": 0.006,
+   "alcohol_high": 0.091,
+   "none": 0.003
+  },
+  "variance_ratio_within_between": {
+   "fibre_g": 1.18,
+   "fibre_per1000": 1.49,
+   "fv_portions": 1.2,
+   "redmeat_g": 2.81,
+   "freesug_pct": 1.2,
+   "satfat_pct": 2.5,
+   "sodium_mg": 1.88,
+   "protein_gkg": 1.26,
+   "calcium_mg": 1.15,
+   "iron_mg": 1.28,
+   "alcohol_g": 1.17
+  },
+  "holdout_day1_vs_usual_BLUP4": 0.5005180229593388,
+  "sim_agreement_with_truth_1to4days": {
+   "1": 0.4556,
+   "2": 0.5657,
+   "3": 0.6279,
+   "4": 0.6679
+  },
+  "sim_top3_coverage_1day": 0.821947696828256,
+  "n_train_test": [
+   570,
+   1040
+  ],
+  "rule_30pct_real_holdout_test": {
+   "target_share": 0.3,
+   "share_asked_test": 0.2942,
+   "nobody": 0.3902,
+   "everyone": 0.4301,
+   "confidence_rule": 0.4333,
+   "margin_rule": 0.4129,
+   "random_same_share": 0.4014
+  },
+  "rule_30pct_share_of_full_gain": 1.079,
+  "rule_30pct_simulation_test": {
+   "nobody": 0.4391,
+   "everyone": 0.557,
+   "confidence_rule": 0.5468,
+   "random_same_share": 0.4755,
+   "share": 0.3106
+  },
+  "subgroups": [
+   {
+    "group": "all",
+    "n": 1610,
+    "day1_vs_ref34": 0.414,
+    "days12_vs_ref34": 0.455,
+    "day1_vs_day2": 0.381,
+    "top3_coverage": 0.674
+   },
+   {
+    "group": "women",
+    "n": 882,
+    "day1_vs_ref34": 0.405,
+    "days12_vs_ref34": 0.446,
+    "day1_vs_day2": 0.389,
+    "top3_coverage": 0.661
+   },
+   {
+    "group": "men",
+    "n": 728,
+    "day1_vs_ref34": 0.423,
+    "days12_vs_ref34": 0.465,
+    "day1_vs_day2": 0.373,
+    "top3_coverage": 0.687
+   },
+   {
+    "group": "women 19-44",
+    "n": 340,
+    "day1_vs_ref34": 0.47,
+    "days12_vs_ref34": 0.493,
+    "day1_vs_day2": 0.405,
+    "top3_coverage": 0.678
+   },
+   {
+    "group": "adults 19-64",
+    "n": 1165,
+    "day1_vs_ref34": 0.421,
+    "days12_vs_ref34": 0.445,
+    "day1_vs_day2": 0.373,
+    "top3_coverage": 0.667
+   },
+   {
+    "group": "adults 65+",
+    "n": 445,
+    "day1_vs_ref34": 0.391,
+    "days12_vs_ref34": 0.485,
+    "day1_vs_day2": 0.408,
+    "top3_coverage": 0.692
+   },
+   {
+    "group": "day 1 Fri-Sun",
+    "n": 500,
+    "day1_vs_ref34": 0.401,
+    "days12_vs_ref34": 0.434,
+    "day1_vs_day2": 0.383,
+    "top3_coverage": 0.668
+   },
+   {
+    "group": "day 1 Mon-Thu",
+    "n": 1110,
+    "day1_vs_ref34": 0.42,
+    "days12_vs_ref34": 0.466,
+    "day1_vs_day2": 0.38,
+    "top3_coverage": 0.676
+   },
+   {
+    "group": "day 1 dow=friday",
+    "n": 159,
+    "day1_vs_ref34": 0.348,
+    "days12_vs_ref34": 0.384,
+    "day1_vs_day2": 0.414,
+    "top3_coverage": 0.628
+   },
+   {
+    "group": "day 1 dow=monday",
+    "n": 322,
+    "day1_vs_ref34": 0.431,
+    "days12_vs_ref34": 0.46,
+    "day1_vs_day2": 0.366,
+    "top3_coverage": 0.694
+   },
+   {
+    "group": "day 1 dow=saturday",
+    "n": 80,
+    "day1_vs_ref34": 0.527,
+    "days12_vs_ref34": 0.365,
+    "day1_vs_day2": 0.344,
+    "top3_coverage": 0.774
+   },
+   {
+    "group": "day 1 dow=sunday",
+    "n": 261,
+    "day1_vs_ref34": 0.39,
+    "days12_vs_ref34": 0.49,
+    "day1_vs_day2": 0.378,
+    "top3_coverage": 0.657
+   },
+   {
+    "group": "day 1 dow=thursday",
+    "n": 221,
+    "day1_vs_ref34": 0.467,
+    "days12_vs_ref34": 0.506,
+    "day1_vs_day2": 0.406,
+    "top3_coverage": 0.685
+   },
+   {
+    "group": "day 1 dow=tuesday",
+    "n": 298,
+    "day1_vs_ref34": 0.413,
+    "days12_vs_ref34": 0.48,
+    "day1_vs_day2": 0.347,
+    "top3_coverage": 0.669
+   },
+   {
+    "group": "day 1 dow=wednesday",
+    "n": 269,
+    "day1_vs_ref34": 0.375,
+    "days12_vs_ref34": 0.422,
+    "day1_vs_day2": 0.413,
+    "top3_coverage": 0.655
+   },
+   {
+    "group": "income code 1",
+    "n": 397,
+    "day1_vs_ref34": 0.408,
+    "days12_vs_ref34": 0.464,
+    "day1_vs_day2": 0.421,
+    "top3_coverage": 0.696
+   },
+   {
+    "group": "income code 2",
+    "n": 454,
+    "day1_vs_ref34": 0.464,
+    "days12_vs_ref34": 0.502,
+    "day1_vs_day2": 0.376,
+    "top3_coverage": 0.703
+   },
+   {
+    "group": "income code 3",
+    "n": 537,
+    "day1_vs_ref34": 0.385,
+    "days12_vs_ref34": 0.429,
+    "day1_vs_day2": 0.371,
+    "top3_coverage": 0.619
+   },
+   {
+    "group": "survey year 12",
+    "n": 237,
+    "day1_vs_ref34": 0.423,
+    "days12_vs_ref34": 0.487,
+    "day1_vs_day2": 0.378,
+    "top3_coverage": 0.689
+   },
+   {
+    "group": "survey year 13",
+    "n": 333,
+    "day1_vs_ref34": 0.477,
+    "days12_vs_ref34": 0.508,
+    "day1_vs_day2": 0.44,
+    "top3_coverage": 0.762
+   },
+   {
+    "group": "survey year 14",
+    "n": 473,
+    "day1_vs_ref34": 0.437,
+    "days12_vs_ref34": 0.482,
+    "day1_vs_day2": 0.362,
+    "top3_coverage": 0.674
+   },
+   {
+    "group": "survey year 15",
+    "n": 567,
+    "day1_vs_ref34": 0.345,
+    "days12_vs_ref34": 0.38,
+    "day1_vs_day2": 0.362,
+    "top3_coverage": 0.608
+   }
+  ],
+  "flag_prevalence_day1_vs_4daymean": {
+   "fibre_low": [
+    0.921,
+    0.951
+   ],
+   "fruitveg_low": [
+    0.749,
+    0.792
+   ],
+   "redmeat_high": [
+    0.274,
+    0.282
+   ],
+   "freesug_high": [
+    0.664,
+    0.768
+   ],
+   "satfat_high": [
+    0.648,
+    0.761
+   ],
+   "sodium_high": [
+    0.219,
+    0.167
+   ],
+   "protein_low": [
+    0.413,
+    0.333
+   ],
+   "calcium_low": [
+    0.322,
+    0.212
+   ],
+   "iron_low": [
+    0.398,
+    0.336
+   ],
+   "alcohol_high": [
+    0.166,
+    0.214
+   ]
+  },
+  "U1_day1<60%_and_gain>=5pts": false,
+  "U2_sim_1day<60%_and_gain>=5pts": true,
+  "U3_rule_half_gain_and_beats_random": true,
+  "U4_top3_coverage>=75%": false
+ },
+ "uk_evidence": {
+  "block": "recall24",
+  "scheme": "uk_evidence",
+  "n": 1610,
+  "holdout_day1_vs_ref34": 0.42851958197862794,
+  "holdout_day2_vs_ref34": 0.431684040414909,
+  "holdout_days12_vs_ref34": 0.4694280699993743,
+  "holdout_gain_2days": 0.04090848802074637,
+  "holdout_top3_coverage_day1": 0.6905749090276472,
+  "real_day1_vs_day2": 0.3961308408294114,
+  "kappa_day1_day2": 0.21332535185235538,
+  "reliability_2day_vs_2day(12 vs 34)": 0.4694280699993743,
+  "CI95_[day1,days12,gain,day1vsday2,top3]": [
+   [
+    0.3969,
+    0.457
+   ],
+   [
+    0.4405,
+    0.5012
+   ],
+   [
+    0.013,
+    0.0702
+   ],
+   [
+    0.3693,
+    0.4292
+   ],
+   [
+    0.6644,
+    0.7201
+   ]
+  ],
+  "allsplits_1day_vs_ref": 0.43591498096591713,
+  "allsplits_2days_vs_ref": 0.48668583202617133,
+  "true_ref_distribution": {
+   "fibre_low": 0.091,
+   "fruitveg_low": 0.213,
+   "redmeat_high": 0.079,
+   "freesug_high": 0.427,
+   "satfat_high": 0.074,
+   "sodium_high": 0.021,
+   "protein_low": 0.003,
+   "calcium_low": 0.001,
+   "iron_low": 0.001,
+   "alcohol_high": 0.087,
+   "none": 0.003
+  },
+  "variance_ratio_within_between": {
+   "fibre_g": 1.18,
+   "fibre_per1000": 1.49,
+   "fv_portions": 1.2,
+   "redmeat_g": 2.81,
+   "freesug_pct": 1.2,
+   "satfat_pct": 2.5,
+   "sodium_mg": 1.88,
+   "protein_gkg": 1.26,
+   "calcium_mg": 1.15,
+   "iron_mg": 1.28,
+   "alcohol_g": 1.17
+  },
+  "holdout_day1_vs_usual_BLUP4": 0.5404988846002534,
+  "sim_agreement_with_truth_1to4days": {
+   "1": 0.4859,
+   "2": 0.5887,
+   "3": 0.6497,
+   "4": 0.6854
+  },
+  "sim_top3_coverage_1day": 0.8392750737292515,
+  "n_train_test": [
+   570,
+   1040
+  ],
+  "rule_30pct_real_holdout_test": {
+   "target_share": 0.3,
+   "share_asked_test": 0.2807,
+   "nobody": 0.4077,
+   "everyone": 0.4473,
+   "confidence_rule": 0.4351,
+   "margin_rule": 0.4332,
+   "random_same_share": 0.4194
+  },
+  "rule_30pct_share_of_full_gain": 0.693,
+  "rule_30pct_simulation_test": {
+   "nobody": 0.4738,
+   "everyone": 0.5758,
+   "confidence_rule": 0.5673,
+   "random_same_share": 0.5033,
+   "share": 0.2858
+  },
+  "subgroups": [
+   {
+    "group": "all",
+    "n": 1610,
+    "day1_vs_ref34": 0.429,
+    "days12_vs_ref34": 0.469,
+    "day1_vs_day2": 0.396,
+    "top3_coverage": 0.691
+   },
+   {
+    "group": "women",
+    "n": 882,
+    "day1_vs_ref34": 0.443,
+    "days12_vs_ref34": 0.483,
+    "day1_vs_day2": 0.41,
+    "top3_coverage": 0.699
+   },
+   {
+    "group": "men",
+    "n": 728,
+    "day1_vs_ref34": 0.413,
+    "days12_vs_ref34": 0.455,
+    "day1_vs_day2": 0.381,
+    "top3_coverage": 0.682
+   },
+   {
+    "group": "women 19-44",
+    "n": 340,
+    "day1_vs_ref34": 0.497,
+    "days12_vs_ref34": 0.523,
+    "day1_vs_day2": 0.447,
+    "top3_coverage": 0.707
+   },
+   {
+    "group": "adults 19-64",
+    "n": 1165,
+    "day1_vs_ref34": 0.433,
+    "days12_vs_ref34": 0.455,
+    "day1_vs_day2": 0.393,
+    "top3_coverage": 0.683
+   },
+   {
+    "group": "adults 65+",
+    "n": 445,
+    "day1_vs_ref34": 0.416,
+    "days12_vs_ref34": 0.512,
+    "day1_vs_day2": 0.406,
+    "top3_coverage": 0.713
+   },
+   {
+    "group": "day 1 Fri-Sun",
+    "n": 500,
+    "day1_vs_ref34": 0.417,
+    "days12_vs_ref34": 0.456,
+    "day1_vs_day2": 0.403,
+    "top3_coverage": 0.683
+   },
+   {
+    "group": "day 1 Mon-Thu",
+    "n": 1110,
+    "day1_vs_ref34": 0.434,
+    "days12_vs_ref34": 0.476,
+    "day1_vs_day2": 0.393,
+    "top3_coverage": 0.694
+   },
+   {
+    "group": "day 1 dow=friday",
+    "n": 159,
+    "day1_vs_ref34": 0.405,
+    "days12_vs_ref34": 0.461,
+    "day1_vs_day2": 0.457,
+    "top3_coverage": 0.649
+   },
+   {
+    "group": "day 1 dow=monday",
+    "n": 322,
+    "day1_vs_ref34": 0.45,
+    "days12_vs_ref34": 0.497,
+    "day1_vs_day2": 0.378,
+    "top3_coverage": 0.707
+   },
+   {
+    "group": "day 1 dow=saturday",
+    "n": 80,
+    "day1_vs_ref34": 0.532,
+    "days12_vs_ref34": 0.418,
+    "day1_vs_day2": 0.327,
+    "top3_coverage": 0.83
+   },
+   {
+    "group": "day 1 dow=sunday",
+    "n": 261,
+    "day1_vs_ref34": 0.385,
+    "days12_vs_ref34": 0.467,
+    "day1_vs_day2": 0.395,
+    "top3_coverage": 0.653
+   },
+   {
+    "group": "day 1 dow=thursday",
+    "n": 221,
+    "day1_vs_ref34": 0.462,
+    "days12_vs_ref34": 0.482,
+    "day1_vs_day2": 0.427,
+    "top3_coverage": 0.667
+   },
+   {
+    "group": "day 1 dow=tuesday",
+    "n": 298,
+    "day1_vs_ref34": 0.412,
+    "days12_vs_ref34": 0.476,
+    "day1_vs_day2": 0.367,
+    "top3_coverage": 0.718
+   },
+   {
+    "group": "day 1 dow=wednesday",
+    "n": 269,
+    "day1_vs_ref34": 0.414,
+    "days12_vs_ref34": 0.445,
+    "day1_vs_day2": 0.411,
+    "top3_coverage": 0.676
+   },
+   {
+    "group": "income code 1",
+    "n": 397,
+    "day1_vs_ref34": 0.436,
+    "days12_vs_ref34": 0.479,
+    "day1_vs_day2": 0.456,
+    "top3_coverage": 0.714
+   },
+   {
+    "group": "income code 2",
+    "n": 454,
+    "day1_vs_ref34": 0.467,
+    "days12_vs_ref34": 0.496,
+    "day1_vs_day2": 0.392,
+    "top3_coverage": 0.73
+   },
+   {
+    "group": "income code 3",
+    "n": 537,
+    "day1_vs_ref34": 0.391,
+    "days12_vs_ref34": 0.446,
+    "day1_vs_day2": 0.374,
+    "top3_coverage": 0.639
+   },
+   {
+    "group": "survey year 12",
+    "n": 237,
+    "day1_vs_ref34": 0.459,
+    "days12_vs_ref34": 0.511,
+    "day1_vs_day2": 0.387,
+    "top3_coverage": 0.708
+   },
+   {
+    "group": "survey year 13",
+    "n": 333,
+    "day1_vs_ref34": 0.47,
+    "days12_vs_ref34": 0.507,
+    "day1_vs_day2": 0.418,
+    "top3_coverage": 0.748
+   },
+   {
+    "group": "survey year 14",
+    "n": 473,
+    "day1_vs_ref34": 0.437,
+    "days12_vs_ref34": 0.478,
+    "day1_vs_day2": 0.398,
+    "top3_coverage": 0.691
+   },
+   {
+    "group": "survey year 15",
+    "n": 567,
+    "day1_vs_ref34": 0.379,
+    "days12_vs_ref34": 0.417,
+    "day1_vs_day2": 0.383,
+    "top3_coverage": 0.645
+   }
+  ],
+  "flag_prevalence_day1_vs_4daymean": {
+   "fibre_low": [
+    0.921,
+    0.951
+   ],
+   "fruitveg_low": [
+    0.749,
+    0.792
+   ],
+   "redmeat_high": [
+    0.274,
+    0.282
+   ],
+   "freesug_high": [
+    0.664,
+    0.768
+   ],
+   "satfat_high": [
+    0.648,
+    0.761
+   ],
+   "sodium_high": [
+    0.219,
+    0.167
+   ],
+   "protein_low": [
+    0.413,
+    0.333
+   ],
+   "calcium_low": [
+    0.322,
+    0.212
+   ],
+   "iron_low": [
+    0.398,
+    0.336
+   ],
+   "alcohol_high": [
+    0.166,
+    0.214
+   ]
+  },
+  "U1_day1<60%_and_gain>=5pts": false,
+  "U2_sim_1day<60%_and_gain>=5pts": true,
+  "U3_rule_half_gain_and_beats_random": true,
+  "U4_top3_coverage>=75%": false
+ },
+ "us_style_equal": {
+  "block": "recall24",
+  "scheme": "us_style_equal",
+  "n": 1610,
+  "holdout_day1_vs_ref34": 0.321681476259684,
+  "holdout_day2_vs_ref34": 0.36933541133025805,
+  "holdout_days12_vs_ref34": 0.38477248231100786,
+  "holdout_gain_2days": 0.06309100605132384,
+  "holdout_top3_coverage_day1": 0.6313182910849292,
+  "real_day1_vs_day2": 0.3305147672947022,
+  "kappa_day1_day2": 0.19751936583472035,
+  "reliability_2day_vs_2day(12 vs 34)": 0.38477248231100786,
+  "CI95_[day1,days12,gain,day1vsday2,top3]": [
+   [
+    0.2943,
+    0.3492
+   ],
+   [
+    0.3595,
+    0.4111
+   ],
+   [
+    0.0371,
+    0.0879
+   ],
+   [
+    0.3044,
+    0.357
+   ],
+   [
+    0.6034,
+    0.6609
+   ]
+  ],
+  "allsplits_1day_vs_ref": 0.3647930759747677,
+  "allsplits_2days_vs_ref": 0.41278457352224734,
+  "true_ref_distribution": {
+   "fibre_low": 0.079,
+   "fruitveg_low": 0.276,
+   "addsugar_high": 0.108,
+   "satfat_high": 0.209,
+   "sodium_high": 0.037,
+   "protein_low": 0.025,
+   "calcium_low": 0.12,
+   "iron_low": 0.007,
+   "alcohol_high": 0.133,
+   "none": 0.005
+  },
+  "variance_ratio_within_between": {
+   "fibre_g": 1.18,
+   "fibre_per1000": 1.49,
+   "fv_portions": 1.2,
+   "redmeat_g": 2.81,
+   "freesug_pct": 1.2,
+   "satfat_pct": 2.5,
+   "sodium_mg": 1.88,
+   "protein_gkg": 1.26,
+   "calcium_mg": 1.15,
+   "iron_mg": 1.28,
+   "alcohol_g": 1.17
+  },
+  "holdout_day1_vs_usual_BLUP4": 0.4380246419981895,
+  "sim_agreement_with_truth_1to4days": {
+   "1": 0.4173,
+   "2": 0.5125,
+   "3": 0.5766,
+   "4": 0.6204
+  },
+  "sim_top3_coverage_1day": 0.8047778454401892,
+  "n_train_test": [
+   570,
+   1040
+  ],
+  "rule_30pct_real_holdout_test": {
+   "target_share": 0.3,
+   "share_asked_test": 0.2983,
+   "nobody": 0.3174,
+   "everyone": 0.391,
+   "confidence_rule": 0.3449,
+   "margin_rule": 0.3546,
+   "random_same_share": 0.3371
+  },
+  "rule_30pct_share_of_full_gain": 0.373,
+  "rule_30pct_simulation_test": {
+   "nobody": 0.4263,
+   "everyone": 0.5363,
+   "confidence_rule": 0.5255,
+   "random_same_share": 0.4589,
+   "share": 0.2939
+  },
+  "subgroups": [
+   {
+    "group": "all",
+    "n": 1610,
+    "day1_vs_ref34": 0.322,
+    "days12_vs_ref34": 0.385,
+    "day1_vs_day2": 0.331,
+    "top3_coverage": 0.631
+   },
+   {
+    "group": "women",
+    "n": 882,
+    "day1_vs_ref34": 0.335,
+    "days12_vs_ref34": 0.404,
+    "day1_vs_day2": 0.324,
+    "top3_coverage": 0.642
+   },
+   {
+    "group": "men",
+    "n": 728,
+    "day1_vs_ref34": 0.308,
+    "days12_vs_ref34": 0.364,
+    "day1_vs_day2": 0.337,
+    "top3_coverage": 0.619
+   },
+   {
+    "group": "women 19-44",
+    "n": 340,
+    "day1_vs_ref34": 0.299,
+    "days12_vs_ref34": 0.393,
+    "day1_vs_day2": 0.294,
+    "top3_coverage": 0.615
+   },
+   {
+    "group": "adults 19-64",
+    "n": 1165,
+    "day1_vs_ref34": 0.323,
+    "days12_vs_ref34": 0.378,
+    "day1_vs_day2": 0.329,
+    "top3_coverage": 0.627
+   },
+   {
+    "group": "adults 65+",
+    "n": 445,
+    "day1_vs_ref34": 0.318,
+    "days12_vs_ref34": 0.405,
+    "day1_vs_day2": 0.334,
+    "top3_coverage": 0.646
+   },
+   {
+    "group": "day 1 Fri-Sun",
+    "n": 500,
+    "day1_vs_ref34": 0.305,
+    "days12_vs_ref34": 0.361,
+    "day1_vs_day2": 0.301,
+    "top3_coverage": 0.628
+   },
+   {
+    "group": "day 1 Mon-Thu",
+    "n": 1110,
+    "day1_vs_ref34": 0.33,
+    "days12_vs_ref34": 0.396,
+    "day1_vs_day2": 0.345,
+    "top3_coverage": 0.633
+   },
+   {
+    "group": "day 1 dow=friday",
+    "n": 159,
+    "day1_vs_ref34": 0.306,
+    "days12_vs_ref34": 0.327,
+    "day1_vs_day2": 0.359,
+    "top3_coverage": 0.597
+   },
+   {
+    "group": "day 1 dow=monday",
+    "n": 322,
+    "day1_vs_ref34": 0.328,
+    "days12_vs_ref34": 0.4,
+    "day1_vs_day2": 0.383,
+    "top3_coverage": 0.654
+   },
+   {
+    "group": "day 1 dow=saturday",
+    "n": 80,
+    "day1_vs_ref34": 0.363,
+    "days12_vs_ref34": 0.286,
+    "day1_vs_day2": 0.331,
+    "top3_coverage": 0.615
+   },
+   {
+    "group": "day 1 dow=sunday",
+    "n": 261,
+    "day1_vs_ref34": 0.285,
+    "days12_vs_ref34": 0.41,
+    "day1_vs_day2": 0.253,
+    "top3_coverage": 0.653
+   },
+   {
+    "group": "day 1 dow=thursday",
+    "n": 221,
+    "day1_vs_ref34": 0.296,
+    "days12_vs_ref34": 0.413,
+    "day1_vs_day2": 0.343,
+    "top3_coverage": 0.641
+   },
+   {
+    "group": "day 1 dow=tuesday",
+    "n": 298,
+    "day1_vs_ref34": 0.367,
+    "days12_vs_ref34": 0.382,
+    "day1_vs_day2": 0.316,
+    "top3_coverage": 0.617
+   },
+   {
+    "group": "day 1 dow=wednesday",
+    "n": 269,
+    "day1_vs_ref34": 0.318,
+    "days12_vs_ref34": 0.392,
+    "day1_vs_day2": 0.331,
+    "top3_coverage": 0.617
+   },
+   {
+    "group": "income code 1",
+    "n": 397,
+    "day1_vs_ref34": 0.324,
+    "days12_vs_ref34": 0.392,
+    "day1_vs_day2": 0.372,
+    "top3_coverage": 0.619
+   },
+   {
+    "group": "income code 2",
+    "n": 454,
+    "day1_vs_ref34": 0.334,
+    "days12_vs_ref34": 0.378,
+    "day1_vs_day2": 0.353,
+    "top3_coverage": 0.624
+   },
+   {
+    "group": "income code 3",
+    "n": 537,
+    "day1_vs_ref34": 0.284,
+    "days12_vs_ref34": 0.377,
+    "day1_vs_day2": 0.294,
+    "top3_coverage": 0.607
+   },
+   {
+    "group": "survey year 12",
+    "n": 237,
+    "day1_vs_ref34": 0.333,
+    "days12_vs_ref34": 0.403,
+    "day1_vs_day2": 0.357,
+    "top3_coverage": 0.612
+   },
+   {
+    "group": "survey year 13",
+    "n": 333,
+    "day1_vs_ref34": 0.327,
+    "days12_vs_ref34": 0.355,
+    "day1_vs_day2": 0.297,
+    "top3_coverage": 0.638
+   },
+   {
+    "group": "survey year 14",
+    "n": 473,
+    "day1_vs_ref34": 0.346,
+    "days12_vs_ref34": 0.412,
+    "day1_vs_day2": 0.34,
+    "top3_coverage": 0.643
+   },
+   {
+    "group": "survey year 15",
+    "n": 567,
+    "day1_vs_ref34": 0.29,
+    "days12_vs_ref34": 0.371,
+    "day1_vs_day2": 0.333,
+    "top3_coverage": 0.624
+   }
+  ],
+  "flag_prevalence_day1_vs_4daymean": {
+   "fibre_low": [
+    0.801,
+    0.883
+   ],
+   "fruitveg_low": [
+    0.749,
+    0.792
+   ],
+   "addsugar_high": [
+    0.343,
+    0.367
+   ],
+   "satfat_high": [
+    0.648,
+    0.761
+   ],
+   "sodium_high": [
+    0.238,
+    0.199
+   ],
+   "protein_low": [
+    0.464,
+    0.396
+   ],
+   "calcium_low": [
+    0.617,
+    0.619
+   ],
+   "iron_low": [
+    0.256,
+    0.184
+   ],
+   "alcohol_high": [
+    0.166,
+    0.214
+   ]
+  },
+  "U1_day1<60%_and_gain>=5pts": true,
+  "U2_sim_1day<60%_and_gain>=5pts": true,
+  "U3_rule_half_gain_and_beats_random": false,
+  "U4_top3_coverage>=75%": false
+ }
+}

@@ -1,0 +1,7 @@
+data,scheme,n,day1_vs_ref34,days12_vs_ref34,gain,allsplits_1day,allsplits_2days,sim_1day,sim_2days,sim_4days,rule_asked,rule_acc,everyone_acc,random_acc,top3_cov,day1_vs_day2,U1,U2,U3,U4
+recall24,uk_equal,1610,0.414,0.455,0.041,0.428,0.481,0.456,0.566,0.668,0.294,0.433,0.43,0.401,0.674,0.381,False,True,True,False
+recall24,uk_evidence,1610,0.429,0.469,0.041,0.436,0.487,0.486,0.589,0.685,0.281,0.435,0.447,0.419,0.691,0.396,False,True,True,False
+recall24,us_style_equal,1610,0.322,0.385,0.063,0.365,0.413,0.417,0.512,0.62,0.298,0.345,0.391,0.337,0.631,0.331,True,True,False,False
+diary4d,uk_equal,7226,0.478,0.544,0.066,0.488,0.549,0.525,0.634,0.731,0.308,0.473,0.481,0.443,0.716,0.475,True,True,True,False
+diary4d,uk_evidence,7226,0.464,0.524,0.059,0.475,0.532,0.518,0.627,0.725,0.329,0.465,0.472,0.438,0.723,0.461,True,True,True,False
+diary4d,us_style_equal,7226,0.37,0.425,0.055,0.391,0.438,0.409,0.494,0.588,0.291,0.382,0.419,0.381,0.634,0.375,True,True,False,False
