@@ -1,0 +1,567 @@
+{
+ "recall24": {
+  "n": 1610,
+  "raw_code_counts_(1=yes,2=no in NatCen coding)": {
+   "diab": {
+    "1.0": 3,
+    "2.0": 54,
+    "nan": 1553
+   },
+   "diabmed": {
+    "0.0": 724,
+    "1.0": 42,
+    "nan": 844
+   },
+   "bpmed": {
+    "0.0": 653,
+    "1.0": 113,
+    "nan": 844
+   },
+   "lipid": {
+    "0.0": 629,
+    "1.0": 137,
+    "nan": 844
+   }
+  },
+  "equal_rel_5": {
+   "all": {
+    "n": 1610,
+    "day1_vs_ref34": 0.4138209565838733,
+    "days12_vs_ref34": 0.4552790370337523,
+    "gain_points": 4.145808044987898,
+    "kappa_day1": 0.22687657770086828,
+    "kappa_days12": 0.2663171916182439,
+    "day1_goal_not_a_problem": 0.17209135709337964,
+    "days12_goal_not_a_problem": 0.1424055013473505,
+    "CI95_[kappa_day1,kappa_days12,kappa_gain,acc_gain]": [
+     [
+      0.1958,
+      0.2642
+     ],
+     [
+      0.2389,
+      0.2969
+     ],
+     [
+      0.0073,
+      0.0674
+     ],
+     [
+      0.0154,
+      0.063
+     ]
+    ]
+   },
+   "BMI >= 30 (obesity)": {
+    "n": 482,
+    "day1_vs_ref34": 0.3670866845524256,
+    "days12_vs_ref34": 0.41079930010142496,
+    "gain_points": 4.371261554899935,
+    "kappa_day1": 0.18756289900536346,
+    "kappa_days12": 0.23868671395443788,
+    "day1_goal_not_a_problem": 0.18021371313667123,
+    "days12_goal_not_a_problem": 0.14750697718054956
+   },
+   "BMI 25-29.9": {
+    "n": 594,
+    "day1_vs_ref34": 0.4345021954247915,
+    "days12_vs_ref34": 0.48745619641531096,
+    "gain_points": 5.295400099051944,
+    "kappa_day1": 0.25282447166316596,
+    "kappa_days12": 0.304399913688623,
+    "day1_goal_not_a_problem": 0.17119417589395824,
+    "days12_goal_not_a_problem": 0.1352881720384427
+   },
+   "BMI < 25": {
+    "n": 498,
+    "day1_vs_ref34": 0.4376729497085768,
+    "days12_vs_ref34": 0.4622836013277911,
+    "gain_points": 2.461065161921433,
+    "kappa_day1": 0.2330801718602573,
+    "kappa_days12": 0.2501631511031054,
+    "day1_goal_not_a_problem": 0.16693187608517077,
+    "days12_goal_not_a_problem": 0.14654371873415786
+   },
+   "BMI missing": {
+    "n": 36,
+    "day1_vs_ref34": 0.3057823645147563,
+    "days12_vs_ref34": 0.39886769148516044,
+    "gain_points": 9.30853269704041,
+    "kappa_day1": 0.14851733708100273,
+    "kappa_days12": 0.13959649301208962,
+    "day1_goal_not_a_problem": 0.15597964476478268,
+    "days12_goal_not_a_problem": 0.1233956683702625
+   },
+   "diabetes code 2": {
+    "n": 54,
+    "day1_vs_ref34": 0.3360501421434414,
+    "days12_vs_ref34": 0.47304518300653653,
+    "gain_points": 13.69950408630951,
+    "kappa_day1": 0.11048471159363088,
+    "kappa_days12": 0.251124251624131,
+    "day1_goal_not_a_problem": 0.19034266031981295,
+    "days12_goal_not_a_problem": 0.19798552646948545
+   },
+   "diabetes medication code 1": {
+    "n": 42,
+    "day1_vs_ref34": 0.27426209630522996,
+    "days12_vs_ref34": 0.28223364080953206,
+    "gain_points": 0.7971544504302097,
+    "kappa_day1": 0.10177178099954341,
+    "kappa_days12": 0.12608339196901827,
+    "day1_goal_not_a_problem": 0.16941909401474284,
+    "days12_goal_not_a_problem": 0.13739898945896306
+   },
+   "BP medication code 1": {
+    "n": 113,
+    "day1_vs_ref34": 0.43706634887498225,
+    "days12_vs_ref34": 0.5332440966085491,
+    "gain_points": 9.617774773356686,
+    "kappa_day1": 0.27880451413530327,
+    "kappa_days12": 0.38403154793619765,
+    "day1_goal_not_a_problem": 0.16851224862753952,
+    "days12_goal_not_a_problem": 0.10199780824611165
+   },
+   "lipid-lowering medication code 1": {
+    "n": 137,
+    "day1_vs_ref34": 0.39138887334307254,
+    "days12_vs_ref34": 0.44509039538571,
+    "gain_points": 5.370152204263745,
+    "kappa_day1": 0.21358385826835763,
+    "kappa_days12": 0.2725556396171769,
+    "day1_goal_not_a_problem": 0.13747632381727767,
+    "days12_goal_not_a_problem": 0.09529708753936439
+   },
+   "any cardiometabolic flag (BMI>=30 or any code-1 condition/med)": {
+    "n": 609,
+    "day1_vs_ref34": 0.3785799825937907,
+    "days12_vs_ref34": 0.42743612780970613,
+    "gain_points": 4.885614521591542,
+    "kappa_day1": 0.20251875676921624,
+    "kappa_days12": 0.25665829091980397,
+    "day1_goal_not_a_problem": 0.17943420390046266,
+    "days12_goal_not_a_problem": 0.14636224563085704
+   },
+   "per_100_patients": {
+    "extra_right_priority_if_everyone_gets_day2": 4.1,
+    "fewer_working_on_a_non_problem_if_everyone_gets_day2": 3.0,
+    "test_years_extra_right_everyone": 4.0,
+    "test_years_extra_right_rule": 4.5,
+    "test_years_patients_asked_rule": 29.4,
+    "second_days_needed_per_extra_right_priority_everyone": 25.0,
+    "second_days_needed_per_extra_right_priority_rule": 6.5
+   }
+  },
+  "evidence_std_5": {
+   "all": {
+    "n": 1610,
+    "day1_vs_ref34": 0.3939403973865924,
+    "days12_vs_ref34": 0.4605001457603859,
+    "gain_points": 6.655974837379347,
+    "kappa_day1": 0.17411583951075513,
+    "kappa_days12": 0.23028838709197955,
+    "day1_goal_not_a_problem": 0.1340969912100954,
+    "days12_goal_not_a_problem": 0.0833170858947287,
+    "CI95_[kappa_day1,kappa_days12,kappa_gain,acc_gain]": [
+     [
+      0.1414,
+      0.212
+     ],
+     [
+      0.1908,
+      0.2662
+     ],
+     [
+      0.0239,
+      0.0828
+     ],
+     [
+      0.0401,
+      0.0884
+     ]
+    ]
+   },
+   "BMI >= 30 (obesity)": {
+    "n": 482,
+    "day1_vs_ref34": 0.3671232319591881,
+    "days12_vs_ref34": 0.4388589816489307,
+    "gain_points": 7.173574968974261,
+    "kappa_day1": 0.12935550524641087,
+    "kappa_days12": 0.18894170648095698,
+    "day1_goal_not_a_problem": 0.11979529903445443,
+    "days12_goal_not_a_problem": 0.07411541548751992
+   },
+   "BMI 25-29.9": {
+    "n": 594,
+    "day1_vs_ref34": 0.3964194606830568,
+    "days12_vs_ref34": 0.443224416840123,
+    "gain_points": 4.68049561570662,
+    "kappa_day1": 0.19162446854014986,
+    "kappa_days12": 0.23054759149165588,
+    "day1_goal_not_a_problem": 0.13644015347441113,
+    "days12_goal_not_a_problem": 0.0900855665756571
+   },
+   "BMI < 25": {
+    "n": 498,
+    "day1_vs_ref34": 0.4162908379406766,
+    "days12_vs_ref34": 0.4948246909369424,
+    "gain_points": 7.853385299626581,
+    "kappa_day1": 0.19558574706362436,
+    "kappa_days12": 0.260681627639324,
+    "day1_goal_not_a_problem": 0.1422314797028156,
+    "days12_goal_not_a_problem": 0.086981573783526
+   },
+   "BMI missing": {
+    "n": 36,
+    "day1_vs_ref34": 0.35586638297455536,
+    "days12_vs_ref34": 0.5070620707979064,
+    "gain_points": 15.119568782335108,
+    "kappa_day1": 0.09783024282326298,
+    "kappa_days12": 0.24952060389448427,
+    "day1_goal_not_a_problem": 0.16520146847684852,
+    "days12_goal_not_a_problem": 0.028887805547201984
+   },
+   "diabetes code 2": {
+    "n": 54,
+    "day1_vs_ref34": 0.4146648789588183,
+    "days12_vs_ref34": 0.38067513623428245,
+    "gain_points": -3.3989742724535867,
+    "kappa_day1": 0.2256378713562345,
+    "kappa_days12": 0.17177718341330026,
+    "day1_goal_not_a_problem": 0.12510820880418483,
+    "days12_goal_not_a_problem": 0.09862739125399379
+   },
+   "diabetes medication code 1": {
+    "n": 42,
+    "day1_vs_ref34": 0.5214302892558716,
+    "days12_vs_ref34": 0.5426453835175978,
+    "gain_points": 2.1215094261726186,
+    "kappa_day1": 0.17953278646877135,
+    "kappa_days12": 0.1872585819213425,
+    "day1_goal_not_a_problem": 0.10664855541756368,
+    "days12_goal_not_a_problem": 0.03521987654379028
+   },
+   "BP medication code 1": {
+    "n": 113,
+    "day1_vs_ref34": 0.4564483538014601,
+    "days12_vs_ref34": 0.5302136546355543,
+    "gain_points": 7.376530083409416,
+    "kappa_day1": 0.2414211494564407,
+    "kappa_days12": 0.314071103674799,
+    "day1_goal_not_a_problem": 0.1006607838112849,
+    "days12_goal_not_a_problem": 0.045279005720959886
+   },
+   "lipid-lowering medication code 1": {
+    "n": 137,
+    "day1_vs_ref34": 0.4306830561446836,
+    "days12_vs_ref34": 0.4647951637443608,
+    "gain_points": 3.41121075996772,
+    "kappa_day1": 0.19806166476409792,
+    "kappa_days12": 0.22355330207938165,
+    "day1_goal_not_a_problem": 0.08605384042296621,
+    "days12_goal_not_a_problem": 0.04111437333594988
+   },
+   "any cardiometabolic flag (BMI>=30 or any code-1 condition/med)": {
+    "n": 609,
+    "day1_vs_ref34": 0.37790700769767305,
+    "days12_vs_ref34": 0.44278411909992393,
+    "gain_points": 6.487711140225088,
+    "kappa_day1": 0.14867455438396535,
+    "kappa_days12": 0.20312928916119155,
+    "day1_goal_not_a_problem": 0.12013711684101279,
+    "days12_goal_not_a_problem": 0.07115973202689926
+   },
+   "per_100_patients": {
+    "extra_right_priority_if_everyone_gets_day2": 6.7,
+    "fewer_working_on_a_non_problem_if_everyone_gets_day2": 5.1,
+    "test_years_extra_right_everyone": 5.4,
+    "test_years_extra_right_rule": 4.7,
+    "test_years_patients_asked_rule": 26.7,
+    "second_days_needed_per_extra_right_priority_everyone": 18.5,
+    "second_days_needed_per_extra_right_priority_rule": 5.7
+   }
+  }
+ },
+ "diary4d": {
+  "n": 7226,
+  "raw_code_counts_(1=yes,2=no in NatCen coding)": {
+   "diab": {
+    "2.0": 36,
+    "nan": 7190
+   },
+   "diabmed": {
+    "0.0": 2014,
+    "1.0": 111,
+    "nan": 5101
+   },
+   "bpmed": {
+    "0.0": 2602,
+    "1.0": 472,
+    "nan": 4152
+   },
+   "lipid": {
+    "0.0": 2592,
+    "1.0": 482,
+    "nan": 4152
+   }
+  },
+  "equal_rel_5": {
+   "all": {
+    "n": 7226,
+    "day1_vs_ref34": 0.477749661833344,
+    "days12_vs_ref34": 0.544082434170218,
+    "gain_points": 6.633277233687396,
+    "kappa_day1": 0.23454696951925622,
+    "kappa_days12": 0.30240109152610206,
+    "day1_goal_not_a_problem": 0.18167360718270917,
+    "days12_goal_not_a_problem": 0.14088418170778808,
+    "CI95_[kappa_day1,kappa_days12,kappa_gain,acc_gain]": [
+     [
+      0.2167,
+      0.2528
+     ],
+     [
+      0.2837,
+      0.3213
+     ],
+     [
+      0.0509,
+      0.0855
+     ],
+     [
+      0.0539,
+      0.0791
+     ]
+    ]
+   },
+   "BMI >= 30 (obesity)": {
+    "n": 1989,
+    "day1_vs_ref34": 0.43361702220924403,
+    "days12_vs_ref34": 0.4963999063339613,
+    "gain_points": 6.278288412471728,
+    "kappa_day1": 0.22756279859977918,
+    "kappa_days12": 0.28422576971856667,
+    "day1_goal_not_a_problem": 0.2042039087661836,
+    "days12_goal_not_a_problem": 0.14845170760950377
+   },
+   "BMI 25-29.9": {
+    "n": 2673,
+    "day1_vs_ref34": 0.46549951823724306,
+    "days12_vs_ref34": 0.5349401972735626,
+    "gain_points": 6.944067903631951,
+    "kappa_day1": 0.23060905604655305,
+    "kappa_days12": 0.3032932215311868,
+    "day1_goal_not_a_problem": 0.18221635088216023,
+    "days12_goal_not_a_problem": 0.1495084229658283
+   },
+   "BMI < 25": {
+    "n": 2479,
+    "day1_vs_ref34": 0.5175841571482935,
+    "days12_vs_ref34": 0.5854112353177939,
+    "gain_points": 6.78270781695004,
+    "kappa_day1": 0.22992545449767182,
+    "kappa_days12": 0.30614630717482283,
+    "day1_goal_not_a_problem": 0.16854361939897364,
+    "days12_goal_not_a_problem": 0.12901307646981786
+   },
+   "BMI missing": {
+    "n": 85,
+    "day1_vs_ref34": 0.6064380219209541,
+    "days12_vs_ref34": 0.6063394103661806,
+    "gain_points": -0.009861155477353112,
+    "kappa_day1": 0.3333720269402647,
+    "kappa_days12": 0.29706585304938427,
+    "day1_goal_not_a_problem": 0.07603317523178736,
+    "days12_goal_not_a_problem": 0.06810929414198018
+   },
+   "diabetes code 2": {
+    "n": 36,
+    "day1_vs_ref34": 0.3780600058052678,
+    "days12_vs_ref34": 0.5243493872729657,
+    "gain_points": 14.628938146769787,
+    "kappa_day1": 0.21049162140173935,
+    "kappa_days12": 0.3993502676871086,
+    "day1_goal_not_a_problem": 0.16986888220872184,
+    "days12_goal_not_a_problem": 0.07811389374436539
+   },
+   "diabetes medication code 1": {
+    "n": 111,
+    "day1_vs_ref34": 0.3394657502167671,
+    "days12_vs_ref34": 0.403329155082443,
+    "gain_points": 6.386340486567588,
+    "kappa_day1": 0.17995134632013424,
+    "kappa_days12": 0.2400748889959317,
+    "day1_goal_not_a_problem": 0.21019832939495414,
+    "days12_goal_not_a_problem": 0.18182208315947923
+   },
+   "BP medication code 1": {
+    "n": 472,
+    "day1_vs_ref34": 0.43744789350633734,
+    "days12_vs_ref34": 0.5073920208189594,
+    "gain_points": 6.994412731262206,
+    "kappa_day1": 0.249890174140329,
+    "kappa_days12": 0.33345277049244154,
+    "day1_goal_not_a_problem": 0.19646390779272185,
+    "days12_goal_not_a_problem": 0.13658068746292842
+   },
+   "lipid-lowering medication code 1": {
+    "n": 482,
+    "day1_vs_ref34": 0.4640892204338912,
+    "days12_vs_ref34": 0.5237637889163002,
+    "gain_points": 5.967456848240893,
+    "kappa_day1": 0.27410570169750775,
+    "kappa_days12": 0.34291543502180516,
+    "day1_goal_not_a_problem": 0.1622158374467117,
+    "days12_goal_not_a_problem": 0.13895997418967485
+   },
+   "any cardiometabolic flag (BMI>=30 or any code-1 condition/med)": {
+    "n": 2411,
+    "day1_vs_ref34": 0.43621887630647393,
+    "days12_vs_ref34": 0.5062104323037885,
+    "gain_points": 6.999155599731455,
+    "kappa_day1": 0.2287598626275171,
+    "kappa_days12": 0.29821925497875984,
+    "day1_goal_not_a_problem": 0.19983468194246656,
+    "days12_goal_not_a_problem": 0.14954535631903002
+   },
+   "per_100_patients": {
+    "extra_right_priority_if_everyone_gets_day2": 6.6,
+    "fewer_working_on_a_non_problem_if_everyone_gets_day2": 4.1,
+    "test_years_extra_right_everyone": 5.4,
+    "test_years_extra_right_rule": 4.8,
+    "test_years_patients_asked_rule": 31.4,
+    "second_days_needed_per_extra_right_priority_everyone": 18.4,
+    "second_days_needed_per_extra_right_priority_rule": 6.6
+   }
+  },
+  "evidence_std_5": {
+   "all": {
+    "n": 7226,
+    "day1_vs_ref34": 0.4010235514667802,
+    "days12_vs_ref34": 0.47311058971759307,
+    "gain_points": 7.208703825081287,
+    "kappa_day1": 0.21445863252035258,
+    "kappa_days12": 0.28677673706451506,
+    "day1_goal_not_a_problem": 0.14539313729343784,
+    "days12_goal_not_a_problem": 0.10193088032808673,
+    "CI95_[kappa_day1,kappa_days12,kappa_gain,acc_gain]": [
+     [
+      0.1971,
+      0.2348
+     ],
+     [
+      0.2683,
+      0.304
+     ],
+     [
+      0.0559,
+      0.0878
+     ],
+     [
+      0.0586,
+      0.0845
+     ]
+    ]
+   },
+   "BMI >= 30 (obesity)": {
+    "n": 1989,
+    "day1_vs_ref34": 0.38488915003382645,
+    "days12_vs_ref34": 0.48439564507893373,
+    "gain_points": 9.950649504510729,
+    "kappa_day1": 0.18190719808434827,
+    "kappa_days12": 0.28683557870673004,
+    "day1_goal_not_a_problem": 0.14302985780106878,
+    "days12_goal_not_a_problem": 0.09812373231856178
+   },
+   "BMI 25-29.9": {
+    "n": 2673,
+    "day1_vs_ref34": 0.3854844983358509,
+    "days12_vs_ref34": 0.4515491061754962,
+    "gain_points": 6.606460783964529,
+    "kappa_day1": 0.20011848685747363,
+    "kappa_days12": 0.26297329953089416,
+    "day1_goal_not_a_problem": 0.1507569832519949,
+    "days12_goal_not_a_problem": 0.1048811389552248
+   },
+   "BMI < 25": {
+    "n": 2479,
+    "day1_vs_ref34": 0.4212975275037194,
+    "days12_vs_ref34": 0.480398748187939,
+    "gain_points": 5.910122068421958,
+    "kappa_day1": 0.24016772555454613,
+    "kappa_days12": 0.30062827047847623,
+    "day1_goal_not_a_problem": 0.1429415649131969,
+    "days12_goal_not_a_problem": 0.10398830210140571
+   },
+   "BMI missing": {
+    "n": 85,
+    "day1_vs_ref34": 0.62212605342414,
+    "days12_vs_ref34": 0.6840540252899856,
+    "gain_points": 6.192797186584564,
+    "kappa_day1": 0.4404563204138173,
+    "kappa_days12": 0.5025843565839428,
+    "day1_goal_not_a_problem": 0.10308243626090409,
+    "days12_goal_not_a_problem": 0.028993601257202684
+   },
+   "diabetes code 2": {
+    "n": 36,
+    "day1_vs_ref34": 0.5050657056860048,
+    "days12_vs_ref34": 0.4928336031387617,
+    "gain_points": -1.2232102547243162,
+    "kappa_day1": 0.30761043077284883,
+    "kappa_days12": 0.3441695503584388,
+    "day1_goal_not_a_problem": 0.0,
+    "days12_goal_not_a_problem": 0.07811389374436539
+   },
+   "diabetes medication code 1": {
+    "n": 111,
+    "day1_vs_ref34": 0.518197988144526,
+    "days12_vs_ref34": 0.5392125826547662,
+    "gain_points": 2.1014594510240237,
+    "kappa_day1": 0.348246109004204,
+    "kappa_days12": 0.35434470735689916,
+    "day1_goal_not_a_problem": 0.09463489702158019,
+    "days12_goal_not_a_problem": 0.051265177716166066
+   },
+   "BP medication code 1": {
+    "n": 472,
+    "day1_vs_ref34": 0.4453966804720659,
+    "days12_vs_ref34": 0.511387283186799,
+    "gain_points": 6.599060271473317,
+    "kappa_day1": 0.2685348564808704,
+    "kappa_days12": 0.3355217924792303,
+    "day1_goal_not_a_problem": 0.1376034147285069,
+    "days12_goal_not_a_problem": 0.09110030180497761
+   },
+   "lipid-lowering medication code 1": {
+    "n": 482,
+    "day1_vs_ref34": 0.43891836268219026,
+    "days12_vs_ref34": 0.4908398899502128,
+    "gain_points": 5.192152726802258,
+    "kappa_day1": 0.26189385710503144,
+    "kappa_days12": 0.30647582343375707,
+    "day1_goal_not_a_problem": 0.12455557963814368,
+    "days12_goal_not_a_problem": 0.07925080285965351
+   },
+   "any cardiometabolic flag (BMI>=30 or any code-1 condition/med)": {
+    "n": 2411,
+    "day1_vs_ref34": 0.4001856307415124,
+    "days12_vs_ref34": 0.49130921146074613,
+    "gain_points": 9.11235807192337,
+    "kappa_day1": 0.20194849385780925,
+    "kappa_days12": 0.29722426300639754,
+    "day1_goal_not_a_problem": 0.13969812461897135,
+    "days12_goal_not_a_problem": 0.09195212711218172
+   },
+   "per_100_patients": {
+    "extra_right_priority_if_everyone_gets_day2": 7.2,
+    "fewer_working_on_a_non_problem_if_everyone_gets_day2": 4.3,
+    "test_years_extra_right_everyone": 4.3,
+    "test_years_extra_right_rule": 3.4,
+    "test_years_patients_asked_rule": 29.1,
+    "second_days_needed_per_extra_right_priority_everyone": 23.0,
+    "second_days_needed_per_extra_right_priority_rule": 8.6
+   }
+  }
+ }
+}

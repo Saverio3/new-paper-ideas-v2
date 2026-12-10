@@ -1,0 +1,319 @@
+{
+ "recall24": {
+  "n": 1610,
+  "flow": {
+   "Y12-15_days_read": 14024,
+   "Y12-15_days_valid_energy": 13991,
+   "Y12-15_people_4days": 3081,
+   "Y12-15_adults19_4days": 1685,
+   "Y12-15_excluded_pregnant": 4,
+   "Y12-15_excluded_no_bodyweight": 71,
+   "Y12-15_analysed": 1610,
+   "analysed_total": 1610
+  },
+  "all3_goals_same_day1_vs_ref34": 0.1304930982767244,
+  "all3_goals_same_days12_vs_ref34": 0.17934112360633944,
+  "all3_goals_same_day1_vs_day2": 0.15257379753905276,
+  "avg_goals_same_(of3)_day1_vs_ref34": 1.5588396247728935,
+  "avg_goals_same_(of3)_days12_vs_ref34": 1.7045870633446671,
+  "G1_fats_same_day1_vs_ref34": 0.3715287810112073,
+  "G1_fats_same_days12_vs_ref34": 0.4334806697868355,
+  "G1_fats_ref34_goal_distribution": {
+   "SFA": 0.435,
+   "omega3": 0.0,
+   "total_fat": 0.105,
+   "MUFA": 0.3,
+   "PUFA": 0.156,
+   "none": 0.004
+  },
+  "G2_same_day1_vs_ref34": 0.6468874618707592,
+  "G2_same_days12_vs_ref34": 0.6889548721522255,
+  "G2_ref34_goal_distribution": {
+   "folate": 0.707,
+   "fibre": 0.147,
+   "salt": 0.097,
+   "B12": 0.011,
+   "riboflavin": 0.001,
+   "thiamin": 0.0,
+   "protein": 0.003,
+   "carbohydrate": 0.027,
+   "none": 0.005
+  },
+  "G3_minerals_vits_same_day1_vs_ref34": 0.540423381890927,
+  "G3_minerals_vits_same_days12_vs_ref34": 0.5821515214056058,
+  "G3_minerals_vits_ref34_goal_distribution": {
+   "calcium": 0.494,
+   "iron": 0.02,
+   "vitC": 0.293,
+   "vitA": 0.085,
+   "none": 0.108
+  },
+  "flag_red_or_amber_day1_vs_ref34": {
+   "SFA": [
+    0.648,
+    0.71
+   ],
+   "omega3": [
+    0.339,
+    0.212
+   ],
+   "total_fat": [
+    0.462,
+    0.428
+   ],
+   "MUFA": [
+    0.813,
+    0.822
+   ],
+   "PUFA": [
+    0.686,
+    0.654
+   ],
+   "folate": [
+    0.835,
+    0.849
+   ],
+   "fibre": [
+    0.865,
+    0.888
+   ],
+   "salt": [
+    0.583,
+    0.648
+   ],
+   "B12": [
+    0.278,
+    0.189
+   ],
+   "riboflavin": [
+    0.341,
+    0.261
+   ],
+   "thiamin": [
+    0.302,
+    0.242
+   ],
+   "protein": [
+    0.325,
+    0.25
+   ],
+   "carbohydrate": [
+    0.535,
+    0.55
+   ],
+   "calcium": [
+    0.622,
+    0.616
+   ],
+   "iron": [
+    0.256,
+    0.221
+   ],
+   "vitC": [
+    0.61,
+    0.6
+   ],
+   "vitA": [
+    0.622,
+    0.587
+   ]
+  },
+  "CI95_[all3_day1,all3_days12,gain,avg_day1,avg_days12,gain_avg]": [
+   [
+    0.1123,
+    0.1537
+   ],
+   [
+    0.1574,
+    0.2033
+   ],
+   [
+    0.0255,
+    0.0686
+   ],
+   [
+    1.5129,
+    1.6084
+   ],
+   [
+    1.6591,
+    1.7535
+   ],
+   [
+    0.1018,
+    0.1848
+   ]
+  ],
+  "allsplits_all3_1day": 0.15395413286750778,
+  "allsplits_all3_2days": 0.1810978709789746
+ },
+ "diary4d": {
+  "n": 7226,
+  "flow": {
+   "Y1-4_days_read": 27183,
+   "Y1-4_days_valid_energy": 27111,
+   "Y1-4_people_4days": 6640,
+   "Y1-4_adults19_4days": 3353,
+   "Y1-4_excluded_pregnant": 2,
+   "Y1-4_excluded_no_bodyweight": 223,
+   "Y1-4_analysed": 3128,
+   "Y5-6_days_read": 10138,
+   "Y5-6_days_valid_energy": 10111,
+   "Y5-6_people_4days": 2476,
+   "Y5-6_adults19_4days": 1250,
+   "Y5-6_excluded_pregnant": 0,
+   "Y5-6_excluded_no_bodyweight": 55,
+   "Y5-6_analysed": 1195,
+   "Y7-8_days_read": 10836,
+   "Y7-8_days_valid_energy": 10791,
+   "Y7-8_people_4days": 2632,
+   "Y7-8_adults19_4days": 1358,
+   "Y7-8_excluded_pregnant": 0,
+   "Y7-8_excluded_no_bodyweight": 111,
+   "Y7-8_analysed": 1247,
+   "Y9-11_days_read": 14139,
+   "Y9-11_days_valid_energy": 14116,
+   "Y9-11_people_4days": 3443,
+   "Y9-11_adults19_4days": 1785,
+   "Y9-11_excluded_pregnant": 0,
+   "Y9-11_excluded_no_bodyweight": 129,
+   "Y9-11_analysed": 1656,
+   "analysed_total": 7226
+  },
+  "all3_goals_same_day1_vs_ref34": 0.15080968879968334,
+  "all3_goals_same_days12_vs_ref34": 0.1843594046549529,
+  "all3_goals_same_day1_vs_day2": 0.14070110758236987,
+  "avg_goals_same_(of3)_day1_vs_ref34": 1.5424566141030176,
+  "avg_goals_same_(of3)_days12_vs_ref34": 1.6770309661656309,
+  "G1_fats_same_day1_vs_ref34": 0.42373722640955824,
+  "G1_fats_same_days12_vs_ref34": 0.47375019196437845,
+  "G1_fats_ref34_goal_distribution": {
+   "SFA": 0.47,
+   "omega3": 0.005,
+   "total_fat": 0.086,
+   "MUFA": 0.299,
+   "PUFA": 0.134,
+   "none": 0.006
+  },
+  "G2_same_day1_vs_ref34": 0.5973076129249717,
+  "G2_same_days12_vs_ref34": 0.640283235519092,
+  "G2_ref34_goal_distribution": {
+   "folate": 0.608,
+   "fibre": 0.201,
+   "salt": 0.155,
+   "B12": 0.005,
+   "riboflavin": 0.002,
+   "thiamin": 0.0,
+   "protein": 0.003,
+   "carbohydrate": 0.024,
+   "none": 0.001
+  },
+  "G3_minerals_vits_same_day1_vs_ref34": 0.5214117747684877,
+  "G3_minerals_vits_same_days12_vs_ref34": 0.5629975386821604,
+  "G3_minerals_vits_ref34_goal_distribution": {
+   "calcium": 0.502,
+   "iron": 0.011,
+   "vitC": 0.246,
+   "vitA": 0.077,
+   "none": 0.164
+  },
+  "flag_red_or_amber_day1_vs_ref34": {
+   "SFA": [
+    0.656,
+    0.72
+   ],
+   "omega3": [
+    0.305,
+    0.21
+   ],
+   "total_fat": [
+    0.488,
+    0.451
+   ],
+   "MUFA": [
+    0.835,
+    0.843
+   ],
+   "PUFA": [
+    0.648,
+    0.625
+   ],
+   "folate": [
+    0.758,
+    0.791
+   ],
+   "fibre": [
+    0.843,
+    0.872
+   ],
+   "salt": [
+    0.748,
+    0.791
+   ],
+   "B12": [
+    0.158,
+    0.114
+   ],
+   "riboflavin": [
+    0.209,
+    0.198
+   ],
+   "thiamin": [
+    0.213,
+    0.177
+   ],
+   "protein": [
+    0.221,
+    0.189
+   ],
+   "carbohydrate": [
+    0.476,
+    0.478
+   ],
+   "calcium": [
+    0.595,
+    0.603
+   ],
+   "iron": [
+    0.185,
+    0.155
+   ],
+   "vitC": [
+    0.498,
+    0.497
+   ],
+   "vitA": [
+    0.531,
+    0.46
+   ]
+  },
+  "CI95_[all3_day1,all3_days12,gain,avg_day1,avg_days12,gain_avg]": [
+   [
+    0.1404,
+    0.1614
+   ],
+   [
+    0.1739,
+    0.1962
+   ],
+   [
+    0.0228,
+    0.0446
+   ],
+   [
+    1.5167,
+    1.5699
+   ],
+   [
+    1.6494,
+    1.704
+   ],
+   [
+    0.1109,
+    0.156
+   ]
+  ],
+  "allsplits_all3_1day": 0.15394013159255102,
+  "allsplits_all3_2days": 0.1877718136677582
+ }
+}
