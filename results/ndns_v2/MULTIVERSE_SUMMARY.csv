@@ -1,0 +1,3 @@
+data,n_rules,gain>0 in,"gain_median[min,max]","day1_median[min,max]",sim_gain_median,rule>=50%_of_gain in,rule_beats_random in,max_dominance_share_median,day1_goal_not_a_problem_median,day1_goal_in_ref_top3_median
+diary4d,24,24/24,"0.053 [0.037, 0.075]","0.408 [0.268, 0.637]",0.106,21/24,24/24,0.36,0.209,0.694
+recall24,24,24/24,"0.041 [0.014, 0.085]","0.405 [0.244, 0.680]",0.104,20/24,22/24,0.41,0.173,0.723
