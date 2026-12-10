@@ -52,17 +52,17 @@ ax.text(cx(3) + cw + 1, 3.5, "Top priority from days 3 and 4", ha="center", va="
 save(fig, "Figure1_design")
 
 # ---------------- Figure 2: agreement by number of days
-sim = {"Online recalls": [45.6, 56.6, 62.8, 66.8], "Paper diaries": [52.5, 63.4, 69.3, 73.1]}
-obs = {"Online recalls": [41.4, 45.5], "Paper diaries": [47.8, 54.4]}
-col = {"Online recalls": GREY, "Paper diaries": BLUE}
+sim = {"Online recalls": [45.6, 56.6, 62.8, 66.8], "Food diaries": [52.5, 63.4, 69.3, 73.1]}
+obs = {"Online recalls": [41.4, 45.5], "Food diaries": [47.8, 54.4]}
+col = {"Online recalls": GREY, "Food diaries": BLUE}
 fig, ax = plt.subplots(figsize=(W * 0.75, 3.4))
 days = [1, 2, 3, 4]
 for k in sim:
     ax.plot(days, sim[k], "-o", color=col[k], lw=2, ms=5, zorder=3)
     ax.plot([1, 2], obs[k], "--o", color=col[k], lw=1.2, ms=5, mfc="white", mew=1.6, zorder=3)
-    ax.text(4.08, sim[k][-1], k, va="center", color=BLUE if k == "Paper diaries" else INK2)
-g_d, g_r = sim["Paper diaries"][1] - sim["Paper diaries"][0], sim["Online recalls"][1] - sim["Online recalls"][0]
-ax.text(1.95, sim["Paper diaries"][1] + 1.6, f"+{g_d:.1f}", ha="right", color=BLUE, fontweight="bold")
+    ax.text(4.08, sim[k][-1], k, va="center", color=BLUE if k == "Food diaries" else INK2)
+g_d, g_r = sim["Food diaries"][1] - sim["Food diaries"][0], sim["Online recalls"][1] - sim["Online recalls"][0]
+ax.text(1.95, sim["Food diaries"][1] + 1.6, f"+{g_d:.1f}", ha="right", color=BLUE, fontweight="bold")
 ax.text(2.12, 59.6, f"+{g_r:.1f}", ha="left", color=INK2, fontweight="bold")
 ax.set_xticks(days, ["1 day", "2 days", "3 days", "4 days"])
 ax.set_ylim(30, 80); ax.set_xlim(0.8, 4.9)
@@ -95,13 +95,13 @@ ax.set_xlim(-0.3, 10.5); ax.set_xticks(range(0, 11, 2))
 ax.xaxis.grid(True, color=GRID, lw=0.8); ax.set_axisbelow(True)
 ax.set_xlabel("Gain from adding day 2 (percentage points)")
 ax.tick_params(axis="y", length=0)
-ax.plot([], [], "o", color=GREY, label="Online recalls"); ax.plot([], [], "o", color=BLUE, label="Paper diaries")
+ax.plot([], [], "o", color=GREY, label="Online recalls"); ax.plot([], [], "o", color=BLUE, label="Food diaries")
 ax.legend(frameon=False, loc="upper right", fontsize=7.5)
-save(fig, "Figure3_forest")
+save(fig, "FigureS1_forest")
 
 # ---------------- Figure 4: confidence rule
 data = {"Online recalls": dict(share=[0, .186, .294, .443, .556, 1], acc=[39.0, 41.48, 43.3, 43.89, 43.49, 43.0], d=2),
-        "Paper diaries": dict(share=[0, .194, .308, .449, .556, 1], acc=[42.62, 45.91, 47.3, 48.82, 49.26, 48.06], d=2)}
+        "Food diaries": dict(share=[0, .194, .308, .449, .556, 1], acc=[42.62, 45.91, 47.3, 48.82, 49.26, 48.06], d=2)}
 fig, axes = plt.subplots(1, 2, figsize=(W, 3.0), sharey=True)
 for ax, (k, v) in zip(axes, data.items()):
     s, a = [x * 100 for x in v["share"]], v["acc"]
@@ -110,8 +110,8 @@ for ax, (k, v) in zip(axes, data.items()):
     ax.plot(s[1:-1], a[1:-1], "o", color=BLUE, ms=4)
     ax.plot(s[2], a[2], "o", color=BLUE, ms=8)
     ax.plot([0, 100], [a[0], a[-1]], "o", color=GREY, ms=5)
-    ax.annotate(f"{s[2]:.0f}% asked: {a[2]:.1f}", (s[2], a[2]), xytext=(8, -16) if k == "Online recalls" else (-8, 6), textcoords="offset points",
-                color=BLUE, fontweight="bold", fontsize=7.5, ha="left" if k == "Online recalls" else "right")
+    ax.annotate(f"{s[2]:.0f}% asked: {a[2]:.1f}", (s[2], a[2]), xytext=(-8, 6) if k == "Food diaries" else (0, 16), textcoords="offset points",
+                color=BLUE, fontweight="bold", fontsize=7.5, ha="right" if k == "Food diaries" else "center")
     ax.text(0.98, 0.05, f"Asking nobody: {a[0]:.1f}   Asking everyone: {a[-1]:.1f}", transform=ax.transAxes,
             ha="right", color=INK2, fontsize=7.5)
     ax.set_title(k, loc="left", fontweight="bold", fontsize=9, color=INK)
@@ -122,6 +122,33 @@ axes[0].set_ylabel("Agreement with reference (%)")
 axes[0].set_ylim(38, 50.5)
 axes[1].plot([], [], "-", color=BLUE, lw=2, label="Confidence rule")
 axes[1].plot([], [], "--", color=GREY, lw=1.4, label="Random asking")
-fig.legend(frameon=False, loc="lower center", ncol=2, fontsize=7.5, bbox_to_anchor=(0.5, -0.13))
+for ax, pv in zip(axes, [42.2, 47.2]):
+    ax.axhline(pv, color="#7A7A74", lw=1.1, ls=(0, (1, 2.5)))
+axes[1].plot([], [], color="#7A7A74", lw=1.1, ls=(0, (1, 2.5)), label="Population default")
+fig.legend(frameon=False, loc="lower center", ncol=3, fontsize=7.5, bbox_to_anchor=(0.5, -0.13))
 save(fig, "Figure4_rule")
+
+# ---------------- Figure 3: trade-off
+T = {"Online recalls": [("Default", "pop", 16.7, 72.6), ("Day 1", "raw", 32.0, 81.2), ("Days 1 and 2", "raw", 34.2, 84.2),
+                        ("Shrinkage, 1 day", "shr", 26.6, 87.7), ("Shrinkage, 2 days", "shr", 29.2, 91.1)],
+     "Food diaries": [("Default", "pop", 14.3, 79.7), ("Day 1", "raw", 28.1, 79.2), ("Days 1 and 2", "raw", 31.8, 83.5),
+                      ("Shrinkage, 1 day", "shr", 21.7, 86.9), ("Shrinkage, 2 days", "shr", 26.8, 90.1)]}
+fig, axes = plt.subplots(1, 2, figsize=(W, 3.2), sharey=True)
+DARK = "#4A4A46"
+for ax, (k, pts) in zip(axes, T.items()):
+    d = {p[0]: p for p in pts}
+    for a, b, c in [("Day 1", "Days 1 and 2", DARK), ("Shrinkage, 1 day", "Shrinkage, 2 days", BLUE)]:
+        ax.plot([d[a][2], d[b][2]], [d[a][3], d[b][3]], color=c, lw=1.2, alpha=0.6)
+    for name, fam, x, y in pts:
+        c = BLUE if fam == "shr" else DARK
+        ax.plot(x, y, "o", ms=6, color=c, mfc="white" if fam == "pop" else c, mew=1.6)
+        ha, dx = ("right", -6) if fam == "shr" else ("left", 6)
+        dy = -11 if name == "Day 1" else -3
+        ax.annotate(name, (x, y), xytext=(dx, dy), textcoords="offset points", ha=ha, color=c, fontsize=7.5)
+    ax.set_title(k, loc="left", fontweight="bold", fontsize=9, color=INK)
+    ax.set_xlim(10, 40); ax.set_ylim(70, 95)
+    ax.yaxis.grid(True, color=GRID, lw=0.8); ax.set_axisbelow(True)
+    ax.set_xlabel("Balanced agreement (%)")
+axes[0].set_ylabel("Goal is a problem on reference days (%)")
+save(fig, "Figure3_tradeoff")
 print(sorted(os.listdir(OUT)))
