@@ -1,0 +1,209 @@
+NDNS v5 benchmarks | TAB: .\tab | quick=False | boot=500 draws=200
+
+=== Intake24 24-h recalls, Years 12-15 (2019-2023)
+  n = 1610 (train 570, test 1040)
+
+  --- ('equal', 'rel', 5)  (8s)  dominant = freesug_high, tau = 0.74
+method    n  accuracy  kappa  balanced_accuracy  accuracy_if_priority_not_common  acceptable_goal  severity_captured
+   POP 1040     0.422  0.000              0.167                            0.000            0.726              0.561
+  DEMO 1040     0.422  0.000              0.167                            0.000            0.726              0.561
+    D1 1040     0.390  0.218              0.320                            0.273            0.812              0.585
+   D12 1040     0.430  0.254              0.342                            0.282            0.842              0.634
+    S1 1040     0.406  0.173              0.266                            0.182            0.877              0.633
+   S12 1040     0.426  0.218              0.292                            0.222            0.911              0.668
+    H1 1040     0.425  0.014              0.176                            0.014            0.735              0.569
+  RULE 1040     0.433  0.249              0.339                            0.282            0.854              0.639
+ SRULE 1040     0.431  0.216              0.286                            0.209            0.894              0.661
+  paired differences (test years):
+ set               comparison            metric  estimate  ci_low  ci_high
+test                   D1-POP          accuracy    -0.032  -0.072    0.007
+test                   D1-POP balanced_accuracy     0.154   0.119    0.194
+test                  D12-POP          accuracy     0.008  -0.034    0.047
+test                  D12-POP balanced_accuracy     0.175   0.139    0.218
+test                   S1-POP          accuracy    -0.016  -0.050    0.019
+test                   S1-POP balanced_accuracy     0.099   0.072    0.128
+test                  S12-POP          accuracy     0.003  -0.033    0.039
+test                  S12-POP balanced_accuracy     0.126   0.099    0.151
+test                   H1-POP          accuracy     0.003  -0.005    0.011
+test                   H1-POP balanced_accuracy     0.009   0.001    0.019
+test                 DEMO-POP          accuracy     0.000   0.000    0.000
+test                 DEMO-POP balanced_accuracy     0.000   0.000    0.000
+test                   D12-D1          accuracy     0.040   0.005    0.074
+test                   D12-D1 balanced_accuracy     0.021  -0.017    0.058
+test                   S12-S1          accuracy     0.019  -0.006    0.046
+test                   S12-S1 balanced_accuracy     0.026   0.002    0.051
+test                    S1-D1          accuracy     0.016  -0.016    0.043
+test                    S1-D1 balanced_accuracy    -0.054  -0.094   -0.022
+test                  S12-D12          accuracy    -0.005  -0.044    0.031
+test                  S12-D12 balanced_accuracy    -0.050  -0.090   -0.017
+test                 RULE-D12          accuracy     0.003  -0.025    0.033
+test                 RULE-D12 balanced_accuracy    -0.003  -0.028    0.026
+test                  RULE-D1          accuracy     0.043   0.024    0.061
+test                  RULE-D1 balanced_accuracy     0.019  -0.003    0.042
+test                SRULE-S12          accuracy     0.005  -0.009    0.021
+test                SRULE-S12 balanced_accuracy    -0.006  -0.023    0.010
+test                SRULE-POP          accuracy     0.009  -0.027    0.045
+test                SRULE-POP balanced_accuracy     0.119   0.092    0.146
+test  RULE-random(same share)          accuracy     0.031   0.015    0.047
+test SRULE-random(same share)          accuracy     0.018   0.006    0.031
+
+  --- ('evidence', 'std', 5)  (7s)  dominant = fibre_low, tau = 0.84
+method    n  accuracy  kappa  balanced_accuracy  accuracy_if_priority_not_common  acceptable_goal  severity_captured
+   POP 1040     0.503  0.000              0.143                            0.000            0.940              0.792
+  DEMO 1040     0.503  0.000              0.143                            0.000            0.940              0.792
+    D1 1040     0.399  0.172              0.284                            0.257            0.859              0.677
+   D12 1040     0.453  0.215              0.316                            0.273            0.907              0.727
+    S1 1040     0.502  0.094              0.178                            0.096            0.937              0.788
+   S12 1040     0.503  0.132              0.195                            0.125            0.940              0.789
+    H1 1040     0.503  0.003              0.143                            0.000            0.941              0.792
+  RULE 1040     0.443  0.194              0.291                            0.255            0.907              0.726
+ SRULE 1040     0.500  0.123              0.192                            0.121            0.938              0.787
+  paired differences (test years):
+ set               comparison            metric  estimate  ci_low  ci_high
+test                   D1-POP          accuracy    -0.104  -0.144   -0.064
+test                   D1-POP balanced_accuracy     0.141   0.096    0.180
+test                  D12-POP          accuracy    -0.050  -0.086   -0.012
+test                  D12-POP balanced_accuracy     0.173   0.124    0.216
+test                   S1-POP          accuracy    -0.001  -0.020    0.019
+test                   S1-POP balanced_accuracy     0.035   0.021    0.050
+test                  S12-POP          accuracy     0.001  -0.021    0.025
+test                  S12-POP balanced_accuracy     0.052   0.033    0.075
+test                   H1-POP          accuracy     0.000   0.000    0.000
+test                   H1-POP balanced_accuracy     0.000   0.000    0.000
+test                 DEMO-POP          accuracy     0.000   0.000    0.000
+test                 DEMO-POP balanced_accuracy     0.000   0.000    0.000
+test                   D12-D1          accuracy     0.054   0.024    0.084
+test                   D12-D1 balanced_accuracy     0.032   0.004    0.061
+test                   S12-S1          accuracy     0.001  -0.021    0.026
+test                   S12-S1 balanced_accuracy     0.017  -0.000    0.036
+test                    S1-D1          accuracy     0.103   0.066    0.139
+test                    S1-D1 balanced_accuracy    -0.107  -0.143   -0.059
+test                  S12-D12          accuracy     0.050   0.020    0.083
+test                  S12-D12 balanced_accuracy    -0.121  -0.161   -0.067
+test                 RULE-D12          accuracy    -0.010  -0.033    0.013
+test                 RULE-D12 balanced_accuracy    -0.025  -0.046   -0.002
+test                  RULE-D1          accuracy     0.044   0.023    0.064
+test                  RULE-D1 balanced_accuracy     0.007  -0.021    0.034
+test                SRULE-S12          accuracy    -0.003  -0.017    0.008
+test                SRULE-S12 balanced_accuracy    -0.003  -0.014    0.005
+test                SRULE-POP          accuracy    -0.002  -0.024    0.019
+test                SRULE-POP balanced_accuracy     0.049   0.032    0.071
+test  RULE-random(same share)          accuracy     0.030   0.014    0.047
+test SRULE-random(same share)          accuracy    -0.002  -0.016    0.011
+  multiverse 6/24
+  multiverse 12/24
+  multiverse 18/24
+  multiverse 24/24
+
+=== 4-day food diaries, Years 1-11 (2008-2019)
+  n = 7226 (train 5570, test 1656)
+
+  --- ('equal', 'rel', 5)  (14s)  dominant = freesug_high, tau = 0.54
+method    n  accuracy  kappa  balanced_accuracy  accuracy_if_priority_not_common  acceptable_goal  severity_captured
+   POP 1656     0.471  0.000              0.143                            0.000            0.797              0.625
+  DEMO 1656     0.471  0.000              0.143                            0.000            0.797              0.625
+    D1 1656     0.426  0.221              0.281                            0.244            0.792              0.598
+   D12 1656     0.481  0.269              0.318                            0.278            0.835              0.661
+    S1 1656     0.476  0.142              0.217                            0.089            0.869              0.665
+   S12 1656     0.497  0.213              0.268                            0.159            0.901              0.694
+    H1 1656     0.469  0.023              0.155                            0.017            0.806              0.629
+  RULE 1656     0.473  0.257              0.308                            0.257            0.841              0.653
+ SRULE 1656     0.493  0.192              0.252                            0.137            0.888              0.685
+  paired differences (test years):
+ set               comparison            metric  estimate  ci_low  ci_high
+test                   D1-POP          accuracy    -0.045  -0.076   -0.015
+test                   D1-POP balanced_accuracy     0.139   0.111    0.171
+test                  D12-POP          accuracy     0.009  -0.021    0.039
+test                  D12-POP balanced_accuracy     0.175   0.149    0.212
+test                   S1-POP          accuracy     0.005  -0.011    0.022
+test                   S1-POP balanced_accuracy     0.074   0.055    0.097
+test                  S12-POP          accuracy     0.025   0.004    0.048
+test                  S12-POP balanced_accuracy     0.126   0.102    0.159
+test                   H1-POP          accuracy    -0.002  -0.010    0.006
+test                   H1-POP balanced_accuracy     0.012   0.004    0.025
+test                 DEMO-POP          accuracy     0.000   0.000    0.000
+test                 DEMO-POP balanced_accuracy     0.000   0.000    0.000
+test                   D12-D1          accuracy     0.054   0.027    0.078
+test                   D12-D1 balanced_accuracy     0.036   0.010    0.069
+test                   S12-S1          accuracy     0.021   0.005    0.037
+test                   S12-S1 balanced_accuracy     0.052   0.033    0.081
+test                    S1-D1          accuracy     0.050   0.022    0.078
+test                    S1-D1 balanced_accuracy    -0.065  -0.096   -0.035
+test                  S12-D12          accuracy     0.016  -0.009    0.044
+test                  S12-D12 balanced_accuracy    -0.049  -0.075   -0.022
+test                 RULE-D12          accuracy    -0.007  -0.024    0.013
+test                 RULE-D12 balanced_accuracy    -0.009  -0.030    0.013
+test                  RULE-D1          accuracy     0.047   0.032    0.063
+test                  RULE-D1 balanced_accuracy     0.027   0.010    0.048
+test                SRULE-S12          accuracy    -0.004  -0.011    0.003
+test                SRULE-S12 balanced_accuracy    -0.017  -0.028   -0.009
+test                SRULE-POP          accuracy     0.022   0.002    0.041
+test                SRULE-POP balanced_accuracy     0.109   0.087    0.139
+test  RULE-random(same share)          accuracy     0.030   0.019    0.043
+test SRULE-random(same share)          accuracy     0.009  -0.000    0.019
+
+  --- ('evidence', 'std', 5)  (14s)  dominant = fibre_low, tau = 0.34
+method    n  accuracy  kappa  balanced_accuracy  accuracy_if_priority_not_common  acceptable_goal  severity_captured
+   POP 1656     0.459  0.000              0.143                            0.000            0.909              0.729
+  DEMO 1656     0.459  0.000              0.143                            0.000            0.909              0.729
+    D1 1656     0.427  0.237              0.319                            0.307            0.847              0.657
+   D12 1656     0.470  0.275              0.330                            0.320            0.884              0.711
+    S1 1656     0.481  0.122              0.200                            0.093            0.922              0.747
+   S12 1656     0.505  0.197              0.243                            0.157            0.931              0.770
+    H1 1656     0.472  0.112              0.201                            0.103            0.914              0.738
+  RULE 1656     0.459  0.250              0.313                            0.290            0.891              0.710
+ SRULE 1656     0.504  0.182              0.232                            0.139            0.929              0.767
+  paired differences (test years):
+ set               comparison            metric  estimate  ci_low  ci_high
+test                   D1-POP          accuracy    -0.032  -0.065    0.007
+test                   D1-POP balanced_accuracy     0.176   0.144    0.210
+test                  D12-POP          accuracy     0.011  -0.021    0.044
+test                  D12-POP balanced_accuracy     0.187   0.161    0.217
+test                   S1-POP          accuracy     0.022   0.005    0.041
+test                   S1-POP balanced_accuracy     0.058   0.040    0.075
+test                  S12-POP          accuracy     0.046   0.028    0.066
+test                  S12-POP balanced_accuracy     0.100   0.079    0.120
+test                   H1-POP          accuracy     0.014  -0.003    0.031
+test                   H1-POP balanced_accuracy     0.058   0.043    0.075
+test                 DEMO-POP          accuracy     0.000   0.000    0.000
+test                 DEMO-POP balanced_accuracy     0.000   0.000    0.000
+test                   D12-D1          accuracy     0.043   0.019    0.070
+test                   D12-D1 balanced_accuracy     0.012  -0.018    0.041
+test                   S12-S1          accuracy     0.024   0.005    0.043
+test                   S12-S1 balanced_accuracy     0.042   0.023    0.062
+test                    S1-D1          accuracy     0.054   0.021    0.083
+test                    S1-D1 balanced_accuracy    -0.118  -0.153   -0.089
+test                  S12-D12          accuracy     0.035   0.006    0.062
+test                  S12-D12 balanced_accuracy    -0.088  -0.115   -0.062
+test                 RULE-D12          accuracy    -0.011  -0.029    0.006
+test                 RULE-D12 balanced_accuracy    -0.017  -0.033   -0.001
+test                  RULE-D1          accuracy     0.032   0.016    0.049
+test                  RULE-D1 balanced_accuracy    -0.005  -0.029    0.018
+test                SRULE-S12          accuracy    -0.001  -0.010    0.008
+test                SRULE-S12 balanced_accuracy    -0.011  -0.021   -0.002
+test                SRULE-POP          accuracy     0.045   0.027    0.063
+test                SRULE-POP balanced_accuracy     0.089   0.070    0.107
+test  RULE-random(same share)          accuracy     0.020   0.007    0.031
+test SRULE-random(same share)          accuracy     0.016   0.004    0.027
+  multiverse 6/24
+  multiverse 12/24
+  multiverse 18/24
+  multiverse 24/24
+
+================ MULTIVERSE SUMMARY ================
+                          0        1         2         3
+data                diary4d  diary4d  recall24  recall24
+set                    test      all      test       all
+D1_acc>=POP           13/24    13/24     14/24     15/24
+D1_acc-POP_median      0.01    0.014     0.015     0.015
+D12_acc>=POP          19/24    18/24     17/24     16/24
+D12_acc-POP_median    0.052    0.069     0.049     0.049
+S1_acc>=POP           22/24    20/24     18/24     19/24
+S1_acc-POP_median     0.046    0.038     0.019     0.028
+S12_acc>=POP          23/24    23/24     23/24     22/24
+S12_acc-POP_median    0.078    0.072     0.055     0.054
+D12>D1_bacc           23/24    24/24     23/24     24/24
+S1>D1_bacc             0/24     0/24      0/24      0/24
+S12>D12_acc           15/24    14/24     18/24     17/24
+
+Done in 1.3 min. Results: C:\Users\chris\Downloads\6533tab_B4A0A15C2ECDECE16B1B2EB43C6A7A5C9E022C41B1525B4896530BA3FCBB024B_V1\UKDA-6533-tab\ndns_results_v5 (aggregate only, safe to share)
