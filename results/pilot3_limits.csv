@@ -1,0 +1,346 @@
+nutrient,limit,value,applies_to,group,method,pct,se,n
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),all,M1_day1,3.78,0.53,3042
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),all,M2_two_day_mean,3.32,0.68,2610
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),all,M3_shrink_then_add,1.63,0.3,3042
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),infertility_history,M1_day1,6.21,1.8,314
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),infertility_history,M2_two_day_mean,6.16,2.42,282
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),infertility_history,M3_shrink_then_add,2.19,0.86,314
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),no_infertility_history,M1_day1,3.38,0.5,2507
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),no_infertility_history,M2_two_day_mean,2.89,0.6,2170
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),no_infertility_history,M3_shrink_then_add,1.58,0.31,2507
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),supplement_users,M1_day1,8.38,1.21,1110
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),supplement_users,M2_two_day_mean,7.72,1.59,994
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),supplement_users,M3_shrink_then_add,4.15,0.74,1110
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),infertility_and_supp_user,M1_day1,16.07,4.24,114
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),infertility_and_supp_user,M2_two_day_mean,14.51,4.33,109
+folic_acid_ug,UL,1000.0,food+supp (synthetic folic acid only),infertility_and_supp_user,M3_shrink_then_add,5.65,1.53,114
+folate_dfe_ug,EAR,320.0,,all,M1_day1,31.73,1.24,3042
+folate_dfe_ug,EAR,320.0,,all,M2_two_day_mean,23.73,1.18,2610
+folate_dfe_ug,EAR,320.0,,all,M3_shrink_then_add,25.64,0.69,3042
+folate_dfe_ug,EAR,320.0,,infertility_history,M1_day1,38.6,3.88,314
+folate_dfe_ug,EAR,320.0,,infertility_history,M2_two_day_mean,28.43,3.29,282
+folate_dfe_ug,EAR,320.0,,infertility_history,M3_shrink_then_add,28.76,1.97,314
+folate_dfe_ug,EAR,320.0,,no_infertility_history,M1_day1,31.17,1.3,2507
+folate_dfe_ug,EAR,320.0,,no_infertility_history,M2_two_day_mean,23.08,1.24,2170
+folate_dfe_ug,EAR,320.0,,no_infertility_history,M3_shrink_then_add,25.29,0.7,2507
+folate_dfe_ug,EAR,320.0,,supplement_users,M1_day1,17.98,1.55,1110
+folate_dfe_ug,EAR,320.0,,supplement_users,M2_two_day_mean,10.88,1.53,994
+folate_dfe_ug,EAR,320.0,,supplement_users,M3_shrink_then_add,12.03,0.8,1110
+folate_dfe_ug,EAR,320.0,,infertility_and_supp_user,M1_day1,18.24,3.66,114
+folate_dfe_ug,EAR,320.0,,infertility_and_supp_user,M2_two_day_mean,13.77,3.88,109
+folate_dfe_ug,EAR,320.0,,infertility_and_supp_user,M3_shrink_then_add,11.52,1.67,114
+vitamin_d_ug,UL,100.0,total,all,M1_day1,1.9,0.42,3042
+vitamin_d_ug,UL,100.0,total,all,M2_two_day_mean,1.89,0.43,2610
+vitamin_d_ug,UL,100.0,total,all,M3_shrink_then_add,1.91,0.41,3042
+vitamin_d_ug,UL,100.0,total,infertility_history,M1_day1,2.05,0.97,314
+vitamin_d_ug,UL,100.0,total,infertility_history,M2_two_day_mean,1.6,0.9,282
+vitamin_d_ug,UL,100.0,total,infertility_history,M3_shrink_then_add,1.98,0.97,314
+vitamin_d_ug,UL,100.0,total,no_infertility_history,M1_day1,1.85,0.45,2507
+vitamin_d_ug,UL,100.0,total,no_infertility_history,M2_two_day_mean,1.86,0.48,2170
+vitamin_d_ug,UL,100.0,total,no_infertility_history,M3_shrink_then_add,1.89,0.44,2507
+vitamin_d_ug,UL,100.0,total,supplement_users,M1_day1,4.85,1.09,1110
+vitamin_d_ug,UL,100.0,total,supplement_users,M2_two_day_mean,4.71,1.06,994
+vitamin_d_ug,UL,100.0,total,supplement_users,M3_shrink_then_add,4.88,1.07,1110
+vitamin_d_ug,UL,100.0,total,infertility_and_supp_user,M1_day1,5.29,2.44,114
+vitamin_d_ug,UL,100.0,total,infertility_and_supp_user,M2_two_day_mean,3.77,2.12,109
+vitamin_d_ug,UL,100.0,total,infertility_and_supp_user,M3_shrink_then_add,5.13,2.43,114
+vitamin_d_ug,EAR,10.0,total,all,M1_day1,73.97,1.28,3042
+vitamin_d_ug,EAR,10.0,total,all,M2_two_day_mean,71.21,1.52,2610
+vitamin_d_ug,EAR,10.0,total,all,M3_shrink_then_add,76.37,1.13,3042
+vitamin_d_ug,EAR,10.0,total,infertility_history,M1_day1,74.75,3.08,314
+vitamin_d_ug,EAR,10.0,total,infertility_history,M2_two_day_mean,71.53,3.38,282
+vitamin_d_ug,EAR,10.0,total,infertility_history,M3_shrink_then_add,76.06,3.0,314
+vitamin_d_ug,EAR,10.0,total,no_infertility_history,M1_day1,74.13,1.28,2507
+vitamin_d_ug,EAR,10.0,total,no_infertility_history,M2_two_day_mean,71.56,1.63,2170
+vitamin_d_ug,EAR,10.0,total,no_infertility_history,M3_shrink_then_add,76.61,1.15,2507
+vitamin_d_ug,EAR,10.0,total,supplement_users,M1_day1,44.12,1.97,1110
+vitamin_d_ug,EAR,10.0,total,supplement_users,M2_two_day_mean,36.94,2.75,994
+vitamin_d_ug,EAR,10.0,total,supplement_users,M3_shrink_then_add,41.1,2.2,1110
+vitamin_d_ug,EAR,10.0,total,infertility_and_supp_user,M1_day1,42.27,4.91,114
+vitamin_d_ug,EAR,10.0,total,infertility_and_supp_user,M2_two_day_mean,37.6,5.89,109
+vitamin_d_ug,EAR,10.0,total,infertility_and_supp_user,M3_shrink_then_add,39.3,4.05,114
+vitamin_c_mg,UL,2000.0,total,all,M1_day1,0.2,0.1,3042
+vitamin_c_mg,UL,2000.0,total,all,M2_two_day_mean,0.08,0.05,2610
+vitamin_c_mg,UL,2000.0,total,all,M3_shrink_then_add,0.07,0.04,3042
+vitamin_c_mg,UL,2000.0,total,infertility_history,M1_day1,0.11,0.11,314
+vitamin_c_mg,UL,2000.0,total,infertility_history,M2_two_day_mean,0.23,0.23,282
+vitamin_c_mg,UL,2000.0,total,infertility_history,M3_shrink_then_add,0.11,0.11,314
+vitamin_c_mg,UL,2000.0,total,no_infertility_history,M1_day1,0.23,0.11,2507
+vitamin_c_mg,UL,2000.0,total,no_infertility_history,M2_two_day_mean,0.06,0.05,2170
+vitamin_c_mg,UL,2000.0,total,no_infertility_history,M3_shrink_then_add,0.06,0.05,2507
+vitamin_c_mg,UL,2000.0,total,supplement_users,M1_day1,0.52,0.25,1110
+vitamin_c_mg,UL,2000.0,total,supplement_users,M2_two_day_mean,0.2,0.13,994
+vitamin_c_mg,UL,2000.0,total,supplement_users,M3_shrink_then_add,0.17,0.11,1110
+vitamin_c_mg,UL,2000.0,total,infertility_and_supp_user,M1_day1,0.29,0.03,114
+vitamin_c_mg,UL,2000.0,total,infertility_and_supp_user,M2_two_day_mean,0.54,0.07,109
+vitamin_c_mg,UL,2000.0,total,infertility_and_supp_user,M3_shrink_then_add,0.29,0.03,114
+vitamin_c_mg,EAR,60.0,total,all,M1_day1,48.63,1.4,3042
+vitamin_c_mg,EAR,60.0,total,all,M2_two_day_mean,44.55,1.46,2610
+vitamin_c_mg,EAR,60.0,total,all,M3_shrink_then_add,55.86,1.04,3042
+vitamin_c_mg,EAR,60.0,total,infertility_history,M1_day1,59.16,3.88,314
+vitamin_c_mg,EAR,60.0,total,infertility_history,M2_two_day_mean,55.45,4.26,282
+vitamin_c_mg,EAR,60.0,total,infertility_history,M3_shrink_then_add,61.27,2.93,314
+vitamin_c_mg,EAR,60.0,total,no_infertility_history,M1_day1,47.61,1.61,2507
+vitamin_c_mg,EAR,60.0,total,no_infertility_history,M2_two_day_mean,42.8,1.81,2170
+vitamin_c_mg,EAR,60.0,total,no_infertility_history,M3_shrink_then_add,55.29,1.08,2507
+vitamin_c_mg,EAR,60.0,total,supplement_users,M1_day1,27.39,1.87,1110
+vitamin_c_mg,EAR,60.0,total,supplement_users,M2_two_day_mean,22.73,2.19,994
+vitamin_c_mg,EAR,60.0,total,supplement_users,M3_shrink_then_add,29.59,1.72,1110
+vitamin_c_mg,EAR,60.0,total,infertility_and_supp_user,M1_day1,34.78,5.01,114
+vitamin_c_mg,EAR,60.0,total,infertility_and_supp_user,M2_two_day_mean,34.51,6.51,109
+vitamin_c_mg,EAR,60.0,total,infertility_and_supp_user,M3_shrink_then_add,33.11,3.97,114
+vitamin_b6_mg,UL,100.0,total,all,M1_day1,0.42,0.16,3042
+vitamin_b6_mg,UL,100.0,total,all,M2_two_day_mean,0.4,0.17,2610
+vitamin_b6_mg,UL,100.0,total,all,M3_shrink_then_add,0.34,0.13,3042
+vitamin_b6_mg,UL,100.0,total,infertility_history,M1_day1,0.0,0.0,314
+vitamin_b6_mg,UL,100.0,total,infertility_history,M2_two_day_mean,0.0,0.0,282
+vitamin_b6_mg,UL,100.0,total,infertility_history,M3_shrink_then_add,0.0,0.0,314
+vitamin_b6_mg,UL,100.0,total,no_infertility_history,M1_day1,0.46,0.18,2507
+vitamin_b6_mg,UL,100.0,total,no_infertility_history,M2_two_day_mean,0.43,0.2,2170
+vitamin_b6_mg,UL,100.0,total,no_infertility_history,M3_shrink_then_add,0.37,0.16,2507
+vitamin_b6_mg,UL,100.0,total,supplement_users,M1_day1,1.07,0.4,1110
+vitamin_b6_mg,UL,100.0,total,supplement_users,M2_two_day_mean,1.0,0.43,994
+vitamin_b6_mg,UL,100.0,total,supplement_users,M3_shrink_then_add,0.88,0.35,1110
+vitamin_b6_mg,UL,100.0,total,infertility_and_supp_user,M1_day1,0.0,0.0,114
+vitamin_b6_mg,UL,100.0,total,infertility_and_supp_user,M2_two_day_mean,0.0,0.0,109
+vitamin_b6_mg,UL,100.0,total,infertility_and_supp_user,M3_shrink_then_add,0.0,0.0,114
+vitamin_b6_mg,EAR,1.1,total,all,M1_day1,22.55,1.08,3042
+vitamin_b6_mg,EAR,1.1,total,all,M2_two_day_mean,15.78,1.04,2610
+vitamin_b6_mg,EAR,1.1,total,all,M3_shrink_then_add,14.1,0.57,3042
+vitamin_b6_mg,EAR,1.1,total,infertility_history,M1_day1,24.94,2.73,314
+vitamin_b6_mg,EAR,1.1,total,infertility_history,M2_two_day_mean,18.29,2.86,282
+vitamin_b6_mg,EAR,1.1,total,infertility_history,M3_shrink_then_add,16.47,1.8,314
+vitamin_b6_mg,EAR,1.1,total,no_infertility_history,M1_day1,22.03,1.22,2507
+vitamin_b6_mg,EAR,1.1,total,no_infertility_history,M2_two_day_mean,14.97,1.16,2170
+vitamin_b6_mg,EAR,1.1,total,no_infertility_history,M3_shrink_then_add,13.73,0.56,2507
+vitamin_b6_mg,EAR,1.1,total,supplement_users,M1_day1,11.5,1.36,1110
+vitamin_b6_mg,EAR,1.1,total,supplement_users,M2_two_day_mean,7.3,1.21,994
+vitamin_b6_mg,EAR,1.1,total,supplement_users,M3_shrink_then_add,6.14,0.58,1110
+vitamin_b6_mg,EAR,1.1,total,infertility_and_supp_user,M1_day1,12.41,2.46,114
+vitamin_b6_mg,EAR,1.1,total,infertility_and_supp_user,M2_two_day_mean,6.8,2.18,109
+vitamin_b6_mg,EAR,1.1,total,infertility_and_supp_user,M3_shrink_then_add,6.66,0.99,114
+vitamin_b12_ug,EAR,2.0,,all,M1_day1,23.88,1.16,3042
+vitamin_b12_ug,EAR,2.0,,all,M2_two_day_mean,16.59,0.82,2610
+vitamin_b12_ug,EAR,2.0,,all,M3_shrink_then_add,18.58,0.56,3042
+vitamin_b12_ug,EAR,2.0,,infertility_history,M1_day1,24.93,2.95,314
+vitamin_b12_ug,EAR,2.0,,infertility_history,M2_two_day_mean,14.96,2.71,282
+vitamin_b12_ug,EAR,2.0,,infertility_history,M3_shrink_then_add,18.2,1.74,314
+vitamin_b12_ug,EAR,2.0,,no_infertility_history,M1_day1,23.78,1.27,2507
+vitamin_b12_ug,EAR,2.0,,no_infertility_history,M2_two_day_mean,16.56,0.86,2170
+vitamin_b12_ug,EAR,2.0,,no_infertility_history,M3_shrink_then_add,18.77,0.56,2507
+vitamin_b12_ug,EAR,2.0,,supplement_users,M1_day1,12.45,1.65,1110
+vitamin_b12_ug,EAR,2.0,,supplement_users,M2_two_day_mean,8.17,1.32,994
+vitamin_b12_ug,EAR,2.0,,supplement_users,M3_shrink_then_add,8.55,0.79,1110
+vitamin_b12_ug,EAR,2.0,,infertility_and_supp_user,M1_day1,12.4,3.3,114
+vitamin_b12_ug,EAR,2.0,,infertility_and_supp_user,M2_two_day_mean,7.78,2.43,109
+vitamin_b12_ug,EAR,2.0,,infertility_and_supp_user,M3_shrink_then_add,8.17,1.26,114
+niacin_mg,UL,35.0,supplements only,all,M1_day1,2.77,0.48,3042
+niacin_mg,UL,35.0,supplements only,all,M2_two_day_mean,2.95,0.58,2610
+niacin_mg,UL,35.0,supplements only,all,M3_shrink_then_add,2.83,0.5,3042
+niacin_mg,UL,35.0,supplements only,infertility_history,M1_day1,3.92,2.16,314
+niacin_mg,UL,35.0,supplements only,infertility_history,M2_two_day_mean,3.37,2.23,282
+niacin_mg,UL,35.0,supplements only,infertility_history,M3_shrink_then_add,3.78,2.16,314
+niacin_mg,UL,35.0,supplements only,no_infertility_history,M1_day1,2.74,0.47,2507
+niacin_mg,UL,35.0,supplements only,no_infertility_history,M2_two_day_mean,3.06,0.58,2170
+niacin_mg,UL,35.0,supplements only,no_infertility_history,M3_shrink_then_add,2.83,0.48,2507
+niacin_mg,UL,35.0,supplements only,supplement_users,M1_day1,7.09,1.17,1110
+niacin_mg,UL,35.0,supplements only,supplement_users,M2_two_day_mean,7.33,1.38,994
+niacin_mg,UL,35.0,supplements only,supplement_users,M3_shrink_then_add,7.23,1.22,1110
+niacin_mg,UL,35.0,supplements only,infertility_and_supp_user,M1_day1,10.14,5.24,114
+niacin_mg,UL,35.0,supplements only,infertility_and_supp_user,M2_two_day_mean,7.95,5.04,109
+niacin_mg,UL,35.0,supplements only,infertility_and_supp_user,M3_shrink_then_add,9.78,5.26,114
+iron_mg,UL,45.0,total,all,M1_day1,4.31,0.59,3042
+iron_mg,UL,45.0,total,all,M2_two_day_mean,4.22,0.68,2610
+iron_mg,UL,45.0,total,all,M3_shrink_then_add,3.31,0.48,3042
+iron_mg,UL,45.0,total,infertility_history,M1_day1,4.15,1.29,314
+iron_mg,UL,45.0,total,infertility_history,M2_two_day_mean,2.07,0.92,282
+iron_mg,UL,45.0,total,infertility_history,M3_shrink_then_add,2.26,0.95,314
+iron_mg,UL,45.0,total,no_infertility_history,M1_day1,4.49,0.72,2507
+iron_mg,UL,45.0,total,no_infertility_history,M2_two_day_mean,4.7,0.83,2170
+iron_mg,UL,45.0,total,no_infertility_history,M3_shrink_then_add,3.6,0.58,2507
+iron_mg,UL,45.0,total,supplement_users,M1_day1,10.2,1.34,1110
+iron_mg,UL,45.0,total,supplement_users,M2_two_day_mean,10.47,1.63,994
+iron_mg,UL,45.0,total,supplement_users,M3_shrink_then_add,8.47,1.18,1110
+iron_mg,UL,45.0,total,infertility_and_supp_user,M1_day1,10.28,3.05,114
+iron_mg,UL,45.0,total,infertility_and_supp_user,M2_two_day_mean,4.87,2.13,109
+iron_mg,UL,45.0,total,infertility_and_supp_user,M3_shrink_then_add,5.83,2.37,114
+iron_mg,EAR,8.1,total,all,M1_day1,23.99,1.23,3042
+iron_mg,EAR,8.1,total,all,M2_two_day_mean,17.05,1.06,2610
+iron_mg,EAR,8.1,total,all,M3_shrink_then_add,15.83,0.5,3042
+iron_mg,EAR,8.1,total,infertility_history,M1_day1,28.26,3.26,314
+iron_mg,EAR,8.1,total,infertility_history,M2_two_day_mean,20.42,2.92,282
+iron_mg,EAR,8.1,total,infertility_history,M3_shrink_then_add,18.86,1.91,314
+iron_mg,EAR,8.1,total,no_infertility_history,M1_day1,23.65,1.22,2507
+iron_mg,EAR,8.1,total,no_infertility_history,M2_two_day_mean,16.5,1.06,2170
+iron_mg,EAR,8.1,total,no_infertility_history,M3_shrink_then_add,15.48,0.5,2507
+iron_mg,EAR,8.1,total,supplement_users,M1_day1,15.46,1.59,1110
+iron_mg,EAR,8.1,total,supplement_users,M2_two_day_mean,7.71,1.17,994
+iron_mg,EAR,8.1,total,supplement_users,M3_shrink_then_add,8.61,0.57,1110
+iron_mg,EAR,8.1,total,infertility_and_supp_user,M1_day1,15.53,3.28,114
+iron_mg,EAR,8.1,total,infertility_and_supp_user,M2_two_day_mean,10.37,2.57,109
+iron_mg,EAR,8.1,total,infertility_and_supp_user,M3_shrink_then_add,8.94,1.08,114
+zinc_mg,UL,40.0,total,all,M1_day1,1.18,0.27,3042
+zinc_mg,UL,40.0,total,all,M2_two_day_mean,0.87,0.29,2610
+zinc_mg,UL,40.0,total,all,M3_shrink_then_add,0.43,0.14,3042
+zinc_mg,UL,40.0,total,infertility_history,M1_day1,1.55,0.49,314
+zinc_mg,UL,40.0,total,infertility_history,M2_two_day_mean,0.96,0.55,282
+zinc_mg,UL,40.0,total,infertility_history,M3_shrink_then_add,0.5,0.34,314
+zinc_mg,UL,40.0,total,no_infertility_history,M1_day1,1.09,0.3,2507
+zinc_mg,UL,40.0,total,no_infertility_history,M2_two_day_mean,0.83,0.33,2170
+zinc_mg,UL,40.0,total,no_infertility_history,M3_shrink_then_add,0.42,0.16,2507
+zinc_mg,UL,40.0,total,supplement_users,M1_day1,2.87,0.62,1110
+zinc_mg,UL,40.0,total,supplement_users,M2_two_day_mean,2.17,0.71,994
+zinc_mg,UL,40.0,total,supplement_users,M3_shrink_then_add,1.11,0.35,1110
+zinc_mg,UL,40.0,total,infertility_and_supp_user,M1_day1,4.01,1.27,114
+zinc_mg,UL,40.0,total,infertility_and_supp_user,M2_two_day_mean,2.25,1.23,109
+zinc_mg,UL,40.0,total,infertility_and_supp_user,M3_shrink_then_add,1.28,0.89,114
+zinc_mg,EAR,6.8,total,all,M1_day1,28.0,1.04,3042
+zinc_mg,EAR,6.8,total,all,M2_two_day_mean,21.68,1.04,2610
+zinc_mg,EAR,6.8,total,all,M3_shrink_then_add,21.38,0.67,3042
+zinc_mg,EAR,6.8,total,infertility_history,M1_day1,25.35,3.21,314
+zinc_mg,EAR,6.8,total,infertility_history,M2_two_day_mean,20.91,2.94,282
+zinc_mg,EAR,6.8,total,infertility_history,M3_shrink_then_add,22.14,1.9,314
+zinc_mg,EAR,6.8,total,no_infertility_history,M1_day1,28.06,1.16,2507
+zinc_mg,EAR,6.8,total,no_infertility_history,M2_two_day_mean,21.38,1.07,2170
+zinc_mg,EAR,6.8,total,no_infertility_history,M3_shrink_then_add,21.24,0.66,2507
+zinc_mg,EAR,6.8,total,supplement_users,M1_day1,16.36,1.59,1110
+zinc_mg,EAR,6.8,total,supplement_users,M2_two_day_mean,10.45,1.36,994
+zinc_mg,EAR,6.8,total,supplement_users,M3_shrink_then_add,11.39,0.94,1110
+zinc_mg,EAR,6.8,total,infertility_and_supp_user,M1_day1,12.55,2.61,114
+zinc_mg,EAR,6.8,total,infertility_and_supp_user,M2_two_day_mean,4.88,0.8,109
+zinc_mg,EAR,6.8,total,infertility_and_supp_user,M3_shrink_then_add,9.32,1.28,114
+selenium_ug,UL,400.0,total,all,M1_day1,0.24,0.1,3042
+selenium_ug,UL,400.0,total,all,M2_two_day_mean,0.07,0.06,2610
+selenium_ug,UL,400.0,total,all,M3_shrink_then_add,0.02,0.01,3042
+selenium_ug,UL,400.0,total,infertility_history,M1_day1,0.27,0.18,314
+selenium_ug,UL,400.0,total,infertility_history,M2_two_day_mean,0.0,0.0,282
+selenium_ug,UL,400.0,total,infertility_history,M3_shrink_then_add,0.01,0.01,314
+selenium_ug,UL,400.0,total,no_infertility_history,M1_day1,0.26,0.11,2507
+selenium_ug,UL,400.0,total,no_infertility_history,M2_two_day_mean,0.09,0.08,2170
+selenium_ug,UL,400.0,total,no_infertility_history,M3_shrink_then_add,0.02,0.01,2507
+selenium_ug,UL,400.0,total,supplement_users,M1_day1,0.38,0.23,1110
+selenium_ug,UL,400.0,total,supplement_users,M2_two_day_mean,0.18,0.15,994
+selenium_ug,UL,400.0,total,supplement_users,M3_shrink_then_add,0.04,0.03,1110
+selenium_ug,UL,400.0,total,infertility_and_supp_user,M1_day1,0.0,0.0,114
+selenium_ug,UL,400.0,total,infertility_and_supp_user,M2_two_day_mean,0.0,0.0,109
+selenium_ug,UL,400.0,total,infertility_and_supp_user,M3_shrink_then_add,0.02,0.02,114
+selenium_ug,EAR,45.0,total,all,M1_day1,9.58,0.79,3042
+selenium_ug,EAR,45.0,total,all,M2_two_day_mean,5.06,0.59,2610
+selenium_ug,EAR,45.0,total,all,M3_shrink_then_add,2.35,0.26,3042
+selenium_ug,EAR,45.0,total,infertility_history,M1_day1,9.13,2.22,314
+selenium_ug,EAR,45.0,total,infertility_history,M2_two_day_mean,7.68,1.94,282
+selenium_ug,EAR,45.0,total,infertility_history,M3_shrink_then_add,3.72,1.37,314
+selenium_ug,EAR,45.0,total,no_infertility_history,M1_day1,9.4,0.79,2507
+selenium_ug,EAR,45.0,total,no_infertility_history,M2_two_day_mean,4.44,0.62,2170
+selenium_ug,EAR,45.0,total,no_infertility_history,M3_shrink_then_add,2.21,0.2,2507
+selenium_ug,EAR,45.0,total,supplement_users,M1_day1,5.09,0.89,1110
+selenium_ug,EAR,45.0,total,supplement_users,M2_two_day_mean,3.03,0.8,994
+selenium_ug,EAR,45.0,total,supplement_users,M3_shrink_then_add,1.33,0.24,1110
+selenium_ug,EAR,45.0,total,infertility_and_supp_user,M1_day1,2.14,1.12,114
+selenium_ug,EAR,45.0,total,infertility_and_supp_user,M2_two_day_mean,5.46,1.48,109
+selenium_ug,EAR,45.0,total,infertility_and_supp_user,M3_shrink_then_add,1.36,0.74,114
+copper_mg,UL,10.0,total,all,M1_day1,0.02,0.02,3042
+copper_mg,UL,10.0,total,all,M2_two_day_mean,0.07,0.06,2610
+copper_mg,UL,10.0,total,all,M3_shrink_then_add,0.0,0.0,3042
+copper_mg,UL,10.0,total,infertility_history,M1_day1,0.0,0.0,314
+copper_mg,UL,10.0,total,infertility_history,M2_two_day_mean,0.04,0.0,282
+copper_mg,UL,10.0,total,infertility_history,M3_shrink_then_add,0.0,0.0,314
+copper_mg,UL,10.0,total,no_infertility_history,M1_day1,0.03,0.02,2507
+copper_mg,UL,10.0,total,no_infertility_history,M2_two_day_mean,0.08,0.07,2170
+copper_mg,UL,10.0,total,no_infertility_history,M3_shrink_then_add,0.0,0.0,2507
+copper_mg,UL,10.0,total,supplement_users,M1_day1,0.06,0.04,1110
+copper_mg,UL,10.0,total,supplement_users,M2_two_day_mean,0.17,0.15,994
+copper_mg,UL,10.0,total,supplement_users,M3_shrink_then_add,0.01,0.01,1110
+copper_mg,UL,10.0,total,infertility_and_supp_user,M1_day1,0.0,0.0,114
+copper_mg,UL,10.0,total,infertility_and_supp_user,M2_two_day_mean,0.09,0.01,109
+copper_mg,UL,10.0,total,infertility_and_supp_user,M3_shrink_then_add,0.0,0.0,114
+copper_mg,EAR,0.7,total,all,M1_day1,21.6,1.15,3042
+copper_mg,EAR,0.7,total,all,M2_two_day_mean,16.96,1.06,2610
+copper_mg,EAR,0.7,total,all,M3_shrink_then_add,14.25,0.64,3042
+copper_mg,EAR,0.7,total,infertility_history,M1_day1,25.65,2.9,314
+copper_mg,EAR,0.7,total,infertility_history,M2_two_day_mean,21.78,2.96,282
+copper_mg,EAR,0.7,total,infertility_history,M3_shrink_then_add,17.07,1.67,314
+copper_mg,EAR,0.7,total,no_infertility_history,M1_day1,20.94,1.2,2507
+copper_mg,EAR,0.7,total,no_infertility_history,M2_two_day_mean,15.72,1.12,2170
+copper_mg,EAR,0.7,total,no_infertility_history,M3_shrink_then_add,13.7,0.7,2507
+copper_mg,EAR,0.7,total,supplement_users,M1_day1,11.78,1.34,1110
+copper_mg,EAR,0.7,total,supplement_users,M2_two_day_mean,8.35,1.26,994
+copper_mg,EAR,0.7,total,supplement_users,M3_shrink_then_add,7.17,0.65,1110
+copper_mg,EAR,0.7,total,infertility_and_supp_user,M1_day1,11.67,2.47,114
+copper_mg,EAR,0.7,total,infertility_and_supp_user,M2_two_day_mean,12.58,2.78,109
+copper_mg,EAR,0.7,total,infertility_and_supp_user,M3_shrink_then_add,9.62,1.42,114
+calcium_mg,UL,2500.0,total,all,M1_day1,1.54,0.32,3042
+calcium_mg,UL,2500.0,total,all,M2_two_day_mean,0.71,0.3,2610
+calcium_mg,UL,2500.0,total,all,M3_shrink_then_add,0.17,0.04,3042
+calcium_mg,UL,2500.0,total,infertility_history,M1_day1,1.41,0.82,314
+calcium_mg,UL,2500.0,total,infertility_history,M2_two_day_mean,0.23,0.23,282
+calcium_mg,UL,2500.0,total,infertility_history,M3_shrink_then_add,0.17,0.12,314
+calcium_mg,UL,2500.0,total,no_infertility_history,M1_day1,1.55,0.38,2507
+calcium_mg,UL,2500.0,total,no_infertility_history,M2_two_day_mean,0.82,0.36,2170
+calcium_mg,UL,2500.0,total,no_infertility_history,M3_shrink_then_add,0.17,0.05,2507
+calcium_mg,UL,2500.0,total,supplement_users,M1_day1,2.94,0.74,1110
+calcium_mg,UL,2500.0,total,supplement_users,M2_two_day_mean,1.6,0.75,994
+calcium_mg,UL,2500.0,total,supplement_users,M3_shrink_then_add,0.4,0.11,1110
+calcium_mg,UL,2500.0,total,infertility_and_supp_user,M1_day1,2.16,0.21,114
+calcium_mg,UL,2500.0,total,infertility_and_supp_user,M2_two_day_mean,0.54,0.07,109
+calcium_mg,UL,2500.0,total,infertility_and_supp_user,M3_shrink_then_add,0.33,0.04,114
+calcium_mg,EAR,800.0,total,all,M1_day1,44.02,1.3,3042
+calcium_mg,EAR,800.0,total,all,M2_two_day_mean,41.72,1.41,2610
+calcium_mg,EAR,800.0,total,all,M3_shrink_then_add,48.44,0.87,3042
+calcium_mg,EAR,800.0,total,infertility_history,M1_day1,44.3,4.42,314
+calcium_mg,EAR,800.0,total,infertility_history,M2_two_day_mean,43.57,3.9,282
+calcium_mg,EAR,800.0,total,infertility_history,M3_shrink_then_add,51.69,2.05,314
+calcium_mg,EAR,800.0,total,no_infertility_history,M1_day1,43.79,1.39,2507
+calcium_mg,EAR,800.0,total,no_infertility_history,M2_two_day_mean,41.1,1.46,2170
+calcium_mg,EAR,800.0,total,no_infertility_history,M3_shrink_then_add,48.01,0.92,2507
+calcium_mg,EAR,800.0,total,supplement_users,M1_day1,31.32,1.73,1110
+calcium_mg,EAR,800.0,total,supplement_users,M2_two_day_mean,27.24,1.95,994
+calcium_mg,EAR,800.0,total,supplement_users,M3_shrink_then_add,33.07,1.19,1110
+calcium_mg,EAR,800.0,total,infertility_and_supp_user,M1_day1,37.29,5.92,114
+calcium_mg,EAR,800.0,total,infertility_and_supp_user,M2_two_day_mean,31.08,5.23,109
+calcium_mg,EAR,800.0,total,infertility_and_supp_user,M3_shrink_then_add,38.9,3.19,114
+magnesium_mg,UL,350.0,supplements only,all,M1_day1,1.14,0.31,3042
+magnesium_mg,UL,350.0,supplements only,all,M2_two_day_mean,1.3,0.36,2610
+magnesium_mg,UL,350.0,supplements only,all,M3_shrink_then_add,1.12,0.3,3042
+magnesium_mg,UL,350.0,supplements only,infertility_history,M1_day1,1.1,0.75,314
+magnesium_mg,UL,350.0,supplements only,infertility_history,M2_two_day_mean,0.81,0.57,282
+magnesium_mg,UL,350.0,supplements only,infertility_history,M3_shrink_then_add,1.05,0.74,314
+magnesium_mg,UL,350.0,supplements only,no_infertility_history,M1_day1,1.14,0.35,2507
+magnesium_mg,UL,350.0,supplements only,no_infertility_history,M2_two_day_mean,1.38,0.42,2170
+magnesium_mg,UL,350.0,supplements only,no_infertility_history,M3_shrink_then_add,1.11,0.33,2507
+magnesium_mg,UL,350.0,supplements only,supplement_users,M1_day1,2.9,0.79,1110
+magnesium_mg,UL,350.0,supplements only,supplement_users,M2_two_day_mean,3.24,0.87,994
+magnesium_mg,UL,350.0,supplements only,supplement_users,M3_shrink_then_add,2.86,0.77,1110
+magnesium_mg,UL,350.0,supplements only,infertility_and_supp_user,M1_day1,2.84,1.89,114
+magnesium_mg,UL,350.0,supplements only,infertility_and_supp_user,M2_two_day_mean,1.92,1.35,109
+magnesium_mg,UL,350.0,supplements only,infertility_and_supp_user,M3_shrink_then_add,2.72,1.89,114
+magnesium_total_mg,EAR,260.0,,all,M1_day1,49.95,1.39,3042
+magnesium_total_mg,EAR,260.0,,all,M2_two_day_mean,48.98,1.74,2610
+magnesium_total_mg,EAR,260.0,,all,M3_shrink_then_add,53.03,0.99,3042
+magnesium_total_mg,EAR,260.0,,infertility_history,M1_day1,53.67,3.96,314
+magnesium_total_mg,EAR,260.0,,infertility_history,M2_two_day_mean,52.89,4.09,282
+magnesium_total_mg,EAR,260.0,,infertility_history,M3_shrink_then_add,55.41,2.58,314
+magnesium_total_mg,EAR,260.0,,no_infertility_history,M1_day1,49.34,1.55,2507
+magnesium_total_mg,EAR,260.0,,no_infertility_history,M2_two_day_mean,48.24,1.95,2170
+magnesium_total_mg,EAR,260.0,,no_infertility_history,M3_shrink_then_add,52.57,1.04,2507
+magnesium_total_mg,EAR,260.0,,supplement_users,M1_day1,38.17,2.13,1110
+magnesium_total_mg,EAR,260.0,,supplement_users,M2_two_day_mean,37.0,2.54,994
+magnesium_total_mg,EAR,260.0,,supplement_users,M3_shrink_then_add,40.68,1.45,1110
+magnesium_total_mg,EAR,260.0,,infertility_and_supp_user,M1_day1,41.56,5.51,114
+magnesium_total_mg,EAR,260.0,,infertility_and_supp_user,M2_two_day_mean,40.23,5.28,109
+magnesium_total_mg,EAR,260.0,,infertility_and_supp_user,M3_shrink_then_add,40.67,3.55,114
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,all,M1_day1,0.0,0.0,3042
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,all,M2_two_day_mean,0.0,0.0,2610
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,all,M3_shrink_then_add,0.0,0.0,3042
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,infertility_history,M1_day1,0.0,0.0,314
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,infertility_history,M2_two_day_mean,0.0,0.0,282
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,infertility_history,M3_shrink_then_add,0.0,0.0,314
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,no_infertility_history,M1_day1,0.0,0.0,2507
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,no_infertility_history,M2_two_day_mean,0.0,0.0,2170
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,no_infertility_history,M3_shrink_then_add,0.0,0.0,2507
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,supplement_users,M1_day1,0.0,0.0,1110
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,supplement_users,M2_two_day_mean,0.0,0.0,994
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,supplement_users,M3_shrink_then_add,0.0,0.0,1110
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,infertility_and_supp_user,M1_day1,0.0,0.0,114
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,infertility_and_supp_user,M2_two_day_mean,0.0,0.0,109
+iodine_supp_ug,UL,1100.0,supplements only (food iodine not in NHANES): lower bound,infertility_and_supp_user,M3_shrink_then_add,0.0,0.0,114

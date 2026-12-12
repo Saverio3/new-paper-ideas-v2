@@ -1,0 +1,7 @@
+outcome,model,OR_infertility_history,lo,hi,p,n
+any_supplement,crude,0.986,0.724,1.342,0.926,2821
+any_supplement,adjusted,0.921,0.661,1.283,0.626,2821
+two_plus_products,crude,0.926,0.616,1.394,0.714,2821
+two_plus_products,adjusted,0.819,0.514,1.306,0.402,2821
+exceeds_any_UL_p>0.5,crude,1.004,0.538,1.874,0.989,2821
+exceeds_any_UL_p>0.5,adjusted,0.908,0.442,1.864,0.792,2821

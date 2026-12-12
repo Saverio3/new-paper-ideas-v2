@@ -1,0 +1,142 @@
+{
+ "n": 450,
+ "already_meet_rda_pct": {
+  "fola": 50.2,
+  "iron": 13.5,
+  "vitd": 1.5,
+  "b12": 67.4,
+  "zinc": 58.9,
+  "vitc": 34.5,
+  "magn": 28.3
+ },
+ "useful_share_of_dose_pct": {
+  "fola": 8.5,
+  "iron": 44.1,
+  "vitd": 56.6,
+  "b12": 1.3,
+  "zinc": 5.9,
+  "vitc": 31.0,
+  "magn": 63.1
+ },
+ "NEED_portions": {
+  "feasible_pct": 99.8,
+  "median_swaps_if_feasible": 5.0,
+  "median_cost_usd_if_feasible": 1.75,
+  "p75_cost_usd_if_feasible": 2.53,
+  "nutrients_left_short_count": {
+   "iron": 2
+  }
+ },
+ "NEED_cost": {
+  "feasible_pct": 90.2,
+  "median_swaps_if_feasible": 11.0,
+  "median_cost_usd_if_feasible": -2.29,
+  "p75_cost_usd_if_feasible": -0.83,
+  "nutrients_left_short_count": {
+   "iron": 44,
+   "magn": 13
+  }
+ },
+ "MATCH_portions": {
+  "feasible_pct": 66.4,
+  "median_swaps_if_feasible": 21.0,
+  "median_cost_usd_if_feasible": 11.9,
+  "p75_cost_usd_if_feasible": 15.74,
+  "nutrients_left_short_count": {
+   "b12": 148,
+   "iron": 48,
+   "fola": 32,
+   "zinc": 24,
+   "vitd": 4
+  }
+ },
+ "MATCH_cost": {
+  "feasible_pct": 0.0,
+  "median_swaps_if_feasible": null,
+  "median_cost_usd_if_feasible": null,
+  "p75_cost_usd_if_feasible": null,
+  "nutrients_left_short_count": {
+   "b12": 450,
+   "fola": 424,
+   "iron": 336,
+   "zinc": 100,
+   "vitd": 3,
+   "magn": 2
+  }
+ },
+ "MATCH_noD_portions": {
+  "feasible_pct": 66.4,
+  "median_swaps_if_feasible": 21.0,
+  "median_cost_usd_if_feasible": 11.9,
+  "p75_cost_usd_if_feasible": 15.74,
+  "nutrients_left_short_count": {
+   "b12": 148,
+   "iron": 18,
+   "fola": 6,
+   "zinc": 1
+  }
+ },
+ "MATCH_noD_cost": {
+  "feasible_pct": 0.0,
+  "median_swaps_if_feasible": null,
+  "median_cost_usd_if_feasible": null,
+  "p75_cost_usd_if_feasible": null,
+  "nutrients_left_short_count": {
+   "b12": 450,
+   "fola": 257,
+   "iron": 200,
+   "zinc": 15
+  }
+ },
+ "top_foods_added_MATCH_noD": [
+  [
+   "Mixed salad greens, raw",
+   284
+  ],
+  [
+   "Spinach, raw",
+   276
+  ],
+  [
+   "Romaine lettuce, raw",
+   231
+  ],
+  [
+   "Tuna, canned, NS as to oil or water pack",
+   220
+  ],
+  [
+   "Soy milk",
+   207
+  ],
+  [
+   "Lettuce, arugula, raw",
+   147
+  ],
+  [
+   "Salmon, baked or broiled, made with oil",
+   130
+  ],
+  [
+   "Kale, raw",
+   77
+  ],
+  [
+   "Beef, pot roast, braised or boiled, lean only",
+   74
+  ],
+  [
+   "Black, brown, or Bayo beans, dry, cooked, fat",
+   66
+  ],
+  [
+   "Pepper, sweet, red, raw",
+   53
+  ],
+  [
+   "Fruit and vegetable smoothie",
+   43
+  ]
+ ],
+ "supplement_cost_gbp_per_day": 0.28
+}
