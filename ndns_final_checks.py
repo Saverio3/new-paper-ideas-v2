@@ -13,9 +13,10 @@ Check 1  Observed third-day gain with paired CIs.
          the other 3 in date order), average agreement within person across rotations, then bootstrap.
 Check 2  Simulation projection, made fully specified:
          (a) population default learned from training-year people only;
-         (b) 'donor-block' sensitivity for k = 2,3,4: all k simulated days take their deviations from the
-             SAME donor's consecutive real days (keeps between-day dependence and weekday/weekend pattern),
-             compared with the main method (independent deviations from random person-days).
+         (b) serial dependence check: correlation of person-centred deviations for adjacent days vs days
+             3 apart (equal if days are independent apart from the person effect);
+         (c) sensitivity of the days curve (k = 1..7): weekday/weekend-aware simulation (weekend days draw
+             from real weekend deviations, start day random) and day-to-day correlation phi = 0.1, 0.2.
 Check 3  Targeting rule vs a simpler rule at the same share asked (30%, cutoffs set in training years):
          CONF = posterior probability of the day-1 top flag (as in the paper);
          GAP  = distance between the two highest day-1 severity scores (smaller = less clear, ask);
@@ -106,18 +107,41 @@ def check2(B, sc, rng):
     TU = sc.top(np.expm1(U))
     pop_tr = mode_w(TU[tr], w[tr])
     out = {"pop_default_train_years": wavg(TU == pop_tr, w), "pop_default_all_years": wavg(TU == mode_w(TU, w), w)}
-    dev = B.L - U[:, None, :]  # each real day minus that person's usual intake (keeps day order, weekday mix and dependence)
-    for k in (1, 2, 3, 4):
-        ind, blk = [], []
-        for _ in range(SIM_REPS):
-            Di = U[:, None, :] + B.pool[rng.integers(0, len(B.pool), (B.n, k))] * rng.choice([-1.0, 1.0], (B.n, k, 1))
-            ind.append(wavg(sc.top(np.expm1(Di.mean(1))) == TU, w))
-            donor = rng.integers(0, B.n, B.n)
-            start = rng.integers(0, 4 - k + 1, B.n)
-            sgn = rng.choice([-1.0, 1.0], (B.n, 1, 1))
-            Db = U[:, None, :] + sgn * np.stack([dev[donor, start + j] for j in range(k)], 1)
-            blk.append(wavg(sc.top(np.expm1(Db.mean(1))) == TU, w))
-        out[f"k{k}"] = {"independent": float(np.mean(ind)), "donor_block": float(np.mean(blk))}
+    # serial dependence: correlation of person-centred deviations, adjacent days vs days 3 apart
+    # (with no serial dependence both are about -1/3 after centring on 4 days)
+    D = B.dev
+    def cor(a, b):
+        return float(np.nanmean([np.corrcoef(D[:, a, j], D[:, b, j])[0, 1] for j in range(D.shape[2])]))
+    out["corr_adjacent_days"] = float(np.mean([cor(0, 1), cor(1, 2), cor(2, 3)]))
+    out["corr_days_3_apart"] = cor(0, 3)
+    # weekend effect: weekend share among recorded days
+    wkd = np.isin(np.asarray(B.DOW).astype(str), ["saturday", "sunday", "Saturday", "Sunday", "6", "7"])
+    out["weekend_share_of_days"] = float(wkd.mean())
+    pool_we = D[wkd] if wkd.sum() > 50 else B.pool
+    pool_wd = D[~wkd] if (~wkd).sum() > 50 else B.pool
+    for k in (1, 2, 3, 4, 5, 7):
+        res = {}
+        for label, phi, weekday_aware in [("independent", 0.0, False), ("weekend_mix", 0.0, True),
+                                          ("weekend_mix_ar0.1", 0.1, True), ("weekend_mix_ar0.2", 0.2, True)]:
+            acc = []
+            for _ in range(SIM_REPS):
+                start = rng.integers(0, 7, B.n)  # random start day of week; days 5,6 of a 7-day cycle = weekend
+                prev = None
+                tot = np.zeros_like(U)
+                for t in range(k):
+                    if weekday_aware:
+                        we = ((start + t) % 7) >= 5
+                        e = np.where(we[:, None], pool_we[rng.integers(0, len(pool_we), B.n)], pool_wd[rng.integers(0, len(pool_wd), B.n)])
+                    else:
+                        e = B.pool[rng.integers(0, len(B.pool), B.n)]
+                    e = e * rng.choice([-1.0, 1.0], (B.n, 1)) if not weekday_aware else e
+                    if prev is not None and phi > 0:
+                        e = phi * prev + np.sqrt(1 - phi ** 2) * e
+                    prev = e
+                    tot += U + e
+                acc.append(wavg(sc.top(np.expm1(tot / k)) == TU, w))
+            res[label] = float(np.mean(acc))
+        out[f"k{k}"] = res
     return out
 
 
@@ -168,7 +192,9 @@ def main():
                 log(f"  C1 {key}: " + "; ".join(f"{l} {v[0]} ({v[1]} to {v[2]})" for l, v in d.items()))
             c2 = r["check2"]
             log(f"  C2 default train-years {c2['pop_default_train_years']:.3f} (all-years {c2['pop_default_all_years']:.3f}); "
-                + "; ".join(f"k{k} indep {c2[f'k{k}']['independent']:.3f} / donor-block {c2[f'k{k}']['donor_block']:.3f}" for k in (1, 2, 3, 4)))
+                f"corr adjacent {c2['corr_adjacent_days']:.3f} vs 3 apart {c2['corr_days_3_apart']:.3f}; weekend share {c2['weekend_share_of_days']:.2f}")
+            for k in (1, 2, 3, 4, 5, 7):
+                log(f"     k{k}: " + "  ".join(f"{a} {v:.3f}" for a, v in c2[f'k{k}'].items()))
             log("  C3 test years: " + "; ".join(f"{l} {v[0]} ({v[1]} to {v[2]})" for l, v in r["check3"].items()))
     json.dump(allres, open(f"{OUT}/final_checks.json", "w"), indent=1, default=float)
     log(f"\nDone in {time.time() - t0:.0f}s. Send back run_log.txt and final_checks.json from {OUT} (aggregate only).")
